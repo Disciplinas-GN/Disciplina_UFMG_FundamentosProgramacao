@@ -1,0 +1,336 @@
+---
+title: "Árvores 🌳 filogenéticas: o que são, do que se alimentam, e onde vivem"
+format: 
+  qmdrslides-revealjs:
+    chalkboard: true
+    slide-number: true
+    highlight-style: espresso
+---
+
+## Arvores filogenéticas: O que são?
+
+::: {layout-align="center"}
+![](images/tattoos_darwin_tree.png){width="100%"}
+:::
+
+## Árvores filogenéticas: o que são?
+
+:::: {.columns}
+
+::: {.column width="35%"}
+<div style="display:flex; align-items:flex-start; justify-content:center; height:100%; margin-top:-20px;">
+
+![](images/sketch_Darwin.png){width=100%}
+
+</div>
+:::
+
+::: {.column width="65%"}
+
+> "I think
+>
+> Case must be that one generation then should be as many living as now. To do this & to have many species in same genus (as is) requires extinction.
+>
+> Thus between A & B immense gap of relation. C & B the finest gradation, B & D rather greater distinction. Thus genera would be formed—bearing relation to ancient types with several extinct forms…"
+>
+> — **Charles Darwin**, *Caderno de anotações B* (1837)
+
+:::
+
+::::
+
+## Árvores filogenéticas: o que são?
+
+:::: {.columns}
+
+::: {.column width="35%"}
+
+<div style="text-align:center;">
+
+![](images/darwin_phylogeny.png){width=80%}
+
+</div>
+
+:::
+
+::: {.column width="65%"}
+
+> "I think
+>
+> Case must be that one generation then should be as many living as now. To do this & to have many species in same genus (as is) requires extinction.
+>
+> Thus between A & B immense gap of relation. C & B the finest gradation, B & D rather greater distinction. Thus genera would be formed—bearing relation to ancient types with several extinct forms…"
+>
+> — **Charles Darwin**, *Caderno de anotações B* (1837)
+:::
+
+::::
+
+## Árvores filogenéticas: o que são?
+
+:::: {.columns}
+
+::: {.column width="35%"}
+
+<div style="position:relative; width:100%; height:350px;">
+
+<div class="fragment fade-out" data-fragment-index="1"
+     style="position:absolute; inset:0; display:flex; justify-content:center; align-items:flex-start;">
+
+![](images/Haeckel_phylo.png){width=100%}
+
+</div>
+
+<div class="fragment current-visible" data-fragment-index="1"
+     style="position:absolute; inset:0; display:flex; justify-content:center; align-items:flex-start;">
+
+![](images/phylo_trees_modern.png){width=90%}
+
+</div>
+</div>
+
+:::
+
+::: {.column width="65%"}
+
+
+> "Wealth of species in the context of evolution."
+>
+> — **Ernst Haeckel**, *General Morphology of Organisms* (1866)
+
+:::
+
+::::
+
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_1.png){fig-align="center" width="100%"}
+
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_2.png){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como surgem? 
+
+![](images/arvores_como_surgem_3.png){fig-align="center" width="100%"}
+
+
+## Árvores filogenéticas: como surgem (Modelo)?
+
+![](images/arvores_como_surgem_4.png){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como surgem (Modelo)?
+
+![](images/arvores_como_surgem_5.png){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como surgem (Modelo)?
+
+![](images/arvores_como_surgem_6.png){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como surgem (Modelo)?
+
+![](images/arvores_como_surgem_7.png){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_8.png){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_9.png){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_10.png){fig-align="center" width="80%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_11.png){fig-align="center" width="80%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_12.png){fig-align="center" width="90%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_13.png){fig-align="center" width="80%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_14.png){fig-align="center" width="80%"}
+
+## Árvores filogenéticas: como surgem?
+
+![](images/arvores_como_surgem_15.png){fig-align="center" width="80%"}
+
+## Árvores filogenéticas: como surgem - Resumindo
+
+![](images/arvores_como_surgem_1.png){fig-align="center" width="40%"}
+
+
+## Anatomia das árvores filogenéticas: componentes
+
+<!-- desenho da árvore aqui: aqui vai o sketch da árvore -->
+
+## Anatomia das árvores filogenéticas: componentes
+
+![](images/graph_tree_dunn.png){fig-align="center" width="100%"}
+
+## Anatomia das árvores filogenéticas: tipos de árvores
+
+![](images/clado_filo_crono.png){fig-align="center" width="100%"}
+
+## Anatomia das árvores filogenéticas: tipos de árvores
+
+![](images/phylo_politomias.png){fig-align="center" width="100%"}
+
+## Anatomia das árvores filogenéticas: extraindo informações (a mão)
+
+:::: {.columns}
+
+::: {.column width="55%"}
+
+![](images/phylo_toy_ex.png){fig-align="center" width="100%"}
+
+:::
+
+::: {.column width="45%"}
+
+<!-- Espaço reservado para aparecer texto ou anotações depois -->
+
+:::
+
+::::
+
+## Anatomia das árvores filogenéticas: como são (no computador)
+
+:::: {.columns}
+
+::: {.column width="55%"}
+
+```{r, eval=FALSE, echo=TRUE}
+#| code-line-numbers: "2|5|8"
+# representação em newick
+newick_text <- "(((A,B),(C,D)),E);"
+
+# leitura da árvore
+phylo_tree <- ape::read.tree(text = newick_text)
+
+# Vizualizando a árvore
+plot(phylo_tree)
+
+```
+
+:::
+
+::: {.column width="45%"}
+
+:::
+
+::::
+
+## Anatomia das árvores filogenéticas: como descrever?
+
+Informação de tempo
+
+:::: {.columns}
+
+::: {.column width="55%"}
+
+```{r, eval=FALSE, echo=TRUE}
+#| code-line-numbers: "2|5|8-12"
+# representação em newick
+newick_text <- "(((A:1,B:1):1,(C:1,D:1):1):1,E:3):1;"
+
+# leitura da árvore
+phylo_tree <- ape::read.tree(text = newick_text)
+
+# Vizualizando a árvore
+plot(phylo_tree)
+ape::axisPhylo()
+
+# Inserindo nós na filogenia 
+phylo_tree <- ape::makeNodeLabel(phylo_tree, 
+                                 method = "number",
+                                 prefix = "Node")
+
+# Vizualizando novamente a árvore
+ape::plot.phylo(phylo_tree, type = "phylogram", 
+                show.tip.label = T,
+                show.node.label = T)
+ape::axisPhylo()
+
+
+```
+
+:::
+
+::: {.column width="45%"}
+
+:::
+
+::::
+
+
+## Anatomia das árvores filogenéticas: como descrever?
+
+Toda árvore bifurcada com n tips (pontas) vai apresentar as seguintes 
+    características
+
+::: {.incremental}
+1. O número de nós é $n-1$
+2. O número total de nós é $2n-1$
+3. Cada tip tem um único ramo
+4. O único nó que não aprensenta um ramo "parental" é o nó **raiz**
+:::
+
+## Árvores filogenéticas: onde vivem?
+
+<iframe
+  src="https://vertlife.org/"
+  width="100%"
+  height="600"
+  style="border:1px solid #ccc; border-radius:8px;">
+</iframe>
+
+## Árvores filogenéticas: onde vivem?
+
+<iframe
+  src="https://vertlife.org/"
+  width="100%"
+  height="600"
+  style="border:1px solid #ccc; border-radius:8px;">
+</iframe>
+
+## Árvores filogenéticas: como lidar com a incompletude de dados?
+
+![](images/insercao_phylogenetic.jpg){fig-align="center" width="70%"}
+
+## Árvores filogenéticas: como lidar com a incompletude de dados?
+
+![](images/insercao_geographic.jpg){fig-align="center" width="70%"}
+
+## Árvores filogenéticas: como lidar com a incompletude de dados?
+
+![](images/insercao_exemplos_metodo.jpg){fig-align="center" width="100%"}
+
+## Árvores filogenéticas: como lidar com a incompletude de dados?
+
+![](images/pacotes_insercao_filo.png){fig-align="center" width="90%"}
+
+## Árvores filogenéticas: como lidar com a incompletude de dados?
+
+<iframe src="https://bioinfo.inf.ufg.br/sunplin/" width="100%" height="500px" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+
+
+## Árvores filogenéticas: mini quiz
+
+<iframe src="https://klash.shinyapps.io/tree_thinking/" width="100%" height="500px" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+
+
+
+
+
+

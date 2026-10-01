@@ -1,0 +1,56 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Ecologia Filogenética 2026/1"
+        
+  page-footer:
+    right: "This page is built with ❤️ and [Quarto](https://quarto.org/)."
+    background: "#D9E3E4"
+        
+  sidebar:
+    background: "#D9E3E4"
+    logo: "images/ECMVS_logo.png"
+    align: center
+    style: "docked"
+    search: true
+    tools: 
+      - icon: github
+        text: "Repositório do curso"
+      - icon: globe
+        href: https://gabrielnakamura.netlify.app/
+        text: "Website pessoal"
+    
+    contents:
+      - section: "Informações sobre o curso"
+        contents:
+          - text: "Apresentação"
+            href: about.qmd
+          - text: "Cronograma do curso"
+            href: index.qmd
+          - text: "Links para materiais úteis"
+            href: links.qmd
+      - section: "Materiais por dia"
+        contents:
+          - text: "Aula 0 - Introdução e escopo da ecologia evolutiva (nessa disciplina)"
+            href: aulas/aula0_intro_inferencia/index.qmd
+          - text: "Aula 1 - Árvores filogenéticas"
+            href: aulas/aula1_phylogenetic_trees/index.qmd
+          - text: "Aula 2 - Evolução como fator de 'confusão'"
+            href: aulas/aula2_descricao-padroes_I/index.qmd
+          - text: "Aula 3 - métricas filogenéticas"
+            href: aulas/aula3_descricao-padroes_II/index.qmd
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [cosmo, theme-dark.scss]
+    mainfont: "Atkinson Hyperlegible"
+    code-copy: true
+    code-overflow: wrap
+    toc: true
+
+freeze: auto
+
+editor: visual
