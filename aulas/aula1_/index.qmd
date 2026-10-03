@@ -1,0 +1,35 @@
+---
+title: "Aula 1 - "
+format:
+  html:
+    code-copy: true
+    code-tools:
+      source: true
+      toggle: true # Opcional: esconde o botão de ocultar/mostrar códigos se não quiser
+---
+
+::: callout-note
+Em construção...
+:::
+
+
+## Slides da aula e arquivos de apoio
+
+<a href="arquivos/slides.pdf"
+   download
+   style="
+     display:inline-block;
+     padding:12px 24px;
+     background:#0d6efd;
+     color:white;
+     text-decoration:none;
+     border-radius:8px;
+     font-weight:bold;"> 📥 Download dos scripts </a>
+
+Aqui você encontra os slides apresentados em aula sobre esse tópico
+
+[Tela cheia 📺](slides.qmd)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe>
+```

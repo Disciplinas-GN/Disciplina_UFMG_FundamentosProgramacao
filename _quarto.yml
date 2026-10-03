@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Ecologia Filogenética 2026/1"
+  title: "Fundamentos de programação para Ciências Biológicas"
         
   page-footer:
     right: "This page is built with ❤️ and [Quarto](https://quarto.org/)."
@@ -31,16 +31,20 @@ website:
             href: index.qmd
           - text: "Links para materiais úteis"
             href: links.qmd
-      - section: "Materiais por dia"
+      - section: "Aulas"
         contents:
-          - text: "Aula 0 - Introdução e escopo da ecologia evolutiva (nessa disciplina)"
-            href: aulas/aula0_intro_inferencia/index.qmd
-          - text: "Aula 1 - Árvores filogenéticas"
-            href: aulas/aula1_phylogenetic_trees/index.qmd
-          - text: "Aula 2 - Evolução como fator de 'confusão'"
-            href: aulas/aula2_descricao-padroes_I/index.qmd
-          - text: "Aula 3 - métricas filogenéticas"
-            href: aulas/aula3_descricao-padroes_II/index.qmd
+          - text: "Aula 0 - Preparação para início da disciplina"
+            href: aulas/aula0_preparacao_computadores/index.qmd
+          - text: "Aula 1"
+            href: aulas/aula1_/index.qmd
+          - text: "Aula 2"
+            href: aulas/aula2_/index.qmd
+          - text: "Aula 3"
+            href: aulas/aula3_/index.qmd
+      - section: "Listas de exercícios"
+        contents:
+          - text: "Lista 1"
+            href: aulas/lista1/
 format:
   html:
     theme:

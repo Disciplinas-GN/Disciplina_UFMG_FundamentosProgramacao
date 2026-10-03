@@ -1,0 +1,211 @@
+---
+title: "Resolução lista 1"
+execute: 
+  eval: false
+---
+
+# Exercício 1
+
+```{r}
+for (i in 1:(length(abundancia) - 1)) {
+  
+  menor <- i
+  
+  for (j in (i + 1):length(abundancia)) {
+    
+    if (abundancia[j] < abundancia[menor]) {
+      menor <- j
+    }
+  }
+  
+  # Troca as abundâncias
+  temp <- abundancia[i]
+  abundancia[i] <- abundancia[menor]
+  abundancia[menor] <- temp
+  
+  # Troca as espécies
+  temp <- especies[i]
+  especies[i] <- especies[menor]
+  especies[menor] <- temp
+}
+
+especies
+abundancia
+```
+
+# Exercício 2
+
+## Menor valor
+
+```{r}
+temperatura <- c(28.3, 24.1, 31.7, 22.8, 26.5, 29.2)
+menor <- temperatura[1]
+posicao <- 1
+
+for (i in 2:length(temperatura)) {
+  
+  if (temperatura[i] < menor) {
+    menor <- temperatura[i]
+    posicao <- i
+  }
+}
+
+menor
+posicao
+```
+
+## Segundo menor valor
+
+```{r}
+menor <- temperatura[1]
+posicao_menor <- 1
+
+for (i in 2:length(temperatura)) {
+  
+  if (temperatura[i] < menor) {
+    menor <- temperatura[i]
+    posicao_menor <- i
+  }
+}
+
+segundo_menor <- Inf
+posicao_segundo <- NA
+
+for (i in 1:length(temperatura)) {
+  
+  if (i != posicao_menor && temperatura[i] < segundo_menor) {
+    segundo_menor <- temperatura[i]
+    posicao_segundo <- i
+  }
+}
+
+segundo_menor
+posicao_segundo
+```
+
+# Exercício 3
+
+```{r}
+comprimento <- c(12.4, 8.7, 15.2, 6.3, 10.1, 9.5)
+for (i in 1:(length(comprimento) - 1)) {
+  
+  menor <- i
+  
+  for (j in (i + 1):length(comprimento)) {
+    
+    if (comprimento[j] < comprimento[menor]) {
+      menor <- j
+    }
+  }
+  
+  temp <- comprimento[i]
+  comprimento[i] <- comprimento[menor]
+  comprimento[menor] <- temp
+}
+
+comprimento
+```
+
+# Exercício 4
+
+```{r}
+especie <- c(
+  "Panthera onca",
+  "Tapirus terrestris",
+  "Hydrochoerus hydrochaeris",
+  "Myrmecophaga tridactyla",
+  "Chrysocyon brachyurus"
+)
+
+peso <- c(75, 180, 45, 5, 25)
+
+for (i in 1:(length(peso) - 1)) {
+  
+  menor <- i
+  
+  for (j in (i + 1):length(peso)) {
+    
+    if (peso[j] < peso[menor]) {
+      menor <- j
+    }
+  }
+  
+  # Troca peso
+  temp <- peso[i]
+  peso[i] <- peso[menor]
+  peso[menor] <- temp
+  
+  # Troca espécie
+  temp <- especie[i]
+  especie[i] <- especie[menor]
+  especie[menor] <- temp
+}
+
+especie
+peso
+```
+
+# Exercício 5
+
+```{r}
+especie <- c(
+  "Panthera onca",
+  "Tapirus terrestris",
+  "Hydrochoerus hydrochaeris",
+  "Myrmecophaga tridactyla",
+  "Chrysocyon brachyurus"
+)
+
+abundancia <- c(4, 2, 18, 7, 11)
+
+area <- c(300, 1500, 200, 80, 500)
+
+ordenar_dados <- function(especie, abundancia, area, criterio) {
+  
+  if (criterio == "abundancia") {
+    valores <- abundancia
+  }
+  
+  if (criterio == "area") {
+    valores <- area
+  }
+  
+  for (i in 1:(length(valores) - 1)) {
+    
+    menor <- i
+    
+    for (j in (i + 1):length(valores)) {
+      
+      if (valores[j] < valores[menor]) {
+        menor <- j
+      }
+    }
+    
+    # Troca a variável usada para ordenação
+    temp <- valores[i]
+    valores[i] <- valores[menor]
+    valores[menor] <- temp
+    
+    # Troca as informações associadas
+    temp <- especie[i]
+    especie[i] <- especie[menor]
+    especie[menor] <- temp
+    
+    temp <- abundancia[i]
+    abundancia[i] <- abundancia[menor]
+    abundancia[menor] <- temp
+    
+    temp <- area[i]
+    area[i] <- area[menor]
+    area[menor] <- temp
+  }
+  
+  resultado <- data.frame(
+    especie = especie,
+    abundancia = abundancia,
+    area = area
+  )
+  
+  return(resultado)
+}
+```
