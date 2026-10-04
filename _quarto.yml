@@ -11,7 +11,7 @@ website:
         
   sidebar:
     background: "#D9E3E4"
-    logo: "images/icb_logo.png"
+    logo: "images/logo_icb_2.png"
     align: center
     style: "docked"
     search: true
@@ -43,8 +43,10 @@ website:
             href: aulas/aula3_/index.qmd
       - section: "Listas de exercícios"
         contents:
-          - text: "Lista 1"
+          - text: "Lista 1 - ordenação e sequências"
             href: aulas/lista1/
+          - text: "Lista 2 - funções"
+            href: aulas/lista2/
 format:
   html:
     theme:

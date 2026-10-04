@@ -20,6 +20,6 @@ Aqui você encontra os slides apresentados em sala de aula sobre esse tópico
 
 [Tela cheia 📺](slides.qmd)
 
-```{=html}
-<iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe>
-```
+<!-- ```{=html} -->
+<!-- <iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe> -->
+<!-- ``` -->

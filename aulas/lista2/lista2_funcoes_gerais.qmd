@@ -1,0 +1,167 @@
+---
+title: "Lista de exercícios 2 - generalizações e funções"
+author: "Gabriel Nakamura"
+lang: pt-BR
+format:
+  html:
+    code-copy: true
+    code-tools:
+      source: true
+      toggle: true # Opcional: esconde o botão de ocultar/mostrar códigos se não quiser
+---
+
+Essa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados.
+
+# Exercício 1: Transformando um algoritmo em função
+
+Considere os seguintes dados:
+
+```{r}
+especie <- c("Onca", "Anta", "Capivara", "Tamandua", "Lobo-guara")
+
+peso <- c(75, 180, 45, 5, 25)
+```
+
+Na lista anterior, você desenvolveu um algoritmo capaz de ordenar esses dados pela massa corporal.
+Agora transforme esse algoritmo em uma função:
+
+```{r}
+ordenar_peso <- function(especie, peso) {
+  
+  # seu algoritmo
+  
+}
+```
+
+A função deve receber dois vetores:
+
+- `especie`
+- `peso`
+
+# Exercício 2: Testando sua função com novos dados
+
+Utilize sua função ordenar_peso() com os seguintes dados:
+
+```{r}
+especie <- c(
+  "Jaguatirica",
+  "Veado",
+  "Queixada",
+  "Tatu",
+  "Ariranha",
+  "Paca"
+)
+
+peso <- c(14, 65, 32, 4, 20, 8)
+```
+
+Verifique se sua função produz o resultado esperado. Depois, teste sua função com um conjunto de dados criado por você.
+
+::: callout-important
+Uma função verdadeiramente reutilizável não deve depender dos valores específicos utilizados durante seu desenvolvimento.
+:::
+
+# Exercício 3: Ordenação por diferentes critérios
+
+Considere os seguintes dados
+
+```{r}
+especie <- c(
+  "Onca",
+  "Anta",
+  "Capivara",
+  "Tamandua",
+  "Lobo-guara"
+)
+
+abundancia <- c(4, 2, 18, 7, 11)
+
+area <- c(300, 1500, 200, 80, 500)
+```
+
+Crie uma função capaz de ordenar os dados utilizando diferentes critérios.
+A função deve ter o seguinte formato:
+
+```{r}
+ordenar_dados <- function(especie, abundancia, area, criterio) {
+  
+  # seu algoritmo
+  
+}
+```
+
+A função deve permitir ordenar os dados utilizando `abundancia` e `area`. Por exemplo:
+
+```{r}
+ordenar_dados(
+  especie = especie,
+  abundancia = abundancia,
+  area = area,
+  criterio = "abundancia"
+)
+```
+
+Ou 
+
+```{r}
+ordenar_dados(
+  especie = especie,
+  abundancia = abundancia,
+  area = area,
+  criterio = "area"
+)
+```
+
+::: callout-tip
+Comece modificando sua função para aceitar apenas dois critérios. Utilize estruturas de decisão para determinar qual variável deverá ser utilizada pelo algoritmo de ordenação.
+:::
+
+# Exercício 4 - Escolhendo a direção da ordenação
+
+Modifique sua função `ordenar_dados()` para que o usuário também possa escolher se deseja uma ordenação crescente ou decrescente.
+
+A função deverá ter o seguinte formato:
+
+```{r}
+ordenar_dados <- function(especie, abundancia, area, criterio, decrescente) {
+  
+  # seu algoritmo
+  
+}
+```
+
+Por exemplo
+
+```{r}
+ordenar_dados(
+  especie,
+  abundancia,
+  area,
+  criterio = "abundancia",
+  decrescente = FALSE
+)
+```
+
+Deve produzir uma ordenação de abundâncias do menor valor para o maior valor
+
+::: callout-tip
+Continue sem utilizar as funções `sort()`, `order()` ou funções equivalentes. Lembre-se de utilizar loops `for()`, condicionais `if()` ou `ifelse()`
+:::
+
+# Exercício 5 - generalizando o algoritmo
+
+Pense em como você poderia modificar sua função para trabalhar com qualquer vetor numérico utilizado como critério de ordenação, em vez de precisar informar separadamente abundancia e area.
+
+Por exemplo, imagine uma função:
+
+```{r}
+ordenar <- function(dados, criterio, decrescente = FALSE) {
+  
+  # seu algoritmo
+  
+}
+```
+
+Como você poderia utilizar essa função para ordenar um conjunto de dados pela abundância?
+
+E pela área?

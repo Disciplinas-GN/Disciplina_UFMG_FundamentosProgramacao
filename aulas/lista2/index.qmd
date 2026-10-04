@@ -1,0 +1,22 @@
+---
+title: "Lista 2 - Funções gerais"
+lang: pt-BR
+---
+
+# Criando funções
+
+O objetivo desta lista é desenvolver estruturas de funções que podem ser generalizadas para diferentes tipos de dados.
+
+## Objetivos
+
+Ao final desta atividade, você deverá ser capaz de:
+
+- criar e modificar funções;
+- reutilizar funções para diferentes propósitos;
+- compreender a lógica de funções;
+
+## Lista de exercícios
+
+A lista de exercícios desta aula está apresentada abaixo.
+
+{{< include lista2_funcoes_gerais.qmd >}}

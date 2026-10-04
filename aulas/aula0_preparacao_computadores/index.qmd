@@ -1,5 +1,6 @@
 ---
 title: "Instruções iniciais para a disciplina"
+lang: pt-BR
 format:
   html:
     code-copy: true
@@ -8,15 +9,27 @@ format:
       toggle: true # Opcional: esconde o botão de ocultar/mostrar códigos se não quiser
 ---
 
-Para que a disciplina corra de maneira mais suave para todos e todas, é necessário que alguns ajustes iniciais sejam feitos. Durante a disciplina iremos utilizar intensamente atividades práticas que envolvem a escrita e execução de códigos para resolução destes exercícios. Por isso, e para facilitar a entrega e compartilhamento destes exercícios, iremos utilizar algumas ferramentas externas ao moodle.
+Para que a disciplina ocorra de maneira mais suave para todos e todas, é necessário que alguns ajustes iniciais sejam feitos. Durante a disciplina iremos utilizar intensamente atividades práticas que envolvem a escrita e execução de códigos para resolução destes exercícios. Por isso, e para facilitar a entrega e compartilhamento destes exercícios, iremos utilizar algumas ferramentas externas ao moodle.
 
-# Github
+Apesar das ferramentas adicionais a nossa comunicação principal será feita via moodle.
+
+De maneira resumida, você precisa seguir os seguintes passos:
+
+1.  Verifique se seu email está atualizado no moodle. Utilize, preferencialmente, seu email institucional para cadastro nas ferramentas que utilizaremos aqui
+
+2.  Faça uma conta, caso não tenha, no [Github](https://github.com/). Veja na @sec-github como fazer esse cadastro de modo que você tenha os benefícios de estudante, como explicado na @sec-contagithub e na @sec-githubstudent
+
+3.  Após finalizar o passo 2, você deve aceitar o convite enviado para o seu email cadastrado no moodle. Esse email serve para você ingressar no Classroom 50, um sistema que facilita a postagem de códigos no Github e a utilização do Codespaces. Para mais informações sobre o Classroom 50 veja a @sec-classroom50
+
+4.  Inicie o codespaces antes do início da nossa aula presencial. Veja como fazer isso na @sec-codespaces
+
+# Github {#sec-github}
 
 O GitHub é a maior plataforma de hospedagem de código e colaboração do mundo. Como estudante, você tem direito ao GitHub Student Developer Pack, um pacote de benefícios gratuitos oferecido pela empresa e seus parceiros, incluindo acesso ilimitado a ferramentas pagas, domínios gratuitos, e créditos de computação em nuvem (Github Codespaces, que também vamos utilizar).
 
 Este guia orienta desde a criação da sua conta pessoal conta até a solicitação e ativação dos seus benefícios.
 
-## Pré-requisitos
+## Pré-requisitos para pacote de benefícios de estudantes
 
 Antes de iniciar, certifique-se de ter em mãos:
 
@@ -30,23 +43,25 @@ Antes de iniciar, certifique-se de ter em mãos:
 
 Se você já possui uma conta pessoal no GitHub, pode pular para o Passo 2. Caso contrário, siga os passos abaixo:
 
--   Acesse o site oficial: github.com.
+-   Acesse o site oficial: [github.com](https://github.com/).
 
 -   Clique no botão "Sign up" (Cadastrar-se) no canto superior direito.
 
--   Insira seu e-mail. ::: {.callout-tip}
+-   Insira seu e-mail.
 
+::: callout-tip
 Dica Importante
 
-Você pode usar seu e-mail pessoal para criar a conta principal e adicionar o e-mail institucional depois. Isso garante que você não perderá o acesso ao seu perfil após se formar ou quando seu vínculo com a UFMG acabar! :::
+Você pode usar seu e-mail pessoal para criar a conta principal e adicionar o e-mail institucional depois. Isso garante que você não perderá o acesso ao seu perfil após se formar ou quando seu vínculo com a UFMG acabar!
 
 -   Crie uma senha forte e escolha um username (nome de usuário) profissional (ex: nome-sobrenome).
 
 -   Responda ao desafio de verificação de segurança (captcha).
 
 -   Digite o código de verificação enviado para o seu e-mail.
+:::
 
-### Passo 2: Vincular o E-mail Institucional à Conta
+### Passo 2: Vincular o E-mail Institucional à Conta {#sec-contagithub}
 
 Para validar seu status de estudante, seu e-mail acadêmico deve estar associado à sua conta do GitHub, para isso:
 
@@ -60,7 +75,7 @@ Para validar seu status de estudante, seu e-mail acadêmico deve estar associado
 
 -   Acesse a caixa de entrada do seu e-mail acadêmico e clique no link de confirmação enviado pelo GitHub.
 
-### Passo 3: Solicitar o GitHub Student Developer Pack
+### Passo 3: Solicitar benefícios de estudante no Github {#sec-githubstudent}
 
 Com a conta criada e o e-mail verificado, siga o processo de **solicitação do pacote de benefícios**:
 
@@ -82,7 +97,7 @@ Em caso de recusa verifique se o documento enviado tem a data do semestre atual,
 O Github será a plataforma que iremos utilizar para a realização de todas as atividades práticas, por isso a importância de realizar esse cadastro antes do início das aulas
 :::
 
-# Github codespaces
+# Github codespaces {#sec-codespaces}
 
 Para que não tenhamos nenhum problema de configurações distintas em diferentes computadores utilizaremos o Github Codespaces como recurso para realização de práticas e resolução dos exercícios.
 
@@ -110,12 +125,31 @@ knitr::include_graphics("images/codespaces2.png")
 Você fará esse processo de configuração apenas uma vez. Isso pode ser feito a partir de qualquer computador, inclusive o seu pessoal. O importante é que isso seja feito **antes** do início das aulas. Uma vez realizado esse procedimento basta abrir o codespace em qualquer outro computador a partir do repositório do Github como indicado no passo um, com a diferença que ao invés de criar um novo Codespaces, iremos apenas abrir o que já existe
 :::
 
+# Classroom 50 {#sec-classroom50}
+
+Nesta disciplina, utilizaremos o **Classroom 50** para facilitar a configuração do ambiente de programação e a organização dos códigos desenvolvidos ao longo das aulas.
+
+O Classroom 50 automatiza algumas etapas que, de outra forma, precisariam ser realizadas manualmente por cada estudante:
+
+-   **Configuração do GitHub:** conecta sua conta do GitHub à disciplina e configura o acesso necessário para trabalhar com os repositórios.
+-   **Criação do repositório:** cria automaticamente um repositório individual para você armazenar e entregar os códigos desenvolvidos na disciplina.
+-   **Configuração do Codespaces:** prepara um ambiente de desenvolvimento no **GitHub Codespaces**, já associado ao seu repositório.
+-   **Organização das atividades:** permite manter os códigos das diferentes aulas e exercícios em um único repositório, facilitando o acompanhamento do seu trabalho ao longo da disciplina.
+
+### Como funciona
+
+Você não precisará criar manualmente o repositório ou configurar todo o ambiente de programação. Após a configuração inicial, o **Codespaces** será o ambiente utilizado para escrever e executar os códigos em R, enquanto o **GitHub** será utilizado para armazenar e versionar seu trabalho.
+
+Durante a disciplina, você deverá manter seus códigos organizados no repositório criado para você. Dessa forma, o histórico de alterações também poderá ser utilizado para acompanhar o desenvolvimento das atividades.
+
 ## Slides da aula e arquivos de apoio
 
 Aqui você encontra os slides apresentados em aula sobre esse tópico
 
 [Tela cheia 📺](slides.qmd)
 
-```{=html}
-<iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe>
-```
+<!-- ```{=html} -->
+
+<!-- <iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe> -->
+
+<!-- ``` -->

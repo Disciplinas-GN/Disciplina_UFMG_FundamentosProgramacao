@@ -1,16 +1,19 @@
 ---
-title: "Lista de exercícios 1 - comparações, índices e trocas de elementos"
+title: "Lista de exercícios 1 - comparações, índices e correspondências"
 author: "Gabriel Nakamura"
+lang: pt-BR
+format:
+  html:
+    code-copy: true
+    code-tools:
+      source: true
+      toggle: true # Opcional: esconde o botão de ocultar/mostrar códigos se não quiser
 ---
 
-Essa lista tem como objetivo praticar os conceitos vistos na Aula XX sobre 
-    [estruturas de programação](). Utilize os seus conhecimentos sobre 
-    estrutura de armazenamento, estruturas de decisão, estruturas sequencias
-    estruturas de repetição para resolver os próximos exercícios. 
-    
+Essa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre [estruturas de programação](). Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.
+
 ::: callout-important
-> Nunca é demais lembrar, não utilize **nenhuma ferramenta de inteligência 
-    artificial** para resolução destes exercícios.
+> Nunca é demais lembrar, não utilize **nenhuma ferramenta de inteligência artificial** para resolução destes exercícios.
 :::
 
 # Exercício 1: Ordenação de abundâncias
@@ -22,7 +25,7 @@ especies <- c("E1", "E2", "E3", "E4", "E5")
 abundancia <- c(23, 5, 17, 42, 11)
 ```
 
-Tarefa: escreva um algoritmo que ordene as espécies da menor para a maior abundância.
+**Tarefa**: escreva um algoritmo que ordene as espécies da menor para a maior abundância.
 
 ::: callout-important
 > Restrição: não use `sort()`, `order()` ou funções equivalentes.
@@ -36,15 +39,21 @@ Considere:
 temperatura <- c(28.3, 24.1, 31.7, 22.8, 26.5, 29.2)
 ```
 
-a. Em vez de ordenar o vetor inteiro, escreva um algoritmo que encontre o menor valor e sua posição, sem usar `min()` ou `which.min()`.
+a.  Em vez de ordenar o vetor inteiro, escreva um algoritmo que encontre o menor valor e sua posição, sem usar `min()` ou `which.min()`. O resultado deve informar: 
+  - o menor valor;
+  - a posição que esse valor ocupa no vetor
 
-b. Modifique o algoritmo para encontrar o **segundo menor valor**
+b.  Modifique o algoritmo para encontrar o **segundo menor valor**
+
+::: callout-tip
+Pense em como você poderia utilizar índices e comparações para descobrir qual elemento deve ser considerado o menor elemento a cada etapa
+:::
 
 # Exercício 3: Organização de um vetor
 
 Agora transforme o exercício anterior em um algoritmo completo de ordenação.
 
-Dado: 
+Dado:
 
 ```{r}
 comprimento <- c(12.4, 8.7, 15.2, 6.3, 10.1, 9.5)
@@ -52,17 +61,21 @@ comprimento <- c(12.4, 8.7, 15.2, 6.3, 10.1, 9.5)
 
 Escreva um algoritmo que:
 
-a. encontre o menor elemento;
-b. coloque esse elemento na primeira posição;
-c. procure o menor elemento entre os restantes;
-d. coloque-o na segunda posição;
-e. continue até ordenar todo o vetor.
+a.  encontre o menor elemento;
+b.  coloque esse elemento na primeira posição;
+c.  procure o menor elemento entre os restantes;
+d.  coloque-o na segunda posição;
+e.  continue até ordenar todo o vetor.
 
 ::: callout-important
 > Restrição: não use `sort()`, `order()` ou funções equivalentes.
 :::
 
-# Exercício 4: Ordenação com correspondencias 
+::: callout-tip
+esse procedimento é conhecido como ordenação por seleção (selection sort). Tente primeiro resolver o problema utilizando apenas comparações, índices e trocas de elementos.
+:::
+
+# Exercício 4: Ordenação com correspondencias
 
 Dado um conjunto de espécies e seus pesos:
 
@@ -72,39 +85,16 @@ especie <- c("Onca", "Anta", "Capivara", "Tamandua", "Lobo-guara")
 peso <- c(75, 180, 45, 5, 25)
 ```
 
-Ordene os dados pela massa corporal, **sem perder a correspondência** entre espécie e peso.
+Ordene os dados pela massa corporal, **sem perder a correspondência** entre espécie e peso. Por exemplo, se você trocar a posição de dois valores de `peso`, deverá realizar as trocas correspondentes em `especie`.
 
-# Exercício 5: Generalizando ordenações utilizando funções
+Ao final, seu algoritmo deve produzir algo equivalente a 
 
-Considere os seguintes dados:
-
-```{r}
-especie <- c("Onca", "Anta", "Capivara", "Tamandua", "Lobo-guara")
-
-abundancia <- c(4, 2, 18, 7, 11)
-area <- c(300, 1500, 200, 80, 500)
+```{r eval=FALSE}
+Tamandua     5
+Lobo-guara  25
+Capivara    45
+Onca        75
+Anta        180
 ```
 
-Crie uma função que apresenta o seguinte formato geral:
-
-```{r}
-ordenar_dados <- function(especie, abundancia, area, criterio) {
-    
-    # seu algoritmo
-    
-}
-```
-
-Essa função deve permitir ordenar os dados seguindo diferentes critérios
-
-Por exemplo:
-
-a. Maior abundância primeiro
-b. Menor área primeiro
-
-::: callout-note
-> Comece o exercício ordenando apenas pela abundância, depois tente generalizar
-    a função para receber o critério `area`. Utilize o argumento `criterio`
-    para identificar qual será a variável que será utilizada para ordenar 
-:::
 

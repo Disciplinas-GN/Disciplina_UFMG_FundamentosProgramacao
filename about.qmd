@@ -4,8 +4,14 @@ title: "Sobre o curso"
 
 O conteúdo nesse sítio tem como objetivo servir como material de apoio para a disciplina **Fundamentos de programação para Ciências Biológicas**, oferecida como disciplina eletiva no Departamento de Genética, Ecologia e Evolução da Universidade Federal de Minas Gerais, ministrada por mim, [Gabriel Nakamura](http://lattes.cnpq.br/2456515948049565).
 
-Aqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja [esta página]().
+Aqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja [esta página](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/).
 
+Veja página de [**preparação para a disciplina**](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula0_preparacao_computadores/) para saber o que você precisa fazer
+antes do início das aulas presenciais.
+
+## Avaliação
+
+A avaliação da disciplina será feita a partir de listas de exercícios (três listas) e uma avaliação final. As instruções detalhadas da avaliação final podem ser acessadas [aqui]()
 
 ## Professores
 
@@ -13,5 +19,5 @@ Aqui você irá encontrar os materiais de apoio e exercícios que serão realiza
 ![Gabriel Nakamura](/images/Gabriel_Nakamura.jpg){width="200px"}
 :::
 
-Gabriel é professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tem graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, ecologia de comunidades e reprodutibilidade em pesquisa. Me interesso também por vieses no conhecimento biológico e na produção científica, sobretudo na comparação entre norte e sul globais, visando promover equidade, diversidade e inclusão na ciência. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha [página profissional](https://gabrielnakamura.netlify.app/)
+Sou professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tenho graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, macroecologia e reprodutibilidade computacional em pesquisa. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha [página profissional](https://gabrielnakamura.netlify.app/)
 

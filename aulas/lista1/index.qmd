@@ -1,0 +1,24 @@
+---
+title: "Lista 1 - comparações, índices e trocas de elementos"
+lang: pt-BR
+---
+
+# Ordenação de vetores e sequências
+
+Nesta lista você vai praticar fundamentos de programação que envolvem estruturas de dados básicas, com foco em vetores, índices e sequências.
+
+## Objetivos
+
+Ao final desta atividade, você deverá ser capaz de:
+
+- criar e manipular vetores;
+- acessar elementos de um vetor utilizando índices;
+- gerar sequências;
+- compreender a lógica de algoritmos de ordenação;
+- implementar uma ordenação de vetor sem utilizar funções prontas de ordenação.
+
+## Lista de exercícios
+
+A lista de exercícios desta aula está apresentada abaixo.
+
+{{< include lista_1_ordenacao_indices_seq.qmd >}}

@@ -4,18 +4,18 @@
     "href": "aulas/aula0_preparacao_computadores/index.html",
     "title": "Instruções iniciais para a disciplina",
     "section": "",
-    "text": "Para que a disciplina corra de maneira mais suave para todos e todas, é necessário que alguns ajustes iniciais sejam feitos. Durante a disciplina iremos utilizar intensamente atividades práticas que envolvem a escrita e execução de códigos para resolução destes exercícios. Por isso, e para facilitar a entrega e compartilhamento destes exercícios, iremos utilizar algumas ferramentas externas ao moodle.",
+    "text": "Para que a disciplina ocorra de maneira mais suave para todos e todas, é necessário que alguns ajustes iniciais sejam feitos. Durante a disciplina iremos utilizar intensamente atividades práticas que envolvem a escrita e execução de códigos para resolução destes exercícios. Por isso, e para facilitar a entrega e compartilhamento destes exercícios, iremos utilizar algumas ferramentas externas ao moodle.\nApesar das ferramentas adicionais a nossa comunicação principal será feita via moodle.\nDe maneira resumida, você precisa seguir os seguintes passos:",
     "crumbs": [
       "Aulas",
       "Aula 0 - Preparação para início da disciplina"
     ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos",
-    "href": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos",
+    "objectID": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos-para-pacote-de-benefícios-de-estudantes",
+    "href": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos-para-pacote-de-benefícios-de-estudantes",
     "title": "Instruções iniciais para a disciplina",
-    "section": "Pré-requisitos",
-    "text": "Pré-requisitos\nAntes de iniciar, certifique-se de ter em mãos:\n\nEmail Institucional: Acesso ao seu e-mail fornecido pela instituição de ensino (geralmente terminado em .edu.br ou domínio oficial da escola/universidade). Para a maioria isso corresponde ao email com domínio @ufmg\nComprovante de Vínculo: Foto ou PDF de um documento que comprove que você está matriculado no semestre atual. Exemplos válidos são: Carteirinha de estudante com data de validade visível, declaração de matrícula recente ou histórico escolar do período atual.\nDispositivo com Câmera: Celular ou computador com webcam (o GitHub pode exigir uma foto do seu comprovante enviada em tempo real).\n\n\nPasso 1: Criar uma Conta no GitHub\nSe você já possui uma conta pessoal no GitHub, pode pular para o Passo 2. Caso contrário, siga os passos abaixo:\n\nAcesse o site oficial: github.com.\nClique no botão “Sign up” (Cadastrar-se) no canto superior direito.\nInsira seu e-mail. ::: {.callout-tip}\n\nDica Importante\nVocê pode usar seu e-mail pessoal para criar a conta principal e adicionar o e-mail institucional depois. Isso garante que você não perderá o acesso ao seu perfil após se formar ou quando seu vínculo com a UFMG acabar! :::\n\nCrie uma senha forte e escolha um username (nome de usuário) profissional (ex: nome-sobrenome).\nResponda ao desafio de verificação de segurança (captcha).\nDigite o código de verificação enviado para o seu e-mail.\n\n\n\nPasso 2: Vincular o E-mail Institucional à Conta\nPara validar seu status de estudante, seu e-mail acadêmico deve estar associado à sua conta do GitHub, para isso:\n\nFaça login na sua conta no GitHub.\nClique na sua foto de perfil (canto superior direito) e vá em Settings (Configurações).\nNo menu esquerdo, clique em Emails.\nEm Add email address, digite seu e-mail institucional e clique em Add.\nAcesse a caixa de entrada do seu e-mail acadêmico e clique no link de confirmação enviado pelo GitHub.\n\n\n\nPasso 3: Solicitar o GitHub Student Developer Pack\nCom a conta criada e o e-mail verificado, siga o processo de solicitação do pacote de benefícios:\n\nAcesse o portal de do GitHub: https://education.github.com/pack?ref=apidog.com\nEm “Select your academic status”, selecione a opção Student como seu status\nNa janela aberta, indique a insituição que você faz parte, selecione e confirme\nFaça um upload de um documento com foto que confirme seu status como estudante. Nesse momento você precisará permitir o uso da sua câmera pelo site. Certifique-se de que o seu nome completo, nome da instituição e data de validade/semestre atual estejam visíveis e legíveis.\nEnvie a inscrição e aguarde a aprovação\n\nA verificação pode levar de poucos minutos até alguns dias, dependendo da demanda e da clareza dos documentos enviados. Você receberá um e-mail informando se seu pedido foi aprovado ou se necessita de correções.\nEm caso de recusa verifique se o documento enviado tem a data do semestre atual, se o nome da escola bate exatamente com a sua seleção ou tente realizar o processo conectado na rede Wi-Fi da sua instituição (se disponível).\n\n\n\n\n\n\nImportant\n\n\n\nO Github será a plataforma que iremos utilizar para a realização de todas as atividades práticas, por isso a importância de realizar esse cadastro antes do início das aulas",
+    "section": "Pré-requisitos para pacote de benefícios de estudantes",
+    "text": "Pré-requisitos para pacote de benefícios de estudantes\nAntes de iniciar, certifique-se de ter em mãos:\n\nEmail Institucional: Acesso ao seu e-mail fornecido pela instituição de ensino (geralmente terminado em .edu.br ou domínio oficial da escola/universidade). Para a maioria isso corresponde ao email com domínio @ufmg\nComprovante de Vínculo: Foto ou PDF de um documento que comprove que você está matriculado no semestre atual. Exemplos válidos são: Carteirinha de estudante com data de validade visível, declaração de matrícula recente ou histórico escolar do período atual.\nDispositivo com Câmera: Celular ou computador com webcam (o GitHub pode exigir uma foto do seu comprovante enviada em tempo real).\n\n\nPasso 1: Criar uma Conta no GitHub\nSe você já possui uma conta pessoal no GitHub, pode pular para o Passo 2. Caso contrário, siga os passos abaixo:\n\nAcesse o site oficial: github.com.\nClique no botão “Sign up” (Cadastrar-se) no canto superior direito.\nInsira seu e-mail.\n\n\n\n\n\n\n\nDica\n\n\n\nDica Importante\nVocê pode usar seu e-mail pessoal para criar a conta principal e adicionar o e-mail institucional depois. Isso garante que você não perderá o acesso ao seu perfil após se formar ou quando seu vínculo com a UFMG acabar!\n\nCrie uma senha forte e escolha um username (nome de usuário) profissional (ex: nome-sobrenome).\nResponda ao desafio de verificação de segurança (captcha).\nDigite o código de verificação enviado para o seu e-mail.\n\n\n\n\n\nPasso 2: Vincular o E-mail Institucional à Conta\nPara validar seu status de estudante, seu e-mail acadêmico deve estar associado à sua conta do GitHub, para isso:\n\nFaça login na sua conta no GitHub.\nClique na sua foto de perfil (canto superior direito) e vá em Settings (Configurações).\nNo menu esquerdo, clique em Emails.\nEm Add email address, digite seu e-mail institucional e clique em Add.\nAcesse a caixa de entrada do seu e-mail acadêmico e clique no link de confirmação enviado pelo GitHub.\n\n\n\nPasso 3: Solicitar benefícios de estudante no Github\nCom a conta criada e o e-mail verificado, siga o processo de solicitação do pacote de benefícios:\n\nAcesse o portal de do GitHub: https://education.github.com/pack?ref=apidog.com\nEm “Select your academic status”, selecione a opção Student como seu status\nNa janela aberta, indique a insituição que você faz parte, selecione e confirme\nFaça um upload de um documento com foto que confirme seu status como estudante. Nesse momento você precisará permitir o uso da sua câmera pelo site. Certifique-se de que o seu nome completo, nome da instituição e data de validade/semestre atual estejam visíveis e legíveis.\nEnvie a inscrição e aguarde a aprovação\n\nA verificação pode levar de poucos minutos até alguns dias, dependendo da demanda e da clareza dos documentos enviados. Você receberá um e-mail informando se seu pedido foi aprovado ou se necessita de correções.\nEm caso de recusa verifique se o documento enviado tem a data do semestre atual, se o nome da escola bate exatamente com a sua seleção ou tente realizar o processo conectado na rede Wi-Fi da sua instituição (se disponível).\n\n\n\n\n\n\nImportante\n\n\n\nO Github será a plataforma que iremos utilizar para a realização de todas as atividades práticas, por isso a importância de realizar esse cadastro antes do início das aulas",
     "crumbs": [
       "Aulas",
       "Aula 0 - Preparação para início da disciplina"
@@ -26,7 +26,7 @@
     "href": "aulas/aula0_preparacao_computadores/index.html#como-iniciar-o-seu-codespaces",
     "title": "Instruções iniciais para a disciplina",
     "section": "Como iniciar o seu codespaces",
-    "text": "Como iniciar o seu codespaces\nComo ele funciona na prática durante o curso?\n\nA partir de um repositório modelo disponibilizado no GitHub. Você clica no botão verde Code, na aba Codespaces clique em Create codespace on main, como mostrado na imagem abaixo:\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\n\nEm poucos segundos (pode demorar mais ou menos dependendo da conexão de internet), uma tela exatamente igual ao VS Code se abre no navegador. Todas as linguagens, ferramentas, extensões e arquivos necessários para as aulas e tarefas já vêm instalados e testados. A partir daqui basta iniciar os seus códigos e exercícios\nSeu progresso fica salvo na nuvem. Se você começar um trabalho no laboratório da universidade, pode fechá-lo e continuar exatamente de onde parou na sua casa. Ou abri-lô de novo quando quiser retomar o trabalho. Para abrir novamente o codespaces basta seguir os passos da indicados no passo 1 mas agora você verá um nome para o codespaces, basta clicar nele que será iniciado\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\n\n\n\n\n\n\nImportant\n\n\n\nVocê fará esse processo de configuração apenas uma vez. Isso pode ser feito a partir de qualquer computador, inclusive o seu pessoal. O importante é que isso seja feito antes do início das aulas. Uma vez realizado esse procedimento basta abrir o codespace em qualquer outro computador a partir do repositório do Github como indicado no passo um, com a diferença que ao invés de criar um novo Codespaces, iremos apenas abrir o que já existe",
+    "text": "Como iniciar o seu codespaces\nComo ele funciona na prática durante o curso?\n\nA partir de um repositório modelo disponibilizado no GitHub. Você clica no botão verde Code, na aba Codespaces clique em Create codespace on main, como mostrado na imagem abaixo:\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\n\nEm poucos segundos (pode demorar mais ou menos dependendo da conexão de internet), uma tela exatamente igual ao VS Code se abre no navegador. Todas as linguagens, ferramentas, extensões e arquivos necessários para as aulas e tarefas já vêm instalados e testados. A partir daqui basta iniciar os seus códigos e exercícios\nSeu progresso fica salvo na nuvem. Se você começar um trabalho no laboratório da universidade, pode fechá-lo e continuar exatamente de onde parou na sua casa. Ou abri-lô de novo quando quiser retomar o trabalho. Para abrir novamente o codespaces basta seguir os passos da indicados no passo 1 mas agora você verá um nome para o codespaces, basta clicar nele que será iniciado\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\n\n\n\n\n\n\nImportante\n\n\n\nVocê fará esse processo de configuração apenas uma vez. Isso pode ser feito a partir de qualquer computador, inclusive o seu pessoal. O importante é que isso seja feito antes do início das aulas. Uma vez realizado esse procedimento basta abrir o codespace em qualquer outro computador a partir do repositório do Github como indicado no passo um, com a diferença que ao invés de criar um novo Codespaces, iremos apenas abrir o que já existe",
     "crumbs": [
       "Aulas",
       "Aula 0 - Preparação para início da disciplina"
@@ -88,6 +88,27 @@
     ]
   },
   {
+    "objectID": "aulas/lista2/index.html",
+    "href": "aulas/lista2/index.html",
+    "title": "Lista de exercícios 2 - generalizações e funções",
+    "section": "",
+    "text": "O objetivo desta lista é desenvolver estruturas de funções que podem ser generalizadas para diferentes tipos de dados.\n\n\nAo final desta atividade, você deverá ser capaz de:\n\ncriar e modificar funções;\nreutilizar funções para diferentes propósitos;\ncompreender a lógica de funções;\n\n\n\n\nA lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados."
+  },
+  {
+    "objectID": "aulas/lista2/index.html#objetivos",
+    "href": "aulas/lista2/index.html#objetivos",
+    "title": "Lista de exercícios 2 - generalizações e funções",
+    "section": "",
+    "text": "Ao final desta atividade, você deverá ser capaz de:\n\ncriar e modificar funções;\nreutilizar funções para diferentes propósitos;\ncompreender a lógica de funções;"
+  },
+  {
+    "objectID": "aulas/lista2/index.html#lista-de-exercícios",
+    "href": "aulas/lista2/index.html#lista-de-exercícios",
+    "title": "Lista de exercícios 2 - generalizações e funções",
+    "section": "",
+    "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados."
+  },
+  {
     "objectID": "aulas/aula3_/index.html",
     "href": "aulas/aula3_/index.html",
     "title": "Aula 3",
@@ -129,6 +150,111 @@
     "title": "Resolução lista 1",
     "section": "Segundo menor valor",
     "text": "Segundo menor valor\n\nmenor &lt;- temperatura[1]\nposicao_menor &lt;- 1\n\nfor (i in 2:length(temperatura)) {\n  \n  if (temperatura[i] &lt; menor) {\n    menor &lt;- temperatura[i]\n    posicao_menor &lt;- i\n  }\n}\n\nsegundo_menor &lt;- Inf\nposicao_segundo &lt;- NA\n\nfor (i in 1:length(temperatura)) {\n  \n  if (i != posicao_menor && temperatura[i] &lt; segundo_menor) {\n    segundo_menor &lt;- temperatura[i]\n    posicao_segundo &lt;- i\n  }\n}\n\nsegundo_menor\nposicao_segundo"
+  },
+  {
+    "objectID": "aulas/lista1/lista_1_ordenacao_indices_seq.html",
+    "href": "aulas/lista1/lista_1_ordenacao_indices_seq.html",
+    "title": "Lista de exercícios 1 - comparações, índices e correspondências",
+    "section": "",
+    "text": "Essa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios.\n\n\n\n\nExercício 1: Ordenação de abundâncias\nVocê amostrou cinco espécies de uma comunidade e obteve as seguintes abundâncias:\n\nespecies &lt;- c(\"E1\", \"E2\", \"E3\", \"E4\", \"E5\")\nabundancia &lt;- c(23, 5, 17, 42, 11)\n\nTarefa: escreva um algoritmo que ordene as espécies da menor para a maior abundância.\n\n\n\n\n\n\nImportante\n\n\n\n\nRestrição: não use sort(), order() ou funções equivalentes.\n\n\n\n\n\nExercício 2: Encontrando o menor elemento\nConsidere:\n\ntemperatura &lt;- c(28.3, 24.1, 31.7, 22.8, 26.5, 29.2)\n\n\nEm vez de ordenar o vetor inteiro, escreva um algoritmo que encontre o menor valor e sua posição, sem usar min() ou which.min(). O resultado deve informar:\n\n\no menor valor;\na posição que esse valor ocupa no vetor\n\n\nModifique o algoritmo para encontrar o segundo menor valor\n\n\n\n\n\n\n\nDica\n\n\n\nPense em como você poderia utilizar índices e comparações para descobrir qual elemento deve ser considerado o menor elemento a cada etapa\n\n\n\n\nExercício 3: Organização de um vetor\nAgora transforme o exercício anterior em um algoritmo completo de ordenação.\nDado:\n\ncomprimento &lt;- c(12.4, 8.7, 15.2, 6.3, 10.1, 9.5)\n\nEscreva um algoritmo que:\n\nencontre o menor elemento;\ncoloque esse elemento na primeira posição;\nprocure o menor elemento entre os restantes;\ncoloque-o na segunda posição;\ncontinue até ordenar todo o vetor.\n\n\n\n\n\n\n\nImportante\n\n\n\n\nRestrição: não use sort(), order() ou funções equivalentes.\n\n\n\n\n\n\n\n\n\nDica\n\n\n\nesse procedimento é conhecido como ordenação por seleção (selection sort). Tente primeiro resolver o problema utilizando apenas comparações, índices e trocas de elementos.\n\n\n\n\nExercício 4: Ordenação com correspondencias\nDado um conjunto de espécies e seus pesos:\n\nespecie &lt;- c(\"Onca\", \"Anta\", \"Capivara\", \"Tamandua\", \"Lobo-guara\")\n\npeso &lt;- c(75, 180, 45, 5, 25)\n\nOrdene os dados pela massa corporal, sem perder a correspondência entre espécie e peso. Por exemplo, se você trocar a posição de dois valores de peso, deverá realizar as trocas correspondentes em especie.\nAo final, seu algoritmo deve produzir algo equivalente a\n\nTamandua     5\nLobo-guara  25\nCapivara    45\nOnca        75\nAnta        180"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre o curso",
+    "section": "",
+    "text": "O conteúdo nesse sítio tem como objetivo servir como material de apoio para a disciplina Fundamentos de programação para Ciências Biológicas, oferecida como disciplina eletiva no Departamento de Genética, Ecologia e Evolução da Universidade Federal de Minas Gerais, ministrada por mim, Gabriel Nakamura.\nAqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja esta página.\nVeja página de preparação para a disciplina para saber o que você precisa fazer antes do início das aulas presenciais.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "about.html#avaliação",
+    "href": "about.html#avaliação",
+    "title": "Sobre o curso",
+    "section": "Avaliação",
+    "text": "Avaliação\nA avaliação da disciplina será feita a partir de listas de exercícios (três listas) e uma avaliação final. As instruções detalhadas da avaliação final podem ser acessadas aqui",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "about.html#professores",
+    "href": "about.html#professores",
+    "title": "Sobre o curso",
+    "section": "Professores",
+    "text": "Professores\n\n\n\n\nGabriel Nakamura\n\n\n\nSou professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tenho graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, macroecologia e reprodutibilidade computacional em pesquisa. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha página profissional",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Fundamentos de Programação para Ciências Biológicas",
+    "section": "",
+    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nRoteiros e códigos\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Cronograma do curso"
+    ]
+  },
+  {
+    "objectID": "links.html",
+    "href": "links.html",
+    "title": "Links para materiais",
+    "section": "",
+    "text": "Aqui vocês irão encontrar links para materiais abertos sobre ecologia filogenética e outros assuntos relacionados.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "links.html#livros-e-materiais-didáticos",
+    "href": "links.html#livros-e-materiais-didáticos",
+    "title": "Links para materiais",
+    "section": "Livros e materiais didáticos",
+    "text": "Livros e materiais didáticos\n\nPhylogenetic Biology por Cassey Dunn",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "links.html#ferramental",
+    "href": "links.html#ferramental",
+    "title": "Links para materiais",
+    "section": "Ferramental",
+    "text": "Ferramental\n\nCRAN Task View: Phylogenetics: compilado de pacotes em R voltados para filogenômica, ecologia filogenética, macroevolução e outros assuntos relacionados.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "aulas/lista1/index.html",
+    "href": "aulas/lista1/index.html",
+    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
+    "section": "",
+    "text": "Nesta lista você vai praticar fundamentos de programação que envolvem estruturas de dados básicas, com foco em vetores, índices e sequências.\n\n\nAo final desta atividade, você deverá ser capaz de:\n\ncriar e manipular vetores;\nacessar elementos de um vetor utilizando índices;\ngerar sequências;\ncompreender a lógica de algoritmos de ordenação;\nimplementar uma ordenação de vetor sem utilizar funções prontas de ordenação.\n\n\n\n\nA lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
+  },
+  {
+    "objectID": "aulas/lista1/index.html#objetivos",
+    "href": "aulas/lista1/index.html#objetivos",
+    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
+    "section": "",
+    "text": "Ao final desta atividade, você deverá ser capaz de:\n\ncriar e manipular vetores;\nacessar elementos de um vetor utilizando índices;\ngerar sequências;\ncompreender a lógica de algoritmos de ordenação;\nimplementar uma ordenação de vetor sem utilizar funções prontas de ordenação."
+  },
+  {
+    "objectID": "aulas/lista1/index.html#lista-de-exercícios",
+    "href": "aulas/lista1/index.html#lista-de-exercícios",
+    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
+    "section": "",
+    "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
   },
   {
     "objectID": "aulas/aula3_/slides.html#classificação-de-métricas-de-diversidade",
@@ -234,6 +360,13 @@
     "title": "Métricas de diversidade filogenética",
     "section": "Métricas de regularidade",
     "text": "Métricas de regularidade"
+  },
+  {
+    "objectID": "aulas/lista2/lista2_funcoes_gerais.html",
+    "href": "aulas/lista2/lista2_funcoes_gerais.html",
+    "title": "Lista de exercícios 2 - generalizações e funções",
+    "section": "",
+    "text": "Essa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados.\n\nExercício 1: Transformando um algoritmo em função\nConsidere os seguintes dados:\n\nespecie &lt;- c(\"Onca\", \"Anta\", \"Capivara\", \"Tamandua\", \"Lobo-guara\")\n\npeso &lt;- c(75, 180, 45, 5, 25)\n\nNa lista anterior, você desenvolveu um algoritmo capaz de ordenar esses dados pela massa corporal. Agora transforme esse algoritmo em uma função:\n\nordenar_peso &lt;- function(especie, peso) {\n  \n  # seu algoritmo\n  \n}\n\nA função deve receber dois vetores:\n\nespecie\npeso\n\n\n\nExercício 2: Testando sua função com novos dados\nUtilize sua função ordenar_peso() com os seguintes dados:\n\nespecie &lt;- c(\n  \"Jaguatirica\",\n  \"Veado\",\n  \"Queixada\",\n  \"Tatu\",\n  \"Ariranha\",\n  \"Paca\"\n)\n\npeso &lt;- c(14, 65, 32, 4, 20, 8)\n\nVerifique se sua função produz o resultado esperado. Depois, teste sua função com um conjunto de dados criado por você.\n\n\n\n\n\n\nImportante\n\n\n\nUma função verdadeiramente reutilizável não deve depender dos valores específicos utilizados durante seu desenvolvimento.\n\n\n\n\nExercício 3: Ordenação por diferentes critérios\nConsidere os seguintes dados\n\nespecie &lt;- c(\n  \"Onca\",\n  \"Anta\",\n  \"Capivara\",\n  \"Tamandua\",\n  \"Lobo-guara\"\n)\n\nabundancia &lt;- c(4, 2, 18, 7, 11)\n\narea &lt;- c(300, 1500, 200, 80, 500)\n\nCrie uma função capaz de ordenar os dados utilizando diferentes critérios. A função deve ter o seguinte formato:\n\nordenar_dados &lt;- function(especie, abundancia, area, criterio) {\n  \n  # seu algoritmo\n  \n}\n\nA função deve permitir ordenar os dados utilizando abundancia e area. Por exemplo:\n\nordenar_dados(\n  especie = especie,\n  abundancia = abundancia,\n  area = area,\n  criterio = \"abundancia\"\n)\n\nNULL\n\n\nOu\n\nordenar_dados(\n  especie = especie,\n  abundancia = abundancia,\n  area = area,\n  criterio = \"area\"\n)\n\nNULL\n\n\n\n\n\n\n\n\nDica\n\n\n\nComece modificando sua função para aceitar apenas dois critérios. Utilize estruturas de decisão para determinar qual variável deverá ser utilizada pelo algoritmo de ordenação.\n\n\n\n\nExercício 4 - Escolhendo a direção da ordenação\nModifique sua função ordenar_dados() para que o usuário também possa escolher se deseja uma ordenação crescente ou decrescente.\nA função deverá ter o seguinte formato:\n\nordenar_dados &lt;- function(especie, abundancia, area, criterio, decrescente) {\n  \n  # seu algoritmo\n  \n}\n\nPor exemplo\n\nordenar_dados(\n  especie,\n  abundancia,\n  area,\n  criterio = \"abundancia\",\n  decrescente = FALSE\n)\n\nNULL\n\n\nDeve produzir uma ordenação de abundâncias do menor valor para o maior valor\n\n\n\n\n\n\nDica\n\n\n\nContinue sem utilizar as funções sort(), order() ou funções equivalentes. Lembre-se de utilizar loops for(), condicionais if() ou ifelse()\n\n\n\n\nExercício 5 - generalizando o algoritmo\nPense em como você poderia modificar sua função para trabalhar com qualquer vetor numérico utilizado como critério de ordenação, em vez de precisar informar separadamente abundancia e area.\nPor exemplo, imagine uma função:\n\nordenar &lt;- function(dados, criterio, decrescente = FALSE) {\n  \n  # seu algoritmo\n  \n}\n\nComo você poderia utilizar essa função para ordenar um conjunto de dados pela abundância?\nE pela área?"
   },
   {
     "objectID": "aulas/aula1_/slides.html#arvores-filogenéticas-o-que-são",
@@ -731,71 +864,5 @@
     "title": "Ecologia evolutiva",
     "section": "Uma brevíssima explicação sobre likelihood",
     "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Sobre o curso",
-    "section": "",
-    "text": "O conteúdo nesse sítio tem como objetivo servir como material de apoio para a disciplina Fundamentos de programação para Ciências Biológicas, oferecida como disciplina eletiva no Departamento de Genética, Ecologia e Evolução da Universidade Federal de Minas Gerais, ministrada por mim, Gabriel Nakamura.\nAqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja esta página.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "about.html#professores",
-    "href": "about.html#professores",
-    "title": "Sobre o curso",
-    "section": "Professores",
-    "text": "Professores\n\n\n\n\nGabriel Nakamura\n\n\n\nGabriel é professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tem graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, ecologia de comunidades e reprodutibilidade em pesquisa. Me interesso também por vieses no conhecimento biológico e na produção científica, sobretudo na comparação entre norte e sul globais, visando promover equidade, diversidade e inclusão na ciência. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha página profissional",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Fundamentos de Programação para Ciências Biológicas",
-    "section": "",
-    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nRoteiros e códigos\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Cronograma do curso"
-    ]
-  },
-  {
-    "objectID": "links.html",
-    "href": "links.html",
-    "title": "Links para materiais",
-    "section": "",
-    "text": "Aqui vocês irão encontrar links para materiais abertos sobre ecologia filogenética e outros assuntos relacionados.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "links.html#livros-e-materiais-didáticos",
-    "href": "links.html#livros-e-materiais-didáticos",
-    "title": "Links para materiais",
-    "section": "Livros e materiais didáticos",
-    "text": "Livros e materiais didáticos\n\nPhylogenetic Biology por Cassey Dunn",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "links.html#ferramental",
-    "href": "links.html#ferramental",
-    "title": "Links para materiais",
-    "section": "Ferramental",
-    "text": "Ferramental\n\nCRAN Task View: Phylogenetics: compilado de pacotes em R voltados para filogenômica, ecologia filogenética, macroevolução e outros assuntos relacionados.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
   }
 ]
