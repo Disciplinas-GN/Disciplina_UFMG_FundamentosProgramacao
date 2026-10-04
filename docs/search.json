@@ -37,7 +37,7 @@
     "href": "aulas/aula0_preparacao_computadores/index.html#slides-da-aula-e-arquivos-de-apoio",
     "title": "Instruções iniciais para a disciplina",
     "section": "Slides da aula e arquivos de apoio",
-    "text": "Slides da aula e arquivos de apoio\nAqui você encontra os slides apresentados em aula sobre esse tópico\nTela cheia 📺",
+    "text": "Slides da aula e arquivos de apoio\nAqui você encontra os slides apresentados em aula sobre esse tópico\n\n \n\nAbrir o PDF em uma nova página",
     "crumbs": [
       "Aulas",
       "Aula 0 - Preparação para início da disciplina"
@@ -81,7 +81,7 @@
     "href": "aulas/aula1_/index.html#slides-da-aula-e-arquivos-de-apoio",
     "title": "Aula 1 -",
     "section": "Slides da aula e arquivos de apoio",
-    "text": "Slides da aula e arquivos de apoio\n 📥 Download dos scripts \nAqui você encontra os slides apresentados em aula sobre esse tópico\nTela cheia 📺",
+    "text": "Slides da aula e arquivos de apoio",
     "crumbs": [
       "Aulas",
       "Aula 1"
@@ -864,5 +864,16 @@
     "title": "Ecologia evolutiva",
     "section": "Uma brevíssima explicação sobre likelihood",
     "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#material-da-aula",
+    "href": "aulas/aula1_/index.html#material-da-aula",
+    "title": "Aula 1 -",
+    "section": "Material da aula",
+    "text": "Material da aula\n\n\n\n\nAbrir o PDF em uma nova página",
+    "crumbs": [
+      "Aulas",
+      "Aula 1"
+    ]
   }
 ]

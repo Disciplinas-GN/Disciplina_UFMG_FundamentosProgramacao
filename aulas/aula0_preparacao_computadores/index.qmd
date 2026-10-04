@@ -146,10 +146,13 @@ Durante a disciplina, você deverá manter seus códigos organizados no reposit�
 
 Aqui você encontra os slides apresentados em aula sobre esse tópico
 
-[Tela cheia 📺](slides.qmd)
+<div style="width: 100%; height: 1000px;">
+  <iframe 
+    src="arquivos/Aula1_Algoritmos_Logica.pdf"
+    width="100%"
+    height="100%"
+    style="border: none;">
+  </iframe>
+</div>
 
-<!-- ```{=html} -->
-
-<!-- <iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe> -->
-
-<!-- ``` -->
+[**Abrir o PDF em uma nova página**](arquivos/Aula1_Algoritmos_Logica.pdf){target="_blank"}
