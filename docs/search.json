@@ -88,6 +88,17 @@
     ]
   },
   {
+    "objectID": "aulas/aula1_/index.html#material-da-aula",
+    "href": "aulas/aula1_/index.html#material-da-aula",
+    "title": "Aula 1 -",
+    "section": "Material da aula",
+    "text": "Material da aula\n\n\n\n\nAbrir o PDF em uma nova página",
+    "crumbs": [
+      "Aulas",
+      "Aula 1"
+    ]
+  },
+  {
     "objectID": "aulas/lista2/index.html",
     "href": "aulas/lista2/index.html",
     "title": "Lista de exercícios 2 - generalizações e funções",
@@ -864,16 +875,5 @@
     "title": "Ecologia evolutiva",
     "section": "Uma brevíssima explicação sobre likelihood",
     "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula1_/index.html#material-da-aula",
-    "href": "aulas/aula1_/index.html#material-da-aula",
-    "title": "Aula 1 -",
-    "section": "Material da aula",
-    "text": "Material da aula\n\n\n\n\nAbrir o PDF em uma nova página",
-    "crumbs": [
-      "Aulas",
-      "Aula 1"
-    ]
   }
 ]
