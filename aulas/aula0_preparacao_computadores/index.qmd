@@ -148,9 +148,9 @@ Aqui você encontra os slides apresentados em aula sobre esse tópico
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border: 1px solid #ddd; margin-bottom: 1rem;">
   <iframe 
-    src="arquivos/Aula1_Algoritmos_Logica.pdf" 
+    src="arquivos/Aula0_Introducao_disciplina.pdf" 
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;">
   </iframe>
 </div>
 
-[**Abrir o PDF em uma nova página**](arquivos/Aula1_Algoritmos_Logica.pdf){target="_blank"}
+[**Abrir o PDF em uma nova página**](arquivos/Aula0_Introducao_disciplina.pdf){target="_blank"}
