@@ -35,7 +35,7 @@ website:
         contents:
           - text: "Aula 0 - Preparação para início da disciplina"
             href: aulas/aula0_preparacao_computadores/index.qmd
-          - text: "Aula 1"
+          - text: "Aula 1 - Algoritmos e lógica de programação"
             href: aulas/aula1_/index.qmd
           - text: "Aula 2"
             href: aulas/aula2_/index.qmd
@@ -43,6 +43,8 @@ website:
             href: aulas/aula3_/index.qmd
       - section: "Listas de exercícios"
         contents:
+          - text: "Lista 0 - algoritmos e lógica"
+            href: aulas/lista0/
           - text: "Lista 1 - ordenação e sequências"
             href: aulas/lista1/
           - text: "Lista 2 - funções"

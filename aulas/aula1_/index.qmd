@@ -1,5 +1,5 @@
 ---
-title: "Aula 1 - "
+title: "Aula 1 - Algoritmos e lógica de programação"
 format:
   html:
     code-copy: true
@@ -8,20 +8,15 @@ format:
       toggle: true # Opcional: esconde o botão de ocultar/mostrar códigos se não quiser
 ---
 
-::: callout-note
-Em construção...
-:::
 
 ## Slides da aula e arquivos de apoio
 
 ## Material da aula
 
 ::: {style="width: 100%; height: 80vh;"}
-<iframe 
-    src="arquivos/Aula1_Algoritmos_Logica.pdf"
-    width="100%"
-    height="100%"
-    style="border: none;"> </iframe>
+<iframe src="arquivos/Aula1_Algoritmos_Logica.pdf" width="100%" height="100%" style="border: none;">
+
+</iframe>
 :::
 
 [**Abrir o PDF em uma nova página**](arquivos/Aula1_Algoritmos_Logica.pdf){target="_blank"}
