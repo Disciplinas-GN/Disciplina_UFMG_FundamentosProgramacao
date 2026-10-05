@@ -113,6 +113,8 @@ Como ele funciona na prática durante o curso?
 knitr::include_graphics("images/codespaces1.png")
 ```
 
+Aceitem o convite nesse [link](https://classroom50.org/Disciplinas-GN/fundamentos-de-programacao-c-biologicas/assignments/teste-para-configura/accept) para realizar esse procedimento. 
+
 2.  Em poucos segundos (pode demorar mais ou menos dependendo da conexão de internet), uma tela exatamente igual ao [VS Code](https://code.visualstudio.com/) se abre no navegador. Todas as linguagens, ferramentas, extensões e arquivos necessários para as aulas e tarefas já vêm instalados e testados. A partir daqui basta iniciar os seus códigos e exercícios
 
 3.  Seu progresso fica salvo na nuvem. Se você começar um trabalho no laboratório da universidade, pode fechá-lo e continuar exatamente de onde parou na sua casa. Ou abri-lô de novo quando quiser retomar o trabalho. Para abrir novamente o codespaces basta seguir os passos da indicados no passo 1 mas agora você verá um nome para o codespaces, basta clicar nele que será iniciado
