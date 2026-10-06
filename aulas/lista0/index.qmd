@@ -3,25 +3,29 @@ title: "Lista 0 - Algoritmos e lógica"
 lang: pt-BR
 ---
 
+Para acessar diretamente um template via Github acesse [esse link](https://classroom50.org/Disciplinas-GN/fundamentos-de-programacao-c-biologicas/assignments/algoritmos-e-logica/accept). Aceite o convite e abra o Codespaces como mostrado na [seção de configuração dos Codespaces individuais](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula0_preparacao_computadores/#sec-codespaces).
+
+::: callout-important
+Caso você já tenha criado o seu codespace individual, apenas aceite o link para a tarefa e abra o seu codespace criado anteriormente. Coloque a tarefa na pasta indicada. No caso dessa tarefa o arquivo que você deve preencher é `Classroom_UFMG_Fundamentos_Programacao/pratica0/respostas_pratica0.txt`
+:::
+
+# Objetivo 
+
 Essa lista de exercícios tem como objetivo realizar práticas de lógica que serão importantes para a sequência das aulas. Para resolução você não precisa de nenhuma linguagem de programação, apenas raciocínio lógico e bom-senso. O modo de resolução é livre, mas dê preferência ao formato mostrado em aula, que segue o exemplo mostrado abaixo:
 
-Início
-1. Pegue os valores 100, 67 e 30
-2. Subtrair 67 de 100 e dividir o resultado  por 30
-3. mostrar o resultado final
-FIM
+Início 1. Pegue os valores 100, 67 e 30 2. Subtrair 67 de 100 e dividir o resultado por 30 3. mostrar o resultado final FIM
 
-## Exercício 1 — Descobrindo a moeda falsa
+# Exercício 1 — Descobrindo a moeda falsa
 
 Você possui **cinco moedas aparentemente iguais**, mas sabe que **uma delas é falsa**. A moeda falsa é **mais leve** do que as outras quatro moedas.
 
 Você possui uma **balança de dois pratos**, que permite apenas comparar o peso dos objetos colocados em cada lado. A balança pode indicar que:
 
-* os dois lados têm o mesmo peso;
-* o lado esquerdo é mais leve;
-* o lado direito é mais leve.
+-   os dois lados têm o mesmo peso;
+-   o lado esquerdo é mais leve;
+-   o lado direito é mais leve.
 
-### Tarefa
+## Tarefa
 
 Descreva, na forma de um **algoritmo**, como descobrir qual é a moeda falsa utilizando o **menor número possível de pesagens**.
 
@@ -31,28 +35,37 @@ Dê preferência ao formato utilizado em aula:
 
 **Início**
 
-1. ...
+1.  ...
 
-2. ...
+2.  ...
 
-3. ...
+3.  ...
 
 **FIM**
 
 **Importante:** sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa.
 
-## Exercício 2 - Conpreensão de algoritmos
+# Exercício 2 - Interpretação de algoritmos
 
 Considere o algoritmo
 
 **INÍCIO**
 
-1. Ler os valores de A e B
-2. C <- 0
-3. Enquanto A > B Faça
-4.      Subtraia B de A, coloque o resultado em A e some 1 em C 
-5. Fim Enquanto
-6. Mostre os valores finais de C e de A
+1.  Ler os valores de A e B
+
+2.  C \<- 0
+
+3.  Enquanto A \> B Faça
+
+4.  
+
+    ```         
+     Subtraia B de A, coloque o resultado em A e some 1 em C 
+    ```
+
+5.  Fim Enquanto
+
+6.  Mostre os valores finais de C e de A
 
 **FIM**
 

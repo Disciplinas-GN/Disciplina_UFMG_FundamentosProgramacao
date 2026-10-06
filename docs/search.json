@@ -37,7 +37,7 @@
     "href": "aulas/aula0_preparacao_computadores/index.html#slides-da-aula-e-arquivos-de-apoio",
     "title": "Instruções iniciais para a disciplina",
     "section": "Slides da aula e arquivos de apoio",
-    "text": "Slides da aula e arquivos de apoio\nAqui você encontra os slides apresentados em aula sobre esse tópico\n\n \n\nAbrir o PDF em uma nova página",
+    "text": "Slides da aula e arquivos de apoio\nAqui você encontra os slides apresentados em aula sobre esse tópico\n\n\n\n\nAbrir o PDF em uma nova página",
     "crumbs": [
       "Aulas",
       "Aula 0 - Preparação para início da disciplina"
@@ -124,21 +124,14 @@
     "href": "aulas/lista0/index.html",
     "title": "Lista 0 - Algoritmos e lógica",
     "section": "",
-    "text": "Essa lista de exercícios tem como objetivo realizar práticas de lógica que serão importantes para a sequência das aulas. Para resolução você não precisa de nenhuma linguagem de programação, apenas raciocínio lógico e bom-senso. O modo de resolução é livre, mas dê preferência ao formato mostrado em aula, que segue o exemplo mostrado abaixo:\nInício 1. Pegue os valores 100, 67 e 30 2. Subtrair 67 de 100 e dividir o resultado por 30 3. mostrar o resultado final FIM"
+    "text": "Para acessar diretamente um template via Github acesse esse link. Aceite o convite e abra o Codespaces como mostrado na seção de configuração dos Codespaces individuais."
   },
   {
-    "objectID": "aulas/lista0/index.html#exercício-1-descobrindo-a-moeda-falsa",
-    "href": "aulas/lista0/index.html#exercício-1-descobrindo-a-moeda-falsa",
+    "objectID": "aulas/lista0/index.html#tarefa",
+    "href": "aulas/lista0/index.html#tarefa",
     "title": "Lista 0 - Algoritmos e lógica",
-    "section": "Exercício 1 — Descobrindo a moeda falsa",
-    "text": "Exercício 1 — Descobrindo a moeda falsa\nVocê possui cinco moedas aparentemente iguais, mas sabe que uma delas é falsa. A moeda falsa é mais leve do que as outras quatro moedas.\nVocê possui uma balança de dois pratos, que permite apenas comparar o peso dos objetos colocados em cada lado. A balança pode indicar que:\n\nos dois lados têm o mesmo peso;\no lado esquerdo é mais leve;\no lado direito é mais leve.\n\n\nTarefa\nDescreva, na forma de um algoritmo, como descobrir qual é a moeda falsa utilizando o menor número possível de pesagens.\nVocê não precisa utilizar nenhuma linguagem de programação. Utilize apenas raciocínio lógico e descreva as etapas da solução de forma clara e ordenada.\nDê preferência ao formato utilizado em aula:\nInício\n\n…\n…\n…\n\nFIM\nImportante: sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa."
-  },
-  {
-    "objectID": "aulas/lista0/index.html#exercício-2---conpreensão-de-algoritmos",
-    "href": "aulas/lista0/index.html#exercício-2---conpreensão-de-algoritmos",
-    "title": "Lista 0 - Algoritmos e lógica",
-    "section": "Exercício 2 - Conpreensão de algoritmos",
-    "text": "Exercício 2 - Conpreensão de algoritmos\nConsidere o algoritmo\nINÍCIO\n\nLer os valores de A e B\nC &lt;- 0\nEnquanto A &gt; B Faça\n Subtraia B de A, coloque o resultado em A e some 1 em C \nFim Enquanto\nMostre os valores finais de C e de A\n\nFIM\nExecute essas instruções para os seguintes pares de números: 10 e 2, 6 e 2, 15 e 3. O que significa o valor final de C? e o Valor final de A?"
+    "section": "Tarefa",
+    "text": "Tarefa\nDescreva, na forma de um algoritmo, como descobrir qual é a moeda falsa utilizando o menor número possível de pesagens.\nVocê não precisa utilizar nenhuma linguagem de programação. Utilize apenas raciocínio lógico e descreva as etapas da solução de forma clara e ordenada.\nDê preferência ao formato utilizado em aula:\nInício\n\n…\n…\n…\n\nFIM\nImportante: sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa."
   },
   {
     "objectID": "aulas/lista1/index.html",
@@ -199,7 +192,7 @@
     "href": "index.html",
     "title": "Fundamentos de Programação para Ciências Biológicas",
     "section": "",
-    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nRoteiros e códigos\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
+    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nListas de exercícios\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
     "crumbs": [
       "Informações sobre o curso",
       "Cronograma do curso"

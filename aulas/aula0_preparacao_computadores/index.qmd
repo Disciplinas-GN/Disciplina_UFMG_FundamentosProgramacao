@@ -113,7 +113,7 @@ Como ele funciona na prática durante o curso?
 knitr::include_graphics("images/codespaces1.png")
 ```
 
-Aceitem o convite nesse [link](https://classroom50.org/Disciplinas-GN/fundamentos-de-programacao-c-biologicas/assignments/teste-para-configura/accept) para realizar esse procedimento. 
+Aceitem o convite nesse [link](https://classroom50.org/Disciplinas-GN/fundamentos-de-programacao-c-biologicas/assignments/teste-para-configura/accept) para realizar esse procedimento.
 
 2.  Em poucos segundos (pode demorar mais ou menos dependendo da conexão de internet), uma tela exatamente igual ao [VS Code](https://code.visualstudio.com/) se abre no navegador. Todas as linguagens, ferramentas, extensões e arquivos necessários para as aulas e tarefas já vêm instalados e testados. A partir daqui basta iniciar os seus códigos e exercícios
 
@@ -148,11 +148,10 @@ Durante a disciplina, você deverá manter seus códigos organizados no reposit�
 
 Aqui você encontra os slides apresentados em aula sobre esse tópico
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border: 1px solid #ddd; margin-bottom: 1rem;">
-  <iframe 
+::: {style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border: 1px solid #ddd; margin-bottom: 1rem;"}
+<iframe 
     src="arquivos/Aula0_Introducao_disciplina.pdf" 
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;">
-  </iframe>
-</div>
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"> </iframe>
+:::
 
-[**Abrir o PDF em uma nova página**](arquivos/Aula0_Introducao_disciplina.pdf){target="_blank"}
+[**Abrir o PDF em uma nova página**](arquivos/Aula0_Ferramentas_ambiente.pdf){target="_blank"}
