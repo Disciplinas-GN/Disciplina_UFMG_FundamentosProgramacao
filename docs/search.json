@@ -66,11 +66,88 @@
     ]
   },
   {
-    "objectID": "aulas/aula1_/index.html#material-da-aula",
-    "href": "aulas/aula1_/index.html#material-da-aula",
+    "objectID": "aulas/aula1_/index.html",
+    "href": "aulas/aula1_/index.html",
     "title": "Aula 1 - Algoritmos e lógica de programação",
-    "section": "Material da aula",
-    "text": "Material da aula\n\n\n\n\nAbrir o PDF em uma nova página",
+    "section": "",
+    "text": "Uma estrutura sequencial é uma sequência de instruções executadas uma após a outra, na ordem em que foram escritas. Cada instrução é executada antes que a próxima seja iniciada.\nÉ a estrutura mais básica da programação e permite organizar operações, atribuições, cálculos e apresentação de resultados.\n\n\nImagine que queremos calcular a densidade de organismos em uma área amostrada.\n\nnumero_organismos &lt;- 120\narea_amostrada &lt;- 30\n\ndensidade &lt;- numero_organismos / area_amostrada\n\ndensidade\n\n[1] 4\n\n\nNesse exemplo, as instruções são executadas sequencialmente:\n\nAtribuímos o número de organismos a uma variável numero_organismos.\nAtribuímos a área amostrada a uma variável area_amostrada.\nCalculamos a densidade.\nApresentamos o resultado.\n\n\n\n\n\n\n\nImportant\n\n\n\nA ordem importa: precisamos definir as variáveis utilizadas no cálculo antes de executar a operação que depende delas.\n\n\n\n\n\n\nAs instruções são executadas em uma ordem definida.\nCada instrução pode utilizar valores produzidos por instruções anteriores.\nA sequência pode incluir cálculos, atribuições, leitura de dados e apresentação de resultados.\n\n\n\n\n\nOs operadores relacionais comparam dois valores e retornam um resultado lógico: TRUE (verdadeiro) ou FALSE (falso).\nSão utilizados para verificar condições, comparar valores e controlar o comportamento de algoritmos.\n\n\n\n\n\nOperador\nSignificado\nExemplo\nResultado\n\n\n\n\n&gt;\nMaior que\n8 &gt; 5\nTRUE\n\n\n&lt;\nMenor que\n3 &lt; 7\nTRUE\n\n\n&gt;=\nMaior ou igual a\n5 &gt;= 5\nTRUE\n\n\n&lt;=\nMenor ou igual a\n4 &lt;= 3\nFALSE\n\n\n==\nIgual a\n6 == 6\nTRUE\n\n\n!=\nDiferente de\n6 != 2\nTRUE\n\n\n\nAtenção: o operador == verifica se dois valores são iguais. Já o operador &lt;- atribui um valor a uma variável.\nVeja o que acontece nesses exemplos em R\n\ntemperatura &lt;- 28\n\ntemperatura &gt; 25\n\n[1] TRUE\n\ntemperatura == 28\n\n[1] TRUE\n\ntemperatura != 28\n\n[1] FALSE\n\n\nOs operadores relacionais também podem ser utilizados com vetores. Nesse caso, a comparação é realizada elemento a elemento.\n\nabundancia &lt;- c(12, 4, 25, 8, 31)\n\nabundancia &gt; 10\n\n[1]  TRUE FALSE  TRUE FALSE  TRUE\n\n\nO resultado é um vetor lógico que indica quais valores são maiores que 10.\n\n\n\n\nOs operadores lógicos combinam ou modificam valores lógicos (TRUE e FALSE). Eles permitem construir condições mais complexas a partir de condições simples.\n\n\n\n\n\n\n\n\n\n\n\nOperador\nSignificado\nExemplo\nResultado\n\n\n\n\n&\nE lógico, elemento a elemento\nTRUE & FALSE\nFALSE\n\n\n\\|\nOU lógico, elemento a elemento\nTRUE \\| FALSE\nTRUE\n\n\n!\nNÃO lógico: inverte o valor\n!TRUE\nFALSE\n\n\n&&\nE lógico, avalia o primeiro elemento\nTRUE && FALSE\nFALSE\n\n\n\\|\\|\nOU lógico, avalia o primeiro elemento\nFALSE \\|\\| TRUE\nTRUE\n\n\n\nEm R, a principal diferença entre & e &&, assim como entre | e ||, é que os operadores duplicados consideram apenas o primeiro elemento de cada expressão e podem interromper a avaliação assim que o resultado estiver determinado.\nPara comparações de vetores, geralmente utilizamos & e |. Para condições de controle que devem avaliar um único valor lógico, como em if e while, utilizamos normalmente && e ||.\n\n\n\nO resultado é verdadeiro somente quando todas as condições são verdadeiras.\n\n\n\nCondição A\nCondição B\nA E B\n\n\n\n\nTRUE\nTRUE\nTRUE\n\n\nTRUE\nFALSE\nFALSE\n\n\nFALSE\nTRUE\nFALSE\n\n\nFALSE\nFALSE\nFALSE\n\n\n\nExemplo: identificar organismos com comprimento maior que 10 cm e menor ou igual a 20 cm.\n\ncomprimento &lt;- 15\n\ncomprimento &gt; 10 && comprimento &lt;= 20\n\n[1] TRUE\n\n\nNote que as duas condições precisam ser verdadeiras para que o resultado final seja TRUE.\n\n\n\nO resultado é verdadeiro quando pelo menos uma das condições é verdadeira.\n\n\n\nCondição A\nCondição B\nA OU B\n\n\n\n\nTRUE\nTRUE\nTRUE\n\n\nTRUE\nFALSE\nTRUE\n\n\nFALSE\nTRUE\nTRUE\n\n\nFALSE\nFALSE\nFALSE\n\n\n\nExemplo: selecionar áreas com abundância inferior a 5 ou superior a 30 organismos.\n\nabundancia &lt;- 35\n\nabundancia &lt; 5 || abundancia &gt; 30\n\n[1] TRUE\n\n\nNote que neste exemplo em R basta que uma das condições seja verdadeira, no caso abundancia &gt; 30, mesmo que abundancia &lt; 5 seja FALSE.\n\n\n\nInverte o valor lógico: transforma TRUE em FALSE e FALSE em TRUE.\n\npresenca &lt;- TRUE\n\n!presenca\n\n[1] FALSE\n\n\nEsse operador pode ser utilizado para identificar a ausência de uma condição.\n\n\n\nOs operadores relacionais e lógicos podem ser combinados para construir condições mais elaboradas.\n\ntemperatura &lt;- 27\numidade &lt;- 65\nchuva &lt;- FALSE\n\ntemperatura &gt; 25 && umidade &gt; 60 && !chuva\n\n[1] TRUE\n\n\nNesse exemplo, o resultado será verdadeiro se a temperatura for superior a 25, a umidade for superior a 60 e não houver chuva.\n\n\n\n\n\n\nTip\n\n\n\nUtilize parênteses para deixar explícita a ordem desejada das operações, principalmente quando combinar &, | e comparações.\n\n\n\n\n\n\nUm fluxograma é uma representação gráfica de um algoritmo. Ele utiliza símbolos padronizados conectados por linhas ou setas para representar as etapas de um processo e o fluxo de execução entre elas.\nFluxogramas ajudam a planejar, compreender, comunicar e identificar erros na lógica de um programa antes de escrever o código.\nA norma ISO 5807:1985 — Information processing — Documentation symbols and conventions for data, program and system flowcharts, program network charts and system resources charts estabelece convenções para símbolos utilizados na documentação de processamento de informações. Portanto, não estamos falando do uso de símbolos aleatórios, mas sim de símbolos padronizados para representar ações de um algoritmo.\n\n\nOs símbolos abaixo representam elementos comuns de fluxogramas de programas segundo as convenções da ISO 5807:1985.\n\n\n\n\n\n\n\n\nSímbolo\nFormato\nFunção\n\n\n\n\nTerminal\nElipse\nIndica o início ou o fim do fluxo.\n\n\nProcesso\nRetângulo\nRepresenta uma operação ou instrução, como um cálculo ou uma atribuição.\n\n\nEntrada/saída\nParalelogramo\nRepresenta a entrada ou a saída de dados.\n\n\nDecisão\nLosango\nRepresenta uma condição que determina diferentes caminhos possíveis.\n\n\nLinha de fluxo\nLinha com seta\nIndica a direção e a sequência de execução.\n\n\nConector\nCírculo pequeno\nConecta partes do fluxograma, especialmente quando as linhas precisam ser interrompidas ou reorganizadas.\n\n\nProcesso predefinido\nRetângulo com linhas verticais adicionais\nRepresenta um processo ou sub-rotina definido em outro lugar.\n\n\n\nOs nomes descrevem as funções dos símbolos. Em diagramas formais, os símbolos devem seguir as formas e convenções previstas na norma; desenhos simplificados servem apenas como ilustração didática.\n\n\n\n\n\nSímbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985\n\n\n\n\n\n\n\nExistem inúmeras ferramentas que auxiliam a construção de fluxogramas. Aqui iremos utilizar duas delas. Uma aplicação em web chamada drawio e também códigos em mermaid.\nO Mermaid é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:\nflowchart TD\n    A([Inicio]) --&gt; B[Ler os dados]\n    B --&gt; C{Valor maior que 10?}\n    C --&gt;|Sim| D[Exibir Alto]\n    C --&gt;|Nao| E[Exibir Baixo]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[Ler os dados]\n    B --&gt; C{Valor maior que 10?}\n    C --&gt;|Sim| D[Exibir Alto]\n    C --&gt;|Nao| E[Exibir Baixo]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\nOs principais símbolos e operadores que podem ser utilizados no mermaid estão nessa tabela\n\n\n\n\n\n\n\nComando\nSignificado\n\n\n\n\nflowchart TD\nCria um fluxograma orientado de cima para baixo (Top Down).\n\n\nflowchart LR\nOrganiza o fluxograma da esquerda para a direita (Left to Right).\n\n\nA --&gt; B\nCria uma seta de A para B.\n\n\nA[Texto]\nCria um bloco retangular, normalmente usado para representar um processo.\n\n\nA{Condição?}\nCria um losango para representar uma decisão.\n\n\nA([Início])\nCria um bloco com formato de terminal, usado para início ou fim.\n\n\n--&gt;\\|Sim\\|\nAdiciona uma seta identificada com o texto “Sim”.\n\n\n\n\n\n\nO algoritmo abaixo calcula a densidade de organismos por unidade de área.\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler numero de organismos e area/]\n    B --&gt; C[Densidade = organismos dividido pela area]\n    C --&gt; D[/Exibir densidade/]\n    D --&gt; E([Fim])\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler numero de organismos e area/]\n    B --&gt; C[Densidade = organismos dividido pela area]\n    C --&gt; D[/Exibir densidade/]\n    D --&gt; E([Fim])\n\n\n\n\n\n\nO fluxograma apresenta uma estrutura sequencial:\n\nInício do algoritmo.\nEntrada dos dados.\nCálculo da densidade.\nApresentação do resultado.\nFim do algoritmo.\n\nCada etapa é executada na ordem indicada pelas setas. Isso é um exemplo de estrutura sequencial.\n\n\n\nConsidere um algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler abundancia/]\n    B --&gt; C{Abundancia maior que 10?}\n    C --&gt;|Sim| D[/Exibir Abundancia alta/]\n    C --&gt;|Nao| E[/Exibir Abundancia baixa ou igual a 10/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler abundancia/]\n    B --&gt; C{Abundancia maior que 10?}\n    C --&gt;|Sim| D[/Exibir Abundancia alta/]\n    C --&gt;|Nao| E[/Exibir Abundancia baixa ou igual a 10/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\nO losango representa uma decisão. Dependendo do resultado da condição, o algoritmo segue por um dos dois caminhos:\n\nSim: a abundância é maior que 10.\nNão: a abundância é menor ou igual a 10.\n\nOs dois caminhos convergem novamente para o final do algoritmo.\n\n\n\nImagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 e a área ainda não tiver sido amostrada.\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler riqueza e situacao da amostragem/]\n    B --&gt; C{Riqueza maior que 20 e area nao amostrada?}\n    C --&gt;|Sim| D[/Priorizar amostragem/]\n    C --&gt;|Nao| E[/Nao priorizar amostragem/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler riqueza e situacao da amostragem/]\n    B --&gt; C{Riqueza maior que 20 e area nao amostrada?}\n    C --&gt;|Sim| D[/Priorizar amostragem/]\n    C --&gt;|Nao| E[/Nao priorizar amostragem/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\nNesse caso, as duas condições precisam ser verdadeiras para que a área seja priorizada.\n\n\n\n\nUm mesmo algoritmo pode ser representado de diferentes maneiras.\n\n\n\n\n\n\n\n\nRepresentação\nCaracterística\nExemplo\n\n\n\n\nLinguagem natural\nDescreve as etapas usando palavras.\nLeia os dados, calcule a densidade e apresente o resultado.\n\n\nFluxograma\nRepresenta visualmente as etapas e as conexões.\nSímbolos de entrada, processo e saída conectados por setas.\n\n\nCódigo\nEspecifica as instruções em uma linguagem de programação.\ndensidade &lt;- numero_organismos / area_amostrada\n\n\n\nAs três representações expressam a mesma lógica, mas possuem finalidades diferentes. A linguagem natural facilita a descrição inicial, o fluxograma ajuda a visualizar o fluxo de execução e o código permite executar o algoritmo no computador.\n\n\n\n\n\n\nTip\n\n\n\nAntes de iniciar a resolução de um problema (algoritmo) tente sempre quebrar esse problema em problemas menores que podem ser executados até atingir o objetivo final do algoritmo.\n\n\n\n\n\n\nDefina claramente o problema antes de escrever o algoritmo.\nOrganize as instruções sequenciais em uma ordem lógica.\nUtilize nomes de variáveis que indiquem o significado dos dados.\nDiferencie atribuição (&lt;-) de comparação de igualdade (==).\nVerifique se as condições relacionais representam corretamente o problema.\nUtilize operadores lógicos para combinar condições quando necessário.\nIdentifique claramente os caminhos de saída de cada decisão em um fluxograma.\nRotule os caminhos de decisão, por exemplo, com Sim e Não.\nVerifique se todos os caminhos possíveis chegam a um ponto de conclusão adequado.\n\n\n\n\n\nEstruturas sequenciais: executam instruções em uma ordem definida.\nOperadores relacionais: comparam valores e produzem resultados lógicos.\nOperadores lógicos: combinam ou invertem condições.\nFluxogramas: representam graficamente as etapas e o fluxo de execução de um algoritmo.\nISO 5807:1985: estabelece símbolos e convenções para documentar fluxogramas e outros elementos de processamento de informações.\n\nEsses conceitos formam a base para compreender estruturas condicionais, estruturas de repetição e a construção de algoritmos mais complexos em R.",
+    "crumbs": [
+      "Aulas",
+      "Aula 1 - Algoritmos e lógica de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#estruturas-sequenciais",
+    "href": "aulas/aula1_/index.html#estruturas-sequenciais",
+    "title": "Aula 1 - Algoritmos e lógica de programação",
+    "section": "",
+    "text": "Uma estrutura sequencial é uma sequência de instruções executadas uma após a outra, na ordem em que foram escritas. Cada instrução é executada antes que a próxima seja iniciada.\nÉ a estrutura mais básica da programação e permite organizar operações, atribuições, cálculos e apresentação de resultados.\n\n\nImagine que queremos calcular a densidade de organismos em uma área amostrada.\n\nnumero_organismos &lt;- 120\narea_amostrada &lt;- 30\n\ndensidade &lt;- numero_organismos / area_amostrada\n\ndensidade\n\n[1] 4\n\n\nNesse exemplo, as instruções são executadas sequencialmente:\n\nAtribuímos o número de organismos a uma variável numero_organismos.\nAtribuímos a área amostrada a uma variável area_amostrada.\nCalculamos a densidade.\nApresentamos o resultado.\n\n\n\n\n\n\n\nImportant\n\n\n\nA ordem importa: precisamos definir as variáveis utilizadas no cálculo antes de executar a operação que depende delas.\n\n\n\n\n\n\nAs instruções são executadas em uma ordem definida.\nCada instrução pode utilizar valores produzidos por instruções anteriores.\nA sequência pode incluir cálculos, atribuições, leitura de dados e apresentação de resultados.",
+    "crumbs": [
+      "Aulas",
+      "Aula 1 - Algoritmos e lógica de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#operadores-relacionais",
+    "href": "aulas/aula1_/index.html#operadores-relacionais",
+    "title": "Aula 1 - Algoritmos e lógica de programação",
+    "section": "",
+    "text": "Os operadores relacionais comparam dois valores e retornam um resultado lógico: TRUE (verdadeiro) ou FALSE (falso).\nSão utilizados para verificar condições, comparar valores e controlar o comportamento de algoritmos.\n\n\n\n\n\nOperador\nSignificado\nExemplo\nResultado\n\n\n\n\n&gt;\nMaior que\n8 &gt; 5\nTRUE\n\n\n&lt;\nMenor que\n3 &lt; 7\nTRUE\n\n\n&gt;=\nMaior ou igual a\n5 &gt;= 5\nTRUE\n\n\n&lt;=\nMenor ou igual a\n4 &lt;= 3\nFALSE\n\n\n==\nIgual a\n6 == 6\nTRUE\n\n\n!=\nDiferente de\n6 != 2\nTRUE\n\n\n\nAtenção: o operador == verifica se dois valores são iguais. Já o operador &lt;- atribui um valor a uma variável.\nVeja o que acontece nesses exemplos em R\n\ntemperatura &lt;- 28\n\ntemperatura &gt; 25\n\n[1] TRUE\n\ntemperatura == 28\n\n[1] TRUE\n\ntemperatura != 28\n\n[1] FALSE\n\n\nOs operadores relacionais também podem ser utilizados com vetores. Nesse caso, a comparação é realizada elemento a elemento.\n\nabundancia &lt;- c(12, 4, 25, 8, 31)\n\nabundancia &gt; 10\n\n[1]  TRUE FALSE  TRUE FALSE  TRUE\n\n\nO resultado é um vetor lógico que indica quais valores são maiores que 10.",
+    "crumbs": [
+      "Aulas",
+      "Aula 1 - Algoritmos e lógica de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#operadores-lógicos",
+    "href": "aulas/aula1_/index.html#operadores-lógicos",
+    "title": "Aula 1 - Algoritmos e lógica de programação",
+    "section": "",
+    "text": "Os operadores lógicos combinam ou modificam valores lógicos (TRUE e FALSE). Eles permitem construir condições mais complexas a partir de condições simples.\n\n\n\n\n\n\n\n\n\n\n\nOperador\nSignificado\nExemplo\nResultado\n\n\n\n\n&\nE lógico, elemento a elemento\nTRUE & FALSE\nFALSE\n\n\n\\|\nOU lógico, elemento a elemento\nTRUE \\| FALSE\nTRUE\n\n\n!\nNÃO lógico: inverte o valor\n!TRUE\nFALSE\n\n\n&&\nE lógico, avalia o primeiro elemento\nTRUE && FALSE\nFALSE\n\n\n\\|\\|\nOU lógico, avalia o primeiro elemento\nFALSE \\|\\| TRUE\nTRUE\n\n\n\nEm R, a principal diferença entre & e &&, assim como entre | e ||, é que os operadores duplicados consideram apenas o primeiro elemento de cada expressão e podem interromper a avaliação assim que o resultado estiver determinado.\nPara comparações de vetores, geralmente utilizamos & e |. Para condições de controle que devem avaliar um único valor lógico, como em if e while, utilizamos normalmente && e ||.\n\n\n\nO resultado é verdadeiro somente quando todas as condições são verdadeiras.\n\n\n\nCondição A\nCondição B\nA E B\n\n\n\n\nTRUE\nTRUE\nTRUE\n\n\nTRUE\nFALSE\nFALSE\n\n\nFALSE\nTRUE\nFALSE\n\n\nFALSE\nFALSE\nFALSE\n\n\n\nExemplo: identificar organismos com comprimento maior que 10 cm e menor ou igual a 20 cm.\n\ncomprimento &lt;- 15\n\ncomprimento &gt; 10 && comprimento &lt;= 20\n\n[1] TRUE\n\n\nNote que as duas condições precisam ser verdadeiras para que o resultado final seja TRUE.\n\n\n\nO resultado é verdadeiro quando pelo menos uma das condições é verdadeira.\n\n\n\nCondição A\nCondição B\nA OU B\n\n\n\n\nTRUE\nTRUE\nTRUE\n\n\nTRUE\nFALSE\nTRUE\n\n\nFALSE\nTRUE\nTRUE\n\n\nFALSE\nFALSE\nFALSE\n\n\n\nExemplo: selecionar áreas com abundância inferior a 5 ou superior a 30 organismos.\n\nabundancia &lt;- 35\n\nabundancia &lt; 5 || abundancia &gt; 30\n\n[1] TRUE\n\n\nNote que neste exemplo em R basta que uma das condições seja verdadeira, no caso abundancia &gt; 30, mesmo que abundancia &lt; 5 seja FALSE.\n\n\n\nInverte o valor lógico: transforma TRUE em FALSE e FALSE em TRUE.\n\npresenca &lt;- TRUE\n\n!presenca\n\n[1] FALSE\n\n\nEsse operador pode ser utilizado para identificar a ausência de uma condição.\n\n\n\nOs operadores relacionais e lógicos podem ser combinados para construir condições mais elaboradas.\n\ntemperatura &lt;- 27\numidade &lt;- 65\nchuva &lt;- FALSE\n\ntemperatura &gt; 25 && umidade &gt; 60 && !chuva\n\n[1] TRUE\n\n\nNesse exemplo, o resultado será verdadeiro se a temperatura for superior a 25, a umidade for superior a 60 e não houver chuva.\n\n\n\n\n\n\nTip\n\n\n\nUtilize parênteses para deixar explícita a ordem desejada das operações, principalmente quando combinar &, | e comparações.",
+    "crumbs": [
+      "Aulas",
+      "Aula 1 - Algoritmos e lógica de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#fluxogramas-para-programação",
+    "href": "aulas/aula1_/index.html#fluxogramas-para-programação",
+    "title": "Aula 1 - Algoritmos e lógica de programação",
+    "section": "",
+    "text": "Um fluxograma é uma representação gráfica de um algoritmo. Ele utiliza símbolos padronizados conectados por linhas ou setas para representar as etapas de um processo e o fluxo de execução entre elas.\nFluxogramas ajudam a planejar, compreender, comunicar e identificar erros na lógica de um programa antes de escrever o código.\nA norma ISO 5807:1985 — Information processing — Documentation symbols and conventions for data, program and system flowcharts, program network charts and system resources charts estabelece convenções para símbolos utilizados na documentação de processamento de informações. Portanto, não estamos falando do uso de símbolos aleatórios, mas sim de símbolos padronizados para representar ações de um algoritmo.\n\n\nOs símbolos abaixo representam elementos comuns de fluxogramas de programas segundo as convenções da ISO 5807:1985.\n\n\n\n\n\n\n\n\nSímbolo\nFormato\nFunção\n\n\n\n\nTerminal\nElipse\nIndica o início ou o fim do fluxo.\n\n\nProcesso\nRetângulo\nRepresenta uma operação ou instrução, como um cálculo ou uma atribuição.\n\n\nEntrada/saída\nParalelogramo\nRepresenta a entrada ou a saída de dados.\n\n\nDecisão\nLosango\nRepresenta uma condição que determina diferentes caminhos possíveis.\n\n\nLinha de fluxo\nLinha com seta\nIndica a direção e a sequência de execução.\n\n\nConector\nCírculo pequeno\nConecta partes do fluxograma, especialmente quando as linhas precisam ser interrompidas ou reorganizadas.\n\n\nProcesso predefinido\nRetângulo com linhas verticais adicionais\nRepresenta um processo ou sub-rotina definido em outro lugar.\n\n\n\nOs nomes descrevem as funções dos símbolos. Em diagramas formais, os símbolos devem seguir as formas e convenções previstas na norma; desenhos simplificados servem apenas como ilustração didática.\n\n\n\n\n\nSímbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985\n\n\n\n\n\n\n\nExistem inúmeras ferramentas que auxiliam a construção de fluxogramas. Aqui iremos utilizar duas delas. Uma aplicação em web chamada drawio e também códigos em mermaid.\nO Mermaid é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:\nflowchart TD\n    A([Inicio]) --&gt; B[Ler os dados]\n    B --&gt; C{Valor maior que 10?}\n    C --&gt;|Sim| D[Exibir Alto]\n    C --&gt;|Nao| E[Exibir Baixo]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[Ler os dados]\n    B --&gt; C{Valor maior que 10?}\n    C --&gt;|Sim| D[Exibir Alto]\n    C --&gt;|Nao| E[Exibir Baixo]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\nOs principais símbolos e operadores que podem ser utilizados no mermaid estão nessa tabela\n\n\n\n\n\n\n\nComando\nSignificado\n\n\n\n\nflowchart TD\nCria um fluxograma orientado de cima para baixo (Top Down).\n\n\nflowchart LR\nOrganiza o fluxograma da esquerda para a direita (Left to Right).\n\n\nA --&gt; B\nCria uma seta de A para B.\n\n\nA[Texto]\nCria um bloco retangular, normalmente usado para representar um processo.\n\n\nA{Condição?}\nCria um losango para representar uma decisão.\n\n\nA([Início])\nCria um bloco com formato de terminal, usado para início ou fim.\n\n\n--&gt;\\|Sim\\|\nAdiciona uma seta identificada com o texto “Sim”.\n\n\n\n\n\n\nO algoritmo abaixo calcula a densidade de organismos por unidade de área.\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler numero de organismos e area/]\n    B --&gt; C[Densidade = organismos dividido pela area]\n    C --&gt; D[/Exibir densidade/]\n    D --&gt; E([Fim])\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler numero de organismos e area/]\n    B --&gt; C[Densidade = organismos dividido pela area]\n    C --&gt; D[/Exibir densidade/]\n    D --&gt; E([Fim])\n\n\n\n\n\n\nO fluxograma apresenta uma estrutura sequencial:\n\nInício do algoritmo.\nEntrada dos dados.\nCálculo da densidade.\nApresentação do resultado.\nFim do algoritmo.\n\nCada etapa é executada na ordem indicada pelas setas. Isso é um exemplo de estrutura sequencial.\n\n\n\nConsidere um algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler abundancia/]\n    B --&gt; C{Abundancia maior que 10?}\n    C --&gt;|Sim| D[/Exibir Abundancia alta/]\n    C --&gt;|Nao| E[/Exibir Abundancia baixa ou igual a 10/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler abundancia/]\n    B --&gt; C{Abundancia maior que 10?}\n    C --&gt;|Sim| D[/Exibir Abundancia alta/]\n    C --&gt;|Nao| E[/Exibir Abundancia baixa ou igual a 10/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\nO losango representa uma decisão. Dependendo do resultado da condição, o algoritmo segue por um dos dois caminhos:\n\nSim: a abundância é maior que 10.\nNão: a abundância é menor ou igual a 10.\n\nOs dois caminhos convergem novamente para o final do algoritmo.\n\n\n\nImagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 e a área ainda não tiver sido amostrada.\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler riqueza e situacao da amostragem/]\n    B --&gt; C{Riqueza maior que 20 e area nao amostrada?}\n    C --&gt;|Sim| D[/Priorizar amostragem/]\n    C --&gt;|Nao| E[/Nao priorizar amostragem/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[/Ler riqueza e situacao da amostragem/]\n    B --&gt; C{Riqueza maior que 20 e area nao amostrada?}\n    C --&gt;|Sim| D[/Priorizar amostragem/]\n    C --&gt;|Nao| E[/Nao priorizar amostragem/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\nNesse caso, as duas condições precisam ser verdadeiras para que a área seja priorizada.",
+    "crumbs": [
+      "Aulas",
+      "Aula 1 - Algoritmos e lógica de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#relação-entre-lógica-de-programação-código-e-fluxogramas",
+    "href": "aulas/aula1_/index.html#relação-entre-lógica-de-programação-código-e-fluxogramas",
+    "title": "Aula 1 - Algoritmos e lógica de programação",
+    "section": "",
+    "text": "Um mesmo algoritmo pode ser representado de diferentes maneiras.\n\n\n\n\n\n\n\n\nRepresentação\nCaracterística\nExemplo\n\n\n\n\nLinguagem natural\nDescreve as etapas usando palavras.\nLeia os dados, calcule a densidade e apresente o resultado.\n\n\nFluxograma\nRepresenta visualmente as etapas e as conexões.\nSímbolos de entrada, processo e saída conectados por setas.\n\n\nCódigo\nEspecifica as instruções em uma linguagem de programação.\ndensidade &lt;- numero_organismos / area_amostrada\n\n\n\nAs três representações expressam a mesma lógica, mas possuem finalidades diferentes. A linguagem natural facilita a descrição inicial, o fluxograma ajuda a visualizar o fluxo de execução e o código permite executar o algoritmo no computador.\n\n\n\n\n\n\nTip\n\n\n\nAntes de iniciar a resolução de um problema (algoritmo) tente sempre quebrar esse problema em problemas menores que podem ser executados até atingir o objetivo final do algoritmo.",
+    "crumbs": [
+      "Aulas",
+      "Aula 1 - Algoritmos e lógica de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#boas-práticas",
+    "href": "aulas/aula1_/index.html#boas-práticas",
+    "title": "Aula 1 - Algoritmos e lógica de programação",
+    "section": "",
+    "text": "Defina claramente o problema antes de escrever o algoritmo.\nOrganize as instruções sequenciais em uma ordem lógica.\nUtilize nomes de variáveis que indiquem o significado dos dados.\nDiferencie atribuição (&lt;-) de comparação de igualdade (==).\nVerifique se as condições relacionais representam corretamente o problema.\nUtilize operadores lógicos para combinar condições quando necessário.\nIdentifique claramente os caminhos de saída de cada decisão em um fluxograma.\nRotule os caminhos de decisão, por exemplo, com Sim e Não.\nVerifique se todos os caminhos possíveis chegam a um ponto de conclusão adequado.",
+    "crumbs": [
+      "Aulas",
+      "Aula 1 - Algoritmos e lógica de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula1_/index.html#resumão",
+    "href": "aulas/aula1_/index.html#resumão",
+    "title": "Aula 1 - Algoritmos e lógica de programação",
+    "section": "",
+    "text": "Estruturas sequenciais: executam instruções em uma ordem definida.\nOperadores relacionais: comparam valores e produzem resultados lógicos.\nOperadores lógicos: combinam ou invertem condições.\nFluxogramas: representam graficamente as etapas e o fluxo de execução de um algoritmo.\nISO 5807:1985: estabelece símbolos e convenções para documentar fluxogramas e outros elementos de processamento de informações.\n\nEsses conceitos formam a base para compreender estruturas condicionais, estruturas de repetição e a construção de algoritmos mais complexos em R.",
     "crumbs": [
       "Aulas",
       "Aula 1 - Algoritmos e lógica de programação"
@@ -127,11 +204,32 @@
     "text": "Para acessar diretamente um template via Github acesse esse link. Aceite o convite e abra o Codespaces como mostrado na seção de configuração dos Codespaces individuais."
   },
   {
-    "objectID": "aulas/lista0/index.html#tarefa",
-    "href": "aulas/lista0/index.html#tarefa",
+    "objectID": "aulas/lista0/index.html#exercício-1-descobrindo-a-moeda-falsa",
+    "href": "aulas/lista0/index.html#exercício-1-descobrindo-a-moeda-falsa",
     "title": "Lista 0 - Algoritmos e lógica",
-    "section": "Tarefa",
-    "text": "Tarefa\nDescreva, na forma de um algoritmo, como descobrir qual é a moeda falsa utilizando o menor número possível de pesagens.\nVocê não precisa utilizar nenhuma linguagem de programação. Utilize apenas raciocínio lógico e descreva as etapas da solução de forma clara e ordenada.\nDê preferência ao formato utilizado em aula:\nInício\n\n…\n…\n…\n\nFIM\nImportante: sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa."
+    "section": "Exercício 1 — Descobrindo a moeda falsa",
+    "text": "Exercício 1 — Descobrindo a moeda falsa\nVocê possui cinco moedas aparentemente iguais, mas sabe que uma delas é falsa. A moeda falsa é mais leve do que as outras quatro moedas.\nVocê possui uma balança de dois pratos, que permite apenas comparar o peso dos objetos colocados em cada lado. A balança pode indicar que:\n\nos dois lados têm o mesmo peso;\no lado esquerdo é mais leve;\no lado direito é mais leve.\n\n\nTarefa\nDescreva, na forma de um algoritmo, como descobrir qual é a moeda falsa utilizando o menor número possível de pesagens.\nVocê não precisa utilizar nenhuma linguagem de programação. Utilize apenas raciocínio lógico e descreva as etapas da solução de forma clara e ordenada.\nDê preferência ao formato utilizado em aula:\nInício\n\n…\n…\n…\n\nFIM\nImportante: sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#exercício-2---interpretação-de-algoritmos",
+    "href": "aulas/lista0/index.html#exercício-2---interpretação-de-algoritmos",
+    "title": "Lista 0 - Algoritmos e lógica",
+    "section": "Exercício 2 - Interpretação de algoritmos",
+    "text": "Exercício 2 - Interpretação de algoritmos\nConsidere o algoritmo\nINÍCIO\n\nLer os valores de A e B\nC &lt;- 0\nEnquanto A &gt; B Faça\n Subtraia B de A, coloque o resultado em A e some 1 em C \nFim Enquanto\nMostre os valores finais de C e de A\n\nFIM\nExecute essas instruções para os seguintes pares de números: 10 e 2, 6 e 2, 15 e 3. O que significa o valor final de C? e o Valor final de A?"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#exercício-3---fluxogramas",
+    "href": "aulas/lista0/index.html#exercício-3---fluxogramas",
+    "title": "Lista 0 - Algoritmos e lógica",
+    "section": "Exercício 3 - Fluxogramas",
+    "text": "Exercício 3 - Fluxogramas\nElabora um fluxograma que calcule quantas notas de 50, 10 e 1 reais são necessárias para pagar uma conta cujo valor é fornecido. Lembre-se de usar o draw.io para elaborar o seu fluxograma.\n\n\n\n\n\n\nDica\n\n\n\nlembre-se de usar os operadores de atribuição"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#exercício-1",
+    "href": "aulas/lista0/index.html#exercício-1",
+    "title": "Lista 0 - Algoritmos e lógica",
+    "section": "Exercício 1",
+    "text": "Exercício 1\nConsidere os valores:\n\nx &lt;- 10\ny &lt;- 20\nz &lt;- 10\n\nPara cada expressão abaixo, determine se o resultado será TRUE ou FALSE, antes de executar o código.\n\nx == y\nx == z\nx != y\nx != z\nx &lt; y\nx &gt; y\nx &lt;= z\ny &gt;= x\nx &gt;= y\nz &lt;= x\n\nDepois utilize o R para verificar suas respostas"
   },
   {
     "objectID": "aulas/lista1/index.html",
@@ -155,48 +253,11 @@
     "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
   },
   {
-    "objectID": "links.html",
-    "href": "links.html",
-    "title": "Links para materiais",
+    "objectID": "Untitled.html",
+    "href": "Untitled.html",
+    "title": "Teste Mermaid",
     "section": "",
-    "text": "Aqui vocês irão encontrar links para materiais abertos sobre ecologia filogenética e outros assuntos relacionados.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "links.html#livros-e-materiais-didáticos",
-    "href": "links.html#livros-e-materiais-didáticos",
-    "title": "Links para materiais",
-    "section": "Livros e materiais didáticos",
-    "text": "Livros e materiais didáticos\n\nPhylogenetic Biology por Cassey Dunn",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "links.html#ferramental",
-    "href": "links.html#ferramental",
-    "title": "Links para materiais",
-    "section": "Ferramental",
-    "text": "Ferramental\n\nCRAN Task View: Phylogenetics: compilado de pacotes em R voltados para filogenômica, ecologia filogenética, macroevolução e outros assuntos relacionados.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Fundamentos de Programação para Ciências Biológicas",
-    "section": "",
-    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nListas de exercícios\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Cronograma do curso"
-    ]
+    "text": "flowchart TD\n    A[Inicio] --&gt; B[Fim]\n\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[Ler os dados]\n    B --&gt; C{Valor maior que 10?}\n    C --&gt;|Sim| D[Exibir Alto]\n    C --&gt;|Nao| E[Exibir Baixo]\n    D --&gt; F([Fim])\n    E --&gt; F"
   },
   {
     "objectID": "about.html",
@@ -229,6 +290,50 @@
     "crumbs": [
       "Informações sobre o curso",
       "Apresentação"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Fundamentos de Programação para Ciências Biológicas",
+    "section": "",
+    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nListas de exercícios\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Cronograma do curso"
+    ]
+  },
+  {
+    "objectID": "links.html",
+    "href": "links.html",
+    "title": "Links para materiais",
+    "section": "",
+    "text": "Aqui vocês irão encontrar links para materiais abertos sobre ecologia filogenética e outros assuntos relacionados.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "links.html#livros-e-materiais-didáticos",
+    "href": "links.html#livros-e-materiais-didáticos",
+    "title": "Links para materiais",
+    "section": "Livros e materiais didáticos",
+    "text": "Livros e materiais didáticos\n\nPhylogenetic Biology por Cassey Dunn",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "links.html#ferramental",
+    "href": "links.html#ferramental",
+    "title": "Links para materiais",
+    "section": "Ferramental",
+    "text": "Ferramental\n\nCRAN Task View: Phylogenetics: compilado de pacotes em R voltados para filogenômica, ecologia filogenética, macroevolução e outros assuntos relacionados.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
     ]
   },
   {

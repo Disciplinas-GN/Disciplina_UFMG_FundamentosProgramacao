@@ -9,13 +9,15 @@ Para acessar diretamente um template via Github acesse [esse link](https://class
 Caso você já tenha criado o seu codespace individual, apenas aceite o link para a tarefa e abra o seu codespace criado anteriormente. Coloque a tarefa na pasta indicada. No caso dessa tarefa o arquivo que você deve preencher é `Classroom_UFMG_Fundamentos_Programacao/pratica0/respostas_pratica0.txt`
 :::
 
-# Objetivo 
+# Objetivo
 
 Essa lista de exercícios tem como objetivo realizar práticas de lógica que serão importantes para a sequência das aulas. Para resolução você não precisa de nenhuma linguagem de programação, apenas raciocínio lógico e bom-senso. O modo de resolução é livre, mas dê preferência ao formato mostrado em aula, que segue o exemplo mostrado abaixo:
 
 Início 1. Pegue os valores 100, 67 e 30 2. Subtrair 67 de 100 e dividir o resultado por 30 3. mostrar o resultado final FIM
 
-# Exercício 1 — Descobrindo a moeda falsa
+# Algoritmos 
+
+## Exercício 1 — Descobrindo a moeda falsa
 
 Você possui **cinco moedas aparentemente iguais**, mas sabe que **uma delas é falsa**. A moeda falsa é **mais leve** do que as outras quatro moedas.
 
@@ -25,7 +27,7 @@ Você possui uma **balança de dois pratos**, que permite apenas comparar o peso
 -   o lado esquerdo é mais leve;
 -   o lado direito é mais leve.
 
-## Tarefa
+### Tarefa
 
 Descreva, na forma de um **algoritmo**, como descobrir qual é a moeda falsa utilizando o **menor número possível de pesagens**.
 
@@ -45,7 +47,7 @@ Dê preferência ao formato utilizado em aula:
 
 **Importante:** sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa.
 
-# Exercício 2 - Interpretação de algoritmos
+## Exercício 2 - Interpretação de algoritmos
 
 Considere o algoritmo
 
@@ -70,3 +72,56 @@ Considere o algoritmo
 **FIM**
 
 Execute essas instruções para os seguintes pares de números: 10 e 2, 6 e 2, 15 e 3. O que significa o valor final de C? e o Valor final de A?
+
+# Operadores relacionais e lógicos
+
+Esta lista tem como objetivo praticar a construção e a avaliação de **expressões lógicas**, utilizando operadores relacionais e lógicos.
+
+Os exercícios devem ser resolvidos inicialmente por meio de raciocínio lógico. Quando solicitado, utilize a linguagem R para testar as expressões.
+
+Ao final da lista, você deverá ser capaz de:
+
+- comparar valores utilizando operadores relacionais;
+- identificar quando uma expressão é verdadeira ou falsa;
+- combinar condições utilizando operadores lógicos;
+- interpretar expressões lógicas em problemas biológicos;
+- construir condições mais complexas a partir de condições simples.
+
+## Exercício 3 - Fluxogramas
+
+Elabora um fluxograma que calcule quantas notas de 50, 10 e 1 reais são necessárias para pagar uma conta cujo valor é fornecido. Lembre-se de usar o [draw.io](https://www.drawio.com/) para elaborar o seu fluxograma.
+
+::: callout-tip
+lembre-se de usar os operadores de atribuição
+:::
+
+
+
+
+## Exercício 1
+
+Considere os valores:
+
+```{r}
+x <- 10
+y <- 20
+z <- 10
+```
+
+Para cada expressão abaixo, determine se o resultado será TRUE ou FALSE, antes de executar o código.
+
+1. x == y
+2. x == z
+3. x != y
+4. x != z
+5. x < y
+6. x > y
+7. x <= z
+8. y >= x
+9. x >= y
+10. z <= x
+
+Depois utilize o R para verificar suas respostas
+
+
+

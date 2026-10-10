@@ -35,7 +35,7 @@ hanoi <- function(n, origem, auxiliar, destino) {
 }
 
 
-hanoi(n = 3, origem = "A", auxiliar = "B", destino = "C")
+hanoi(n = 10, origem = "A", auxiliar = "B", destino = "C")
 
 
 hanoi <- function(n, origem, auxiliar, destino) {
