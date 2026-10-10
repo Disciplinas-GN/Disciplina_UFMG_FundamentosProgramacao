@@ -1,127 +1,185 @@
 ---
-title: "Lista 0 - Algoritmos e lógica"
+title: "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas"
+author: "Gabriel Nakamura"
 lang: pt-BR
+number-sections: true
 ---
 
-Para acessar diretamente um template via Github acesse [esse link](https://classroom50.org/Disciplinas-GN/fundamentos-de-programacao-c-biologicas/assignments/algoritmos-e-logica/accept). Aceite o convite e abra o Codespaces como mostrado na [seção de configuração dos Codespaces individuais](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula0_preparacao_computadores/#sec-codespaces).
+Resolva os exercícios utilizando fluxogramas. Utilize os símbolos convencionais:
 
-::: callout-important
-Caso você já tenha criado o seu codespace individual, apenas aceite o link para a tarefa e abra o seu codespace criado anteriormente. Coloque a tarefa na pasta indicada. No caso dessa tarefa o arquivo que você deve preencher é `Classroom_UFMG_Fundamentos_Programacao/pratica0/respostas_pratica0.txt`
-:::
+-   **Elipse:** início e fim do algoritmo.
+-   **Paralelogramo:** entrada e saída de dados.
+-   **Retângulo:** processamento ou atribuição de valores.
+-   **Losango:** decisão ou condição lógica.
+-   **Setas:** direção do fluxo de execução.
 
-# Objetivo
+Nos losangos, escreva as condições utilizando operadores relacionais e lógicos. Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados.
 
-Essa lista de exercícios tem como objetivo realizar práticas de lógica que serão importantes para a sequência das aulas. Para resolução você não precisa de nenhuma linguagem de programação, apenas raciocínio lógico e bom-senso. O modo de resolução é livre, mas dê preferência ao formato mostrado em aula, que segue o exemplo mostrado abaixo:
+Não é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.
 
-Início 1. Pegue os valores 100, 67 e 30 2. Subtrair 67 de 100 e dividir o resultado por 30 3. mostrar o resultado final FIM
+Os fluxogramas podem ser criados usando o site [drawio](https://www.drawio.com/). Você pode salvar a resposta de cada exercício diretamente no seu repositório do github usando o próprio drawio. Se preferir pode também utilizar o `mermaid` diretamente em um script, e depois salvá-lo no seu repositório.
 
-# Algoritmos 
+# Temperatura da água
 
-## Exercício 1 — Descobrindo a moeda falsa
+Um pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.
 
-Você possui **cinco moedas aparentemente iguais**, mas sabe que **uma delas é falsa**. A moeda falsa é **mais leve** do que as outras quatro moedas.
+**Tarefa:** construa um fluxograma que leia a temperatura e exiba a mensagem `"Temperatura elevada"` quando a temperatura for maior que 25 °C. Caso contrário, exiba `"Temperatura dentro do limite"`.
 
-Você possui uma **balança de dois pratos**, que permite apenas comparar o peso dos objetos colocados em cada lado. A balança pode indicar que:
+Utilize o operador relacional `>`.
 
--   os dois lados têm o mesmo peso;
--   o lado esquerdo é mais leve;
--   o lado direito é mais leve.
+# Contagem de indivíduos
 
-### Tarefa
+Durante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.
 
-Descreva, na forma de um **algoritmo**, como descobrir qual é a moeda falsa utilizando o **menor número possível de pesagens**.
+**Tarefa:** construa um fluxograma que leia o número de peixes e informe `"Meta atingida"` se foram capturados pelo menos 20 indivíduos. Caso contrário, informe `"Meta não atingida"`.
 
-Você não precisa utilizar nenhuma linguagem de programação. Utilize apenas raciocínio lógico e descreva as etapas da solução de forma clara e ordenada.
+Utilize o operador `>=`.
 
-Dê preferência ao formato utilizado em aula:
+# Verificação de uma faixa de valores
 
-**Início**
+Uma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.
 
-1.  ...
+**Tarefa:** construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.
 
-2.  ...
+Utilize os operadores `>=` e `<=`. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.
 
-3.  ...
 
-**FIM**
+# Identificação de uma espécie por características
 
-**Importante:** sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa.
+Para simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:
 
-## Exercício 2 - Interpretação de algoritmos
+-   comprimento corporal maior que 10 cm;
+-   massa corporal menor que 50 g.
 
-Considere o algoritmo
+**Tarefa:** construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.
 
-**INÍCIO**
+Utilize `>` e `<`, combinados pelo operador `E`.
 
-1.  Ler os valores de A e B
+# Alerta ambiental
 
-2.  C \<- 0
+Uma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.
 
-3.  Enquanto A \> B Faça
+**Tarefa:** construa um fluxograma que leia as duas variáveis e emita `"Alerta ambiental"` quando pelo menos uma das condições for verdadeira. Caso contrário, exiba `"Condições sem alerta"`.
 
-4.  
+Utilize o operador lógico `OU`.
 
-    ```         
-     Subtraia B de A, coloque o resultado em A e some 1 em C 
-    ```
+# Classificação de um ambiente
 
-5.  Fim Enquanto
+Uma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:
 
-6.  Mostre os valores finais de C e de A
+-   oxigênio dissolvido inferior a 4 mg/L;
+-   pH inferior a 5,5.
 
-**FIM**
+**Tarefa:** construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.
 
-Execute essas instruções para os seguintes pares de números: 10 e 2, 6 e 2, 15 e 3. O que significa o valor final de C? e o Valor final de A?
+A condição deve combinar os operadores `E` e `OU`. Utilize parênteses para deixar explícita a ordem lógica:
 
-# Operadores relacionais e lógicos
+`(temperatura > 28) E ((oxigênio < 4) OU (pH < 5,5))`
 
-Esta lista tem como objetivo praticar a construção e a avaliação de **expressões lógicas**, utilizando operadores relacionais e lógicos.
+# Triagem de amostras biológicas
 
-Os exercícios devem ser resolvidos inicialmente por meio de raciocínio lógico. Quando solicitado, utilize a linguagem R para testar as expressões.
+Uma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:
 
-Ao final da lista, você deverá ser capaz de:
+-   concentração de DNA superior a 50 unidades;
+-   concentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.
 
-- comparar valores utilizando operadores relacionais;
-- identificar quando uma expressão é verdadeira ou falsa;
-- combinar condições utilizando operadores lógicos;
-- interpretar expressões lógicas em problemas biológicos;
-- construir condições mais complexas a partir de condições simples.
+**Tarefa:** construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.
 
-## Exercício 3 - Fluxogramas
+A condição lógica é:
 
-Elabora um fluxograma que calcule quantas notas de 50, 10 e 1 reais são necessárias para pagar uma conta cujo valor é fornecido. Lembre-se de usar o [draw.io](https://www.drawio.com/) para elaborar o seu fluxograma.
+`(concentração > 50) OU ((concentração > 30) E (pureza >= 1,8))`
+
+# Verificação de ausência de dados
+
+Uma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável `temperatura_registrada` pode assumir apenas os valores verdadeiro ou falso.
+
+**Tarefa:** construa um fluxograma que leia essa variável e informe `"Registro incompleto"` quando não houver registro de temperatura. Caso contrário, informe `"Registro completo"`.
+
+Utilize o operador `NÃO`.
+
+# Identificação de parcelas fora dos critérios
+
+Uma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:
+
+-   área amostrada igual ou superior a 100 m²;
+-   número de espécies igual ou superior a 10.
+
+**Tarefa:** construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.
+
+Utilize o operador `NÃO` para negar a condição de adequação.
+
+Considere a condição:
+
+`NÃO ((área >= 100) E (espécies >= 10))`
+
+
+# classificação de registros
+
+Uma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:
+
+-   a abundância for maior que zero;
+-   as coordenadas estiverem disponíveis;
+-   a identificação taxonômica não estiver marcada como duvidosa.
+
+Considere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.
+
+**Tarefa:** construa um fluxograma que leia as três informações e classifique o registro como `"Válido"` ou `"Inválido"`.
+
+Utilize operadores relacionais e lógicos, incluindo `E` e `NÃO`.
+
+# Números primos
+
+Elabore um fluxograma que leiam um valor n inteiro e verifique se este é ou não é um número primo
 
 ::: callout-tip
-lembre-se de usar os operadores de atribuição
+Um número primo é divisível por um e por ele mesmo
 :::
 
+# O tal do $\pi$
 
+O número $\pi$ pode ser calculado por meio da série infinita:
 
+$$
+\pi = 4 \left(
+1 - \frac{1}{3} + \frac{1}{5}
+- \frac{1}{7} + \frac{1}{9} - \cdots
+\right)
+$$
 
-## Exercício 1
+Elabore um fluxograma que calcule e exiba o valor do número $\pi$ utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005
 
-Considere os valores:
+# Séries numéricas
 
-```{r}
-x <- 10
-y <- 20
-z <- 10
-```
+Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005. 
 
-Para cada expressão abaixo, determine se o resultado será TRUE ou FALSE, antes de executar o código.
+# Números complexos
 
-1. x == y
-2. x == z
-3. x != y
-4. x != z
-5. x < y
-6. x > y
-7. x <= z
-8. y >= x
-9. x >= y
-10. z <= x
+Elabore um fluxograma que, dados dois números complexos c1 e c2, calculem as seguintes operações: soma, subtração e multiplicação. Lembrando: um número complexo possui duas partes, uma real (re) e uma imaginária (im), representado genericamente como c = re + j-im.
 
-Depois utilize o R para verificar suas respostas
+# 3025
 
+O número 3025 possui uma característica interessante: $30 + 25 = 55$ e  $55^2$ = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não. 
 
+# Mais séries
 
+O Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:
+
+$$
+\frac{2 \times 3}{X+3}
++ \frac{2 \times 5}{X+5}
++ \frac{2 \times 7}{X+7}
++ \frac{2 \times 9}{X+9}
+$$
+
+# Fibonacci
+
+Um número da série de Fibonacci é gerado a partir da soma de dois valores imediatamente anteriores. Por convenção o primeiro número, $f_0$ é 0, e o segundo é $f_1$ é 1. A partir desses valores podemos calcular o n-ésimo elemento da série assim:
+
+$$
+f_n = f_{n-1} + f_{n-2}
+$$
+Elabore um fluxograma que calcule o valor $f_n$ a partir de um valor n lido
+
+# Busca mensagem
+
+Elabore um fluxograma que possibilita a entrada de duas cadeias de caracteres: **BUSCA** e **MENSAGEM**, e então exiba todas as posições da cadeia contida em BUSCA que foram localizadas em MENSAGEM

@@ -199,37 +199,51 @@
   {
     "objectID": "aulas/lista0/index.html",
     "href": "aulas/lista0/index.html",
-    "title": "Lista 0 - Algoritmos e lógica",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
     "section": "",
-    "text": "Para acessar diretamente um template via Github acesse esse link. Aceite o convite e abra o Codespaces como mostrado na seção de configuração dos Codespaces individuais."
+    "text": "Resolva os exercícios utilizando fluxogramas. Utilize os símbolos convencionais:\n\nElipse: início e fim do algoritmo.\nParalelogramo: entrada e saída de dados.\nRetângulo: processamento ou atribuição de valores.\nLosango: decisão ou condição lógica.\nSetas: direção do fluxo de execução.\n\nNos losangos, escreva as condições utilizando operadores relacionais e lógicos. Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados.\nNão é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.\nOs fluxogramas podem ser criados usando o site drawio. Você pode salvar a resposta de cada exercício diretamente no seu repositório do github usando o próprio drawio. Se preferir pode também utilizar o mermaid diretamente em um script, e depois salvá-lo no seu repositório.\n\n1 Temperatura da água\nUm pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.\nTarefa: construa um fluxograma que leia a temperatura e exiba a mensagem \"Temperatura elevada\" quando a temperatura for maior que 25 °C. Caso contrário, exiba \"Temperatura dentro do limite\".\nUtilize o operador relacional &gt;.\n\n\n2 Contagem de indivíduos\nDurante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.\nTarefa: construa um fluxograma que leia o número de peixes e informe \"Meta atingida\" se foram capturados pelo menos 20 indivíduos. Caso contrário, informe \"Meta não atingida\".\nUtilize o operador &gt;=.\n\n\n3 Verificação de uma faixa de valores\nUma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.\nTarefa: construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.\nUtilize os operadores &gt;= e &lt;=. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.\n\n\n4 Identificação de uma espécie por características\nPara simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:\n\ncomprimento corporal maior que 10 cm;\nmassa corporal menor que 50 g.\n\nTarefa: construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.\nUtilize &gt; e &lt;, combinados pelo operador E.\n\n\n5 Alerta ambiental\nUma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.\nTarefa: construa um fluxograma que leia as duas variáveis e emita \"Alerta ambiental\" quando pelo menos uma das condições for verdadeira. Caso contrário, exiba \"Condições sem alerta\".\nUtilize o operador lógico OU.\n\n\n6 Classificação de um ambiente\nUma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:\n\noxigênio dissolvido inferior a 4 mg/L;\npH inferior a 5,5.\n\nTarefa: construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.\nA condição deve combinar os operadores E e OU. Utilize parênteses para deixar explícita a ordem lógica:\n(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))\n\n\n7 Triagem de amostras biológicas\nUma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:\n\nconcentração de DNA superior a 50 unidades;\nconcentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.\n\nTarefa: construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.\nA condição lógica é:\n(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))\n\n\n8 Verificação de ausência de dados\nUma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável temperatura_registrada pode assumir apenas os valores verdadeiro ou falso.\nTarefa: construa um fluxograma que leia essa variável e informe \"Registro incompleto\" quando não houver registro de temperatura. Caso contrário, informe \"Registro completo\".\nUtilize o operador NÃO.\n\n\n9 Identificação de parcelas fora dos critérios\nUma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:\n\nárea amostrada igual ou superior a 100 m²;\nnúmero de espécies igual ou superior a 10.\n\nTarefa: construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.\nUtilize o operador NÃO para negar a condição de adequação.\nConsidere a condição:\nNÃO ((área &gt;= 100) E (espécies &gt;= 10))\n\n\n10 classificação de registros\nUma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:\n\na abundância for maior que zero;\nas coordenadas estiverem disponíveis;\na identificação taxonômica não estiver marcada como duvidosa.\n\nConsidere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.\nTarefa: construa um fluxograma que leia as três informações e classifique o registro como \"Válido\" ou \"Inválido\".\nUtilize operadores relacionais e lógicos, incluindo E e NÃO.\n\n\n11 Números primos\nElabore um fluxograma que leiam um valor n inteiro e verifique se este é ou não é um número primo\n\n\n\n\n\n\nDica\n\n\n\nUm número primo é divisível por um e por ele mesmo\n\n\n\n\n12 O tal do \\(\\pi\\)\nO número \\(\\pi\\) pode ser calculado por meio da série infinita:\n\\[\n\\pi = 4 \\left(\n1 - \\frac{1}{3} + \\frac{1}{5}\n- \\frac{1}{7} + \\frac{1}{9} - \\cdots\n\\right)\n\\]\nElabore um fluxograma que calcule e exiba o valor do número \\(\\pi\\) utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005\n\n\n13 Séries numéricas\nElabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.\n\n\n14 Números complexos\nElabore um fluxograma que, dados dois números complexos c1 e c2, calculem as seguintes operações: soma, subtração e multiplicação. Lembrando: um número complexo possui duas partes, uma real (re) e uma imaginária (im), representado genericamente como c = re + j-im.\n\n\n15 3025\nO número 3025 possui uma característica interessante: \\(30 + 25 = 55\\) e \\(55^2\\) = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.\n\n\n16 Mais séries\nO Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:\n\\[\n\\frac{2 \\times 3}{X+3}\n+ \\frac{2 \\times 5}{X+5}\n+ \\frac{2 \\times 7}{X+7}\n+ \\frac{2 \\times 9}{X+9}\n\\]\n\n\n17 Fibonacci\nUm número da série de Fibonacci é gerado a partir da soma de dois valores imediatamente anteriores. Por convenção o primeiro número, \\(f_0\\) é 0, e o segundo é \\(f_1\\) é 1. A partir desses valores podemos calcular o n-ésimo elemento da série assim:\n\\[\nf_n = f_{n-1} + f_{n-2}\n\\] Elabore um fluxograma que calcule o valor \\(f_n\\) a partir de um valor n lido\n\n\n18 Busca mensagem\nElabore um fluxograma que possibilita a entrada de duas cadeias de caracteres: BUSCA e MENSAGEM, e então exiba todas as posições da cadeia contida em BUSCA que foram localizadas em MENSAGEM"
   },
   {
-    "objectID": "aulas/lista0/index.html#exercício-1-descobrindo-a-moeda-falsa",
-    "href": "aulas/lista0/index.html#exercício-1-descobrindo-a-moeda-falsa",
-    "title": "Lista 0 - Algoritmos e lógica",
-    "section": "Exercício 1 — Descobrindo a moeda falsa",
-    "text": "Exercício 1 — Descobrindo a moeda falsa\nVocê possui cinco moedas aparentemente iguais, mas sabe que uma delas é falsa. A moeda falsa é mais leve do que as outras quatro moedas.\nVocê possui uma balança de dois pratos, que permite apenas comparar o peso dos objetos colocados em cada lado. A balança pode indicar que:\n\nos dois lados têm o mesmo peso;\no lado esquerdo é mais leve;\no lado direito é mais leve.\n\n\nTarefa\nDescreva, na forma de um algoritmo, como descobrir qual é a moeda falsa utilizando o menor número possível de pesagens.\nVocê não precisa utilizar nenhuma linguagem de programação. Utilize apenas raciocínio lógico e descreva as etapas da solução de forma clara e ordenada.\nDê preferência ao formato utilizado em aula:\nInício\n\n…\n…\n…\n\nFIM\nImportante: sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa."
+    "objectID": "aulas/lista0/index.html#orientações",
+    "href": "aulas/lista0/index.html#orientações",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Resolva os exercícios utilizando fluxogramas. Utilize os símbolos convencionais:\n\nElipse: início e fim do algoritmo.\nParalelogramo: entrada e saída de dados.\nRetângulo: processamento ou atribuição de valores.\nLosango: decisão ou condição lógica.\nSetas: direção do fluxo de execução.\n\nNos losangos, escreva as condições utilizando operadores relacionais e lógicos. Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados.\nNão é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.\nOs fluxogramas podem ser criados usando o site drawio. Você pode salvar a resposta de cada exercício diretamente no seu repositório do github usando o próprio drawio. Se preferir pode também utilizar o mermaid diretamente em um script, e depois salvá-lo no seu repositório."
   },
   {
-    "objectID": "aulas/lista0/index.html#exercício-2---interpretação-de-algoritmos",
-    "href": "aulas/lista0/index.html#exercício-2---interpretação-de-algoritmos",
-    "title": "Lista 0 - Algoritmos e lógica",
-    "section": "Exercício 2 - Interpretação de algoritmos",
-    "text": "Exercício 2 - Interpretação de algoritmos\nConsidere o algoritmo\nINÍCIO\n\nLer os valores de A e B\nC &lt;- 0\nEnquanto A &gt; B Faça\n Subtraia B de A, coloque o resultado em A e some 1 em C \nFim Enquanto\nMostre os valores finais de C e de A\n\nFIM\nExecute essas instruções para os seguintes pares de números: 10 e 2, 6 e 2, 15 e 3. O que significa o valor final de C? e o Valor final de A?"
+    "objectID": "aulas/lista0/index.html#parte-1-operadores-relacionais",
+    "href": "aulas/lista0/index.html#parte-1-operadores-relacionais",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Um pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.\nTarefa: construa um fluxograma que leia a temperatura e exiba a mensagem \"Temperatura elevada\" quando a temperatura for maior que 25 °C. Caso contrário, exiba \"Temperatura dentro do limite\".\nUtilize o operador relacional &gt;.\n\n\n\nDurante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.\nTarefa: construa um fluxograma que leia o número de peixes e informe \"Meta atingida\" se foram capturados pelo menos 20 indivíduos. Caso contrário, informe \"Meta não atingida\".\nUtilize o operador &gt;=.\n\n\n\nUma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.\nTarefa: construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.\nUtilize os operadores &gt;= e &lt;=. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.\n\n\n\nPara simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:\n\ncomprimento corporal maior que 10 cm;\nmassa corporal menor que 50 g.\n\nTarefa: construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.\nUtilize &gt; e &lt;, combinados pelo operador E.\n\n\n\nUma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.\nTarefa: construa um fluxograma que leia as duas variáveis e emita \"Alerta ambiental\" quando pelo menos uma das condições for verdadeira. Caso contrário, exiba \"Condições sem alerta\".\nUtilize o operador lógico OU.\n\n\n\nUma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:\n\noxigênio dissolvido inferior a 4 mg/L;\npH inferior a 5,5.\n\nTarefa: construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.\nA condição deve combinar os operadores E e OU. Utilize parênteses para deixar explícita a ordem lógica:\n(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))\n\n\n\nUma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:\n\nconcentração de DNA superior a 50 unidades;\nconcentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.\n\nTarefa: construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.\nA condição lógica é:\n(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))\n\n\n\nUma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável temperatura_registrada pode assumir apenas os valores verdadeiro ou falso.\nTarefa: construa um fluxograma que leia essa variável e informe \"Registro incompleto\" quando não houver registro de temperatura. Caso contrário, informe \"Registro completo\".\nUtilize o operador NÃO.\n\n\n\nUma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:\n\nárea amostrada igual ou superior a 100 m²;\nnúmero de espécies igual ou superior a 10.\n\nTarefa: construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.\nUtilize o operador NÃO para negar a condição de adequação.\nConsidere a condição:\nNÃO ((área &gt;= 100) E (espécies &gt;= 10))\n\n\n\nUma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:\n\na abundância for maior que zero;\nas coordenadas estiverem disponíveis;\na identificação taxonômica não estiver marcada como duvidosa.\n\nConsidere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.\nTarefa: construa um fluxograma que leia as três informações e classifique o registro como \"Válido\" ou \"Inválido\".\nUtilize operadores relacionais e lógicos, incluindo E e NÃO."
   },
   {
-    "objectID": "aulas/lista0/index.html#exercício-3---fluxogramas",
-    "href": "aulas/lista0/index.html#exercício-3---fluxogramas",
-    "title": "Lista 0 - Algoritmos e lógica",
-    "section": "Exercício 3 - Fluxogramas",
-    "text": "Exercício 3 - Fluxogramas\nElabora um fluxograma que calcule quantas notas de 50, 10 e 1 reais são necessárias para pagar uma conta cujo valor é fornecido. Lembre-se de usar o draw.io para elaborar o seu fluxograma.\n\n\n\n\n\n\nDica\n\n\n\nlembre-se de usar os operadores de atribuição"
+    "objectID": "aulas/lista0/index.html#parte-2-operador-lógico-e-and",
+    "href": "aulas/lista0/index.html#parte-2-operador-lógico-e-and",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "Parte 2 — Operador lógico E (AND)",
+    "text": "Parte 2 — Operador lógico E (AND)\n\nExercício 5 — Condições para amostragem\nUma parcela será selecionada para uma análise se apresentar simultaneamente:\n\ncobertura vegetal igual ou superior a 70%;\numidade do solo igual ou superior a 40%.\n\nTarefa: construa um fluxograma que leia a cobertura vegetal e a umidade do solo e informe \"Parcela selecionada\" somente quando as duas condições forem verdadeiras. Caso contrário, informe \"Parcela não selecionada\".\nUtilize o operador lógico E.\n\n\nExercício 6 — Identificação de uma espécie por características\nPara simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:\n\ncomprimento corporal maior que 10 cm;\nmassa corporal menor que 50 g.\n\nTarefa: construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.\nUtilize &gt; e &lt;, combinados pelo operador E.\n\n\nExercício 7 — Aprovação em uma atividade\nEm uma disciplina, um estudante é aprovado em uma atividade prática quando obtém nota igual ou superior a 6 e frequência igual ou superior a 75%.\nTarefa: construa um fluxograma que leia a nota e a frequência e exiba \"Aprovado\" se os dois critérios forem atendidos. Caso contrário, exiba \"Não aprovado\".\nUtilize o operador E."
   },
   {
-    "objectID": "aulas/lista0/index.html#exercício-1",
-    "href": "aulas/lista0/index.html#exercício-1",
-    "title": "Lista 0 - Algoritmos e lógica",
-    "section": "Exercício 1",
-    "text": "Exercício 1\nConsidere os valores:\n\nx &lt;- 10\ny &lt;- 20\nz &lt;- 10\n\nPara cada expressão abaixo, determine se o resultado será TRUE ou FALSE, antes de executar o código.\n\nx == y\nx == z\nx != y\nx != z\nx &lt; y\nx &gt; y\nx &lt;= z\ny &gt;= x\nx &gt;= y\nz &lt;= x\n\nDepois utilize o R para verificar suas respostas"
+    "objectID": "aulas/lista0/index.html#parte-3-operador-lógico-ou-or",
+    "href": "aulas/lista0/index.html#parte-3-operador-lógico-ou-or",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "Parte 3 — Operador lógico OU (OR)",
+    "text": "Parte 3 — Operador lógico OU (OR)\n\nExercício 8 — Alerta ambiental\nUma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.\nTarefa: construa um fluxograma que leia as duas variáveis e emita \"Alerta ambiental\" quando pelo menos uma das condições for verdadeira. Caso contrário, exiba \"Condições sem alerta\".\nUtilize o operador lógico OU.\n\n\nExercício 9 — Seleção de registros para revisão\nUma base de dados contém registros de espécies. Um registro deverá ser revisado quando o ano de coleta for anterior a 1950 ou quando a coordenada geográfica estiver ausente, representada pelo valor -999.\nTarefa: construa um fluxograma que leia o ano de coleta e o valor da coordenada e informe se o registro precisa ser revisado.\nUtilize o operador OU."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#parte-4-combinação-de-operadores-lógicos",
+    "href": "aulas/lista0/index.html#parte-4-combinação-de-operadores-lógicos",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "Parte 4 — Combinação de operadores lógicos",
+    "text": "Parte 4 — Combinação de operadores lógicos\n\nExercício 10 — Classificação de um ambiente\nUma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:\n\noxigênio dissolvido inferior a 4 mg/L;\npH inferior a 5,5.\n\nTarefa: construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.\nA condição deve combinar os operadores E e OU. Utilize parênteses para deixar explícita a ordem lógica:\n(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))\n\n\nExercício 11 — Triagem de amostras biológicas\nUma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:\n\nconcentração de DNA superior a 50 unidades;\nconcentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.\n\nTarefa: construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.\nA condição lógica é:\n(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))\n\n\nExercício 12 — Elegibilidade para uma expedição de campo\nUma pessoa poderá participar de uma expedição de campo se tiver treinamento de segurança concluído e estiver disponível em pelo menos um dos dois dias previstos.\nConsidere três entradas:\n\ntreinamento: verdadeiro ou falso;\ndisponibilidade no primeiro dia: verdadeiro ou falso;\ndisponibilidade no segundo dia: verdadeiro ou falso.\n\nTarefa: construa um fluxograma que informe se a pessoa está elegível para participar da expedição.\nA condição lógica é:\ntreinamento E (dia_1 OU dia_2)"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#parte-5-operador-lógico-não-not-e-desafios",
+    "href": "aulas/lista0/index.html#parte-5-operador-lógico-não-not-e-desafios",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "Parte 5 — Operador lógico NÃO (NOT) e desafios",
+    "text": "Parte 5 — Operador lógico NÃO (NOT) e desafios\n\nExercício 13 — Verificação de ausência de dados\nUma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável temperatura_registrada pode assumir apenas os valores verdadeiro ou falso.\nTarefa: construa um fluxograma que leia essa variável e informe \"Registro incompleto\" quando não houver registro de temperatura. Caso contrário, informe \"Registro completo\".\nUtilize o operador NÃO.\n\n\nExercício 14 — Identificação de parcelas fora dos critérios\nUma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:\n\nárea amostrada igual ou superior a 100 m²;\nnúmero de espécies igual ou superior a 10.\n\nTarefa: construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.\nUtilize o operador NÃO para negar a condição de adequação.\nConsidere a condição:\nNÃO ((área &gt;= 100) E (espécies &gt;= 10))\n\n\nExercício 15 — Desafio: decisão com três critérios\nUma área de conservação receberá prioridade de pesquisa se:\n\npossuir pelo menos 20 espécies registradas;\napresentar área menor que 500 hectares ou conter uma espécie endêmica.\n\nTarefa: construa um fluxograma que leia o número de espécies, a área e a presença de espécies endêmicas (verdadeiro ou falso). O algoritmo deverá informar \"Prioridade de pesquisa\" ou \"Sem prioridade\".\nA condição lógica é:\n(espécies &gt;= 20) E ((área &lt; 500) OU (endêmica = verdadeiro))\n\n\nExercício 16 — Desafio: classificação de registros\nUma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:\n\na abundância for maior que zero;\nas coordenadas estiverem disponíveis;\na identificação taxonômica não estiver marcada como duvidosa.\n\nConsidere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.\nTarefa: construa um fluxograma que leia as três informações e classifique o registro como \"Válido\" ou \"Inválido\".\nUtilize operadores relacionais e lógicos, incluindo E e NÃO."
   },
   {
     "objectID": "aulas/lista1/index.html",
@@ -251,57 +265,6 @@
     "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
     "section": "",
     "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
-  },
-  {
-    "objectID": "Untitled.html",
-    "href": "Untitled.html",
-    "title": "Teste Mermaid",
-    "section": "",
-    "text": "flowchart TD\n    A[Inicio] --&gt; B[Fim]\n\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n    A([Inicio]) --&gt; B[Ler os dados]\n    B --&gt; C{Valor maior que 10?}\n    C --&gt;|Sim| D[Exibir Alto]\n    C --&gt;|Nao| E[Exibir Baixo]\n    D --&gt; F([Fim])\n    E --&gt; F"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Sobre o curso",
-    "section": "",
-    "text": "O conteúdo nesse sítio tem como objetivo servir como material de apoio para a disciplina Fundamentos de programação para Ciências Biológicas, oferecida como disciplina eletiva no Departamento de Genética, Ecologia e Evolução da Universidade Federal de Minas Gerais, ministrada por mim, Gabriel Nakamura.\nAqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja esta página.\nVeja página de preparação para a disciplina para saber o que você precisa fazer antes do início das aulas presenciais.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "about.html#avaliação",
-    "href": "about.html#avaliação",
-    "title": "Sobre o curso",
-    "section": "Avaliação",
-    "text": "Avaliação\nA avaliação da disciplina será feita a partir de listas de exercícios (três listas) e uma avaliação final. As instruções detalhadas da avaliação final podem ser acessadas aqui",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "about.html#professores",
-    "href": "about.html#professores",
-    "title": "Sobre o curso",
-    "section": "Professores",
-    "text": "Professores\n\n\n\n\nGabriel Nakamura\n\n\n\nSou professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tenho graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, macroecologia e reprodutibilidade computacional em pesquisa. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha página profissional",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Fundamentos de Programação para Ciências Biológicas",
-    "section": "",
-    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nListas de exercícios\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Cronograma do curso"
-    ]
   },
   {
     "objectID": "links.html",
@@ -334,6 +297,50 @@
     "crumbs": [
       "Informações sobre o curso",
       "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Fundamentos de Programação para Ciências Biológicas",
+    "section": "",
+    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nListas de exercícios\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\n\n\n\n\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Cronograma do curso"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre o curso",
+    "section": "",
+    "text": "O conteúdo nesse sítio tem como objetivo servir como material de apoio para a disciplina Fundamentos de programação para Ciências Biológicas, oferecida como disciplina eletiva no Departamento de Genética, Ecologia e Evolução da Universidade Federal de Minas Gerais, ministrada por mim, Gabriel Nakamura.\nAqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja esta página.\nVeja página de preparação para a disciplina para saber o que você precisa fazer antes do início das aulas presenciais.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "about.html#avaliação",
+    "href": "about.html#avaliação",
+    "title": "Sobre o curso",
+    "section": "Avaliação",
+    "text": "Avaliação\nA avaliação da disciplina será feita a partir de listas de exercícios (três listas) e uma avaliação final. As instruções detalhadas da avaliação final podem ser acessadas aqui",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "about.html#professores",
+    "href": "about.html#professores",
+    "title": "Sobre o curso",
+    "section": "Professores",
+    "text": "Professores\n\n\n\n\nGabriel Nakamura\n\n\n\nSou professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tenho graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, macroecologia e reprodutibilidade computacional em pesquisa. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha página profissional",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
     ]
   },
   {
@@ -972,5 +979,124 @@
     "title": "Ecologia evolutiva",
     "section": "Uma brevíssima explicação sobre likelihood",
     "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#números-primos",
+    "href": "aulas/lista0/index.html#números-primos",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Elabore um fluxograma que leiam um valor n inteiro e verifique se este é ou não é um número primo\n\n\n\n\n\n\nDica\n\n\n\nUm número primo é divisível por um e por ele mesmo"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#o-tal-do-pi",
+    "href": "aulas/lista0/index.html#o-tal-do-pi",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "11.1 O tal do \\(\\pi\\)",
+    "text": "11.1 O tal do \\(\\pi\\)\nO número \\(\\pi\\) pode ser calculado por meio da série infinita:\n\\[\n\\pi = 4 \\left(\n1 - \\frac{1}{3} + \\frac{1}{5}\n- \\frac{1}{7} + \\frac{1}{9} - \\cdots\n\\right)\n\\]\nElabore um fluxograma que calcule e exiba o valor do número \\(\\pi\\) utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#séries-numéricas",
+    "href": "aulas/lista0/index.html#séries-numéricas",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#números-complexos",
+    "href": "aulas/lista0/index.html#números-complexos",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Elabore um fluxograma que, dados dois números complexos c1 e c2, calculem as seguintes operações: soma, subtração e multiplicação. Lembrando: um número complexo possui duas partes, uma real (re) e uma imaginária (im), representado genericamente como c = re + j-im."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#section",
+    "href": "aulas/lista0/index.html#section",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "O número 3025 possui uma característica interessante: \\(30 + 25 = 55\\) e \\(55^2\\) = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#mais-séries",
+    "href": "aulas/lista0/index.html#mais-séries",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "O Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:\n\\[\n\\frac{2 \\times 3}{X+3}\n+ \\frac{2 \\times 5}{X+5}\n+ \\frac{2 \\times 7}{X+7}\n+ \\frac{2 \\times 9}{X+9}\n\\]"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#temperatura-da-água",
+    "href": "aulas/lista0/index.html#temperatura-da-água",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Um pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.\nTarefa: construa um fluxograma que leia a temperatura e exiba a mensagem \"Temperatura elevada\" quando a temperatura for maior que 25 °C. Caso contrário, exiba \"Temperatura dentro do limite\".\nUtilize o operador relacional &gt;."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#contagem-de-indivíduos",
+    "href": "aulas/lista0/index.html#contagem-de-indivíduos",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Durante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.\nTarefa: construa um fluxograma que leia o número de peixes e informe \"Meta atingida\" se foram capturados pelo menos 20 indivíduos. Caso contrário, informe \"Meta não atingida\".\nUtilize o operador &gt;=."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#verificação-de-uma-faixa-de-valores",
+    "href": "aulas/lista0/index.html#verificação-de-uma-faixa-de-valores",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Uma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.\nTarefa: construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.\nUtilize os operadores &gt;= e &lt;=. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#identificação-de-uma-espécie-por-características",
+    "href": "aulas/lista0/index.html#identificação-de-uma-espécie-por-características",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Para simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:\n\ncomprimento corporal maior que 10 cm;\nmassa corporal menor que 50 g.\n\nTarefa: construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.\nUtilize &gt; e &lt;, combinados pelo operador E."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#alerta-ambiental",
+    "href": "aulas/lista0/index.html#alerta-ambiental",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Uma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.\nTarefa: construa um fluxograma que leia as duas variáveis e emita \"Alerta ambiental\" quando pelo menos uma das condições for verdadeira. Caso contrário, exiba \"Condições sem alerta\".\nUtilize o operador lógico OU."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#classificação-de-um-ambiente",
+    "href": "aulas/lista0/index.html#classificação-de-um-ambiente",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Uma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:\n\noxigênio dissolvido inferior a 4 mg/L;\npH inferior a 5,5.\n\nTarefa: construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.\nA condição deve combinar os operadores E e OU. Utilize parênteses para deixar explícita a ordem lógica:\n(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#triagem-de-amostras-biológicas",
+    "href": "aulas/lista0/index.html#triagem-de-amostras-biológicas",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Uma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:\n\nconcentração de DNA superior a 50 unidades;\nconcentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.\n\nTarefa: construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.\nA condição lógica é:\n(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#verificação-de-ausência-de-dados",
+    "href": "aulas/lista0/index.html#verificação-de-ausência-de-dados",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Uma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável temperatura_registrada pode assumir apenas os valores verdadeiro ou falso.\nTarefa: construa um fluxograma que leia essa variável e informe \"Registro incompleto\" quando não houver registro de temperatura. Caso contrário, informe \"Registro completo\".\nUtilize o operador NÃO."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#identificação-de-parcelas-fora-dos-critérios",
+    "href": "aulas/lista0/index.html#identificação-de-parcelas-fora-dos-critérios",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Uma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:\n\nárea amostrada igual ou superior a 100 m²;\nnúmero de espécies igual ou superior a 10.\n\nTarefa: construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.\nUtilize o operador NÃO para negar a condição de adequação.\nConsidere a condição:\nNÃO ((área &gt;= 100) E (espécies &gt;= 10))"
+  },
+  {
+    "objectID": "aulas/lista0/index.html#classificação-de-registros",
+    "href": "aulas/lista0/index.html#classificação-de-registros",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Uma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:\n\na abundância for maior que zero;\nas coordenadas estiverem disponíveis;\na identificação taxonômica não estiver marcada como duvidosa.\n\nConsidere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.\nTarefa: construa um fluxograma que leia as três informações e classifique o registro como \"Válido\" ou \"Inválido\".\nUtilize operadores relacionais e lógicos, incluindo E e NÃO."
+  },
+  {
+    "objectID": "aulas/lista0/index.html#fibonacci",
+    "href": "aulas/lista0/index.html#fibonacci",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Um número da série de Fibonacci é gerado a partir da soma de dois valores imediatamente anteriores. Por convenção o primeiro número, \\(f_0\\) é 0, e o segundo é \\(f_1\\) é 1. A partir desses valores podemos calcular o n-ésimo elemento da série assim:\n\\[\nf_n = f_{n-1} + f_{n-2}\n\\] Elabore um fluxograma que calcule o valor \\(f_n\\) a partir de um valor n lido"
   }
 ]

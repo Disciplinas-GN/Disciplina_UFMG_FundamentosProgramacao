@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Gabriel Nakamura">
 
-<title>Lista 0 - Algoritmos e lógica – Fundamentos de programação para Ciências Biológicas</title>
+<title>Lista de exercícios — Operadores relacionais e lógicos em fluxogramas – Fundamentos de programação para Ciências Biológicas</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -19,41 +20,6 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
-}
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -107,6 +73,35 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -281,7 +276,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Lista 0 - Algoritmos e lógica</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Lista de exercícios — Operadores relacionais e lógicos em fluxogramas</li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -414,20 +409,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Nesta página</h2>
    
   <ul>
-  <li><a href="#objetivo" id="toc-objetivo" class="nav-link active" data-scroll-target="#objetivo">Objetivo</a></li>
-  <li><a href="#algoritmos" id="toc-algoritmos" class="nav-link" data-scroll-target="#algoritmos">Algoritmos</a>
-  <ul class="collapse">
-  <li><a href="#exercício-1-descobrindo-a-moeda-falsa" id="toc-exercício-1-descobrindo-a-moeda-falsa" class="nav-link" data-scroll-target="#exercício-1-descobrindo-a-moeda-falsa">Exercício 1 — Descobrindo a moeda falsa</a>
-  <ul class="collapse">
-  <li><a href="#tarefa" id="toc-tarefa" class="nav-link" data-scroll-target="#tarefa">Tarefa</a></li>
-  </ul></li>
-  <li><a href="#exercício-2---interpretação-de-algoritmos" id="toc-exercício-2---interpretação-de-algoritmos" class="nav-link" data-scroll-target="#exercício-2---interpretação-de-algoritmos">Exercício 2 - Interpretação de algoritmos</a></li>
-  </ul></li>
-  <li><a href="#operadores-relacionais-e-lógicos" id="toc-operadores-relacionais-e-lógicos" class="nav-link" data-scroll-target="#operadores-relacionais-e-lógicos">Operadores relacionais e lógicos</a>
-  <ul class="collapse">
-  <li><a href="#exercício-3---fluxogramas" id="toc-exercício-3---fluxogramas" class="nav-link" data-scroll-target="#exercício-3---fluxogramas">Exercício 3 - Fluxogramas</a></li>
-  <li><a href="#exercício-1" id="toc-exercício-1" class="nav-link" data-scroll-target="#exercício-1">Exercício 1</a></li>
-  </ul></li>
+  <li><a href="#temperatura-da-água" id="toc-temperatura-da-água" class="nav-link active" data-scroll-target="#temperatura-da-água"><span class="header-section-number">1</span> Temperatura da água</a></li>
+  <li><a href="#contagem-de-indivíduos" id="toc-contagem-de-indivíduos" class="nav-link" data-scroll-target="#contagem-de-indivíduos"><span class="header-section-number">2</span> Contagem de indivíduos</a></li>
+  <li><a href="#verificação-de-uma-faixa-de-valores" id="toc-verificação-de-uma-faixa-de-valores" class="nav-link" data-scroll-target="#verificação-de-uma-faixa-de-valores"><span class="header-section-number">3</span> Verificação de uma faixa de valores</a></li>
+  <li><a href="#identificação-de-uma-espécie-por-características" id="toc-identificação-de-uma-espécie-por-características" class="nav-link" data-scroll-target="#identificação-de-uma-espécie-por-características"><span class="header-section-number">4</span> Identificação de uma espécie por características</a></li>
+  <li><a href="#alerta-ambiental" id="toc-alerta-ambiental" class="nav-link" data-scroll-target="#alerta-ambiental"><span class="header-section-number">5</span> Alerta ambiental</a></li>
+  <li><a href="#classificação-de-um-ambiente" id="toc-classificação-de-um-ambiente" class="nav-link" data-scroll-target="#classificação-de-um-ambiente"><span class="header-section-number">6</span> Classificação de um ambiente</a></li>
+  <li><a href="#triagem-de-amostras-biológicas" id="toc-triagem-de-amostras-biológicas" class="nav-link" data-scroll-target="#triagem-de-amostras-biológicas"><span class="header-section-number">7</span> Triagem de amostras biológicas</a></li>
+  <li><a href="#verificação-de-ausência-de-dados" id="toc-verificação-de-ausência-de-dados" class="nav-link" data-scroll-target="#verificação-de-ausência-de-dados"><span class="header-section-number">8</span> Verificação de ausência de dados</a></li>
+  <li><a href="#identificação-de-parcelas-fora-dos-critérios" id="toc-identificação-de-parcelas-fora-dos-critérios" class="nav-link" data-scroll-target="#identificação-de-parcelas-fora-dos-critérios"><span class="header-section-number">9</span> Identificação de parcelas fora dos critérios</a></li>
+  <li><a href="#classificação-de-registros" id="toc-classificação-de-registros" class="nav-link" data-scroll-target="#classificação-de-registros"><span class="header-section-number">10</span> classificação de registros</a></li>
+  <li><a href="#números-primos" id="toc-números-primos" class="nav-link" data-scroll-target="#números-primos"><span class="header-section-number">11</span> Números primos</a></li>
+  <li><a href="#o-tal-do-pi" id="toc-o-tal-do-pi" class="nav-link" data-scroll-target="#o-tal-do-pi"><span class="header-section-number">12</span> O tal do <span class="math inline">\(\pi\)</span></a></li>
+  <li><a href="#séries-numéricas" id="toc-séries-numéricas" class="nav-link" data-scroll-target="#séries-numéricas"><span class="header-section-number">13</span> Séries numéricas</a></li>
+  <li><a href="#números-complexos" id="toc-números-complexos" class="nav-link" data-scroll-target="#números-complexos"><span class="header-section-number">14</span> Números complexos</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section"><span class="header-section-number">15</span> 3025</a></li>
+  <li><a href="#mais-séries" id="toc-mais-séries" class="nav-link" data-scroll-target="#mais-séries"><span class="header-section-number">16</span> Mais séries</a></li>
+  <li><a href="#fibonacci" id="toc-fibonacci" class="nav-link" data-scroll-target="#fibonacci"><span class="header-section-number">17</span> Fibonacci</a></li>
+  <li><a href="#busca-mensagem" id="toc-busca-mensagem" class="nav-link" data-scroll-target="#busca-mensagem"><span class="header-section-number">18</span> Busca mensagem</a></li>
   </ul>
 </nav>
     </div>
@@ -437,13 +436,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Lista 0 - Algoritmos e lógica</h1>
+<h1 class="title">Lista de exercícios — Operadores relacionais e lógicos em fluxogramas</h1>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Autor</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel Nakamura </p>
+          </div>
+  </div>
     
   
     
@@ -454,82 +459,106 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Para acessar diretamente um template via Github acesse <a href="https://classroom50.org/Disciplinas-GN/fundamentos-de-programacao-c-biologicas/assignments/algoritmos-e-logica/accept">esse link</a>. Aceite o convite e abra o Codespaces como mostrado na <a href="https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula0_preparacao_computadores/#sec-codespaces">seção de configuração dos Codespaces individuais</a>.</p>
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Importante
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Caso você já tenha criado o seu codespace individual, apenas aceite o link para a tarefa e abra o seu codespace criado anteriormente. Coloque a tarefa na pasta indicada. No caso dessa tarefa o arquivo que você deve preencher é <code>Classroom_UFMG_Fundamentos_Programacao/pratica0/respostas_pratica0.txt</code></p>
-</div>
-</div>
-<section id="objetivo" class="level1">
-<h1>Objetivo</h1>
-<p>Essa lista de exercícios tem como objetivo realizar práticas de lógica que serão importantes para a sequência das aulas. Para resolução você não precisa de nenhuma linguagem de programação, apenas raciocínio lógico e bom-senso. O modo de resolução é livre, mas dê preferência ao formato mostrado em aula, que segue o exemplo mostrado abaixo:</p>
-<p>Início 1. Pegue os valores 100, 67 e 30 2. Subtrair 67 de 100 e dividir o resultado por 30 3. mostrar o resultado final FIM</p>
-</section>
-<section id="algoritmos" class="level1">
-<h1>Algoritmos</h1>
-<section id="exercício-1-descobrindo-a-moeda-falsa" class="level2">
-<h2 class="anchored" data-anchor-id="exercício-1-descobrindo-a-moeda-falsa">Exercício 1 — Descobrindo a moeda falsa</h2>
-<p>Você possui <strong>cinco moedas aparentemente iguais</strong>, mas sabe que <strong>uma delas é falsa</strong>. A moeda falsa é <strong>mais leve</strong> do que as outras quatro moedas.</p>
-<p>Você possui uma <strong>balança de dois pratos</strong>, que permite apenas comparar o peso dos objetos colocados em cada lado. A balança pode indicar que:</p>
+<p>Resolva os exercícios utilizando fluxogramas. Utilize os símbolos convencionais:</p>
 <ul>
-<li>os dois lados têm o mesmo peso;</li>
-<li>o lado esquerdo é mais leve;</li>
-<li>o lado direito é mais leve.</li>
+<li><strong>Elipse:</strong> início e fim do algoritmo.</li>
+<li><strong>Paralelogramo:</strong> entrada e saída de dados.</li>
+<li><strong>Retângulo:</strong> processamento ou atribuição de valores.</li>
+<li><strong>Losango:</strong> decisão ou condição lógica.</li>
+<li><strong>Setas:</strong> direção do fluxo de execução.</li>
 </ul>
-<section id="tarefa" class="level3">
-<h3 class="anchored" data-anchor-id="tarefa">Tarefa</h3>
-<p>Descreva, na forma de um <strong>algoritmo</strong>, como descobrir qual é a moeda falsa utilizando o <strong>menor número possível de pesagens</strong>.</p>
-<p>Você não precisa utilizar nenhuma linguagem de programação. Utilize apenas raciocínio lógico e descreva as etapas da solução de forma clara e ordenada.</p>
-<p>Dê preferência ao formato utilizado em aula:</p>
-<p><strong>Início</strong></p>
-<ol type="1">
-<li><p>…</p></li>
-<li><p>…</p></li>
-<li><p>…</p></li>
-</ol>
-<p><strong>FIM</strong></p>
-<p><strong>Importante:</strong> sua solução deve funcionar independentemente de qual das cinco moedas seja a falsa.</p>
+<p>Nos losangos, escreva as condições utilizando operadores relacionais e lógicos. Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados.</p>
+<p>Não é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.</p>
+<p>Os fluxogramas podem ser criados usando o site <a href="https://www.drawio.com/">drawio</a>. Você pode salvar a resposta de cada exercício diretamente no seu repositório do github usando o próprio drawio. Se preferir pode também utilizar o <code>mermaid</code> diretamente em um script, e depois salvá-lo no seu repositório.</p>
+<section id="temperatura-da-água" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Temperatura da água</h1>
+<p>Um pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.</p>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia a temperatura e exiba a mensagem <code>"Temperatura elevada"</code> quando a temperatura for maior que 25 °C. Caso contrário, exiba <code>"Temperatura dentro do limite"</code>.</p>
+<p>Utilize o operador relacional <code>&gt;</code>.</p>
 </section>
+<section id="contagem-de-indivíduos" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Contagem de indivíduos</h1>
+<p>Durante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.</p>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia o número de peixes e informe <code>"Meta atingida"</code> se foram capturados pelo menos 20 indivíduos. Caso contrário, informe <code>"Meta não atingida"</code>.</p>
+<p>Utilize o operador <code>&gt;=</code>.</p>
 </section>
-<section id="exercício-2---interpretação-de-algoritmos" class="level2">
-<h2 class="anchored" data-anchor-id="exercício-2---interpretação-de-algoritmos">Exercício 2 - Interpretação de algoritmos</h2>
-<p>Considere o algoritmo</p>
-<p><strong>INÍCIO</strong></p>
-<ol type="1">
-<li><p>Ler os valores de A e B</p></li>
-<li><p>C &lt;- 0</p></li>
-<li><p>Enquanto A &gt; B Faça</p></li>
-<li><pre><code> Subtraia B de A, coloque o resultado em A e some 1 em C </code></pre></li>
-<li><p>Fim Enquanto</p></li>
-<li><p>Mostre os valores finais de C e de A</p></li>
-</ol>
-<p><strong>FIM</strong></p>
-<p>Execute essas instruções para os seguintes pares de números: 10 e 2, 6 e 2, 15 e 3. O que significa o valor final de C? e o Valor final de A?</p>
+<section id="verificação-de-uma-faixa-de-valores" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Verificação de uma faixa de valores</h1>
+<p>Uma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.</p>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.</p>
+<p>Utilize os operadores <code>&gt;=</code> e <code>&lt;=</code>. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.</p>
 </section>
-</section>
-<section id="operadores-relacionais-e-lógicos" class="level1">
-<h1>Operadores relacionais e lógicos</h1>
-<p>Esta lista tem como objetivo praticar a construção e a avaliação de <strong>expressões lógicas</strong>, utilizando operadores relacionais e lógicos.</p>
-<p>Os exercícios devem ser resolvidos inicialmente por meio de raciocínio lógico. Quando solicitado, utilize a linguagem R para testar as expressões.</p>
-<p>Ao final da lista, você deverá ser capaz de:</p>
+<section id="identificação-de-uma-espécie-por-características" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Identificação de uma espécie por características</h1>
+<p>Para simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:</p>
 <ul>
-<li>comparar valores utilizando operadores relacionais;</li>
-<li>identificar quando uma expressão é verdadeira ou falsa;</li>
-<li>combinar condições utilizando operadores lógicos;</li>
-<li>interpretar expressões lógicas em problemas biológicos;</li>
-<li>construir condições mais complexas a partir de condições simples.</li>
+<li>comprimento corporal maior que 10 cm;</li>
+<li>massa corporal menor que 50 g.</li>
 </ul>
-<section id="exercício-3---fluxogramas" class="level2">
-<h2 class="anchored" data-anchor-id="exercício-3---fluxogramas">Exercício 3 - Fluxogramas</h2>
-<p>Elabora um fluxograma que calcule quantas notas de 50, 10 e 1 reais são necessárias para pagar uma conta cujo valor é fornecido. Lembre-se de usar o <a href="https://www.drawio.com/">draw.io</a> para elaborar o seu fluxograma.</p>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.</p>
+<p>Utilize <code>&gt;</code> e <code>&lt;</code>, combinados pelo operador <code>E</code>.</p>
+</section>
+<section id="alerta-ambiental" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Alerta ambiental</h1>
+<p>Uma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.</p>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia as duas variáveis e emita <code>"Alerta ambiental"</code> quando pelo menos uma das condições for verdadeira. Caso contrário, exiba <code>"Condições sem alerta"</code>.</p>
+<p>Utilize o operador lógico <code>OU</code>.</p>
+</section>
+<section id="classificação-de-um-ambiente" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Classificação de um ambiente</h1>
+<p>Uma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:</p>
+<ul>
+<li>oxigênio dissolvido inferior a 4 mg/L;</li>
+<li>pH inferior a 5,5.</li>
+</ul>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.</p>
+<p>A condição deve combinar os operadores <code>E</code> e <code>OU</code>. Utilize parênteses para deixar explícita a ordem lógica:</p>
+<p><code>(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))</code></p>
+</section>
+<section id="triagem-de-amostras-biológicas" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> Triagem de amostras biológicas</h1>
+<p>Uma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:</p>
+<ul>
+<li>concentração de DNA superior a 50 unidades;</li>
+<li>concentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.</li>
+</ul>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.</p>
+<p>A condição lógica é:</p>
+<p><code>(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))</code></p>
+</section>
+<section id="verificação-de-ausência-de-dados" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> Verificação de ausência de dados</h1>
+<p>Uma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável <code>temperatura_registrada</code> pode assumir apenas os valores verdadeiro ou falso.</p>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia essa variável e informe <code>"Registro incompleto"</code> quando não houver registro de temperatura. Caso contrário, informe <code>"Registro completo"</code>.</p>
+<p>Utilize o operador <code>NÃO</code>.</p>
+</section>
+<section id="identificação-de-parcelas-fora-dos-critérios" class="level1" data-number="9">
+<h1 data-number="9"><span class="header-section-number">9</span> Identificação de parcelas fora dos critérios</h1>
+<p>Uma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:</p>
+<ul>
+<li>área amostrada igual ou superior a 100 m²;</li>
+<li>número de espécies igual ou superior a 10.</li>
+</ul>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.</p>
+<p>Utilize o operador <code>NÃO</code> para negar a condição de adequação.</p>
+<p>Considere a condição:</p>
+<p><code>NÃO ((área &gt;= 100) E (espécies &gt;= 10))</code></p>
+</section>
+<section id="classificação-de-registros" class="level1" data-number="10">
+<h1 data-number="10"><span class="header-section-number">10</span> classificação de registros</h1>
+<p>Uma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:</p>
+<ul>
+<li>a abundância for maior que zero;</li>
+<li>as coordenadas estiverem disponíveis;</li>
+<li>a identificação taxonômica não estiver marcada como duvidosa.</li>
+</ul>
+<p>Considere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.</p>
+<p><strong>Tarefa:</strong> construa um fluxograma que leia as três informações e classifique o registro como <code>"Válido"</code> ou <code>"Inválido"</code>.</p>
+<p>Utilize operadores relacionais e lógicos, incluindo <code>E</code> e <code>NÃO</code>.</p>
+</section>
+<section id="números-primos" class="level1" data-number="11">
+<h1 data-number="11"><span class="header-section-number">11</span> Números primos</h1>
+<p>Elabore um fluxograma que leiam um valor n inteiro e verifique se este é ou não é um número primo</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -540,35 +569,55 @@ Dica
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>lembre-se de usar os operadores de atribuição</p>
+<p>Um número primo é divisível por um e por ele mesmo</p>
 </div>
 </div>
 </section>
-<section id="exercício-1" class="level2">
-<h2 class="anchored" data-anchor-id="exercício-1">Exercício 1</h2>
-<p>Considere os valores:</p>
-<div class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="dv">10</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>y <span class="ot">&lt;-</span> <span class="dv">20</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>z <span class="ot">&lt;-</span> <span class="dv">10</span></span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
-</div>
-<p>Para cada expressão abaixo, determine se o resultado será TRUE ou FALSE, antes de executar o código.</p>
-<ol type="1">
-<li>x == y</li>
-<li>x == z</li>
-<li>x != y</li>
-<li>x != z</li>
-<li>x &lt; y</li>
-<li>x &gt; y</li>
-<li>x &lt;= z</li>
-<li>y &gt;= x</li>
-<li>x &gt;= y</li>
-<li>z &lt;= x</li>
-</ol>
-<p>Depois utilize o R para verificar suas respostas</p>
-
-
+<section id="o-tal-do-pi" class="level1" data-number="12">
+<h1 data-number="12"><span class="header-section-number">12</span> O tal do <span class="math inline">\(\pi\)</span></h1>
+<p>O número <span class="math inline">\(\pi\)</span> pode ser calculado por meio da série infinita:</p>
+<p><span class="math display">\[
+\pi = 4 \left(
+1 - \frac{1}{3} + \frac{1}{5}
+- \frac{1}{7} + \frac{1}{9} - \cdots
+\right)
+\]</span></p>
+<p>Elabore um fluxograma que calcule e exiba o valor do número <span class="math inline">\(\pi\)</span> utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005</p>
 </section>
+<section id="séries-numéricas" class="level1" data-number="13">
+<h1 data-number="13"><span class="header-section-number">13</span> Séries numéricas</h1>
+<p>Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.</p>
+</section>
+<section id="números-complexos" class="level1" data-number="14">
+<h1 data-number="14"><span class="header-section-number">14</span> Números complexos</h1>
+<p>Elabore um fluxograma que, dados dois números complexos c1 e c2, calculem as seguintes operações: soma, subtração e multiplicação. Lembrando: um número complexo possui duas partes, uma real (re) e uma imaginária (im), representado genericamente como c = re + j-im.</p>
+</section>
+<section id="section" class="level1" data-number="15">
+<h1 data-number="15"><span class="header-section-number">15</span> 3025</h1>
+<p>O número 3025 possui uma característica interessante: <span class="math inline">\(30 + 25 = 55\)</span> e <span class="math inline">\(55^2\)</span> = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.</p>
+</section>
+<section id="mais-séries" class="level1" data-number="16">
+<h1 data-number="16"><span class="header-section-number">16</span> Mais séries</h1>
+<p>O Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:</p>
+<p><span class="math display">\[
+\frac{2 \times 3}{X+3}
++ \frac{2 \times 5}{X+5}
++ \frac{2 \times 7}{X+7}
++ \frac{2 \times 9}{X+9}
+\]</span></p>
+</section>
+<section id="fibonacci" class="level1" data-number="17">
+<h1 data-number="17"><span class="header-section-number">17</span> Fibonacci</h1>
+<p>Um número da série de Fibonacci é gerado a partir da soma de dois valores imediatamente anteriores. Por convenção o primeiro número, <span class="math inline">\(f_0\)</span> é 0, e o segundo é <span class="math inline">\(f_1\)</span> é 1. A partir desses valores podemos calcular o n-ésimo elemento da série assim:</p>
+<p><span class="math display">\[
+f_n = f_{n-1} + f_{n-2}
+\]</span> Elabore um fluxograma que calcule o valor <span class="math inline">\(f_n\)</span> a partir de um valor n lido</p>
+</section>
+<section id="busca-mensagem" class="level1" data-number="18">
+<h1 data-number="18"><span class="header-section-number">18</span> Busca mensagem</h1>
+<p>Elabore um fluxograma que possibilita a entrada de duas cadeias de caracteres: <strong>BUSCA</strong> e <strong>MENSAGEM</strong>, e então exiba todas as posições da cadeia contida em BUSCA que foram localizadas em MENSAGEM</p>
+
+
 </section>
 
 </main> <!-- /main -->
