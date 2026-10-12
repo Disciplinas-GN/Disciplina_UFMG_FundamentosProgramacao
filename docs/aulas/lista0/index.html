@@ -422,11 +422,8 @@ window.Quarto = {
   <li><a href="#números-primos" id="toc-números-primos" class="nav-link" data-scroll-target="#números-primos"><span class="header-section-number">11</span> Números primos</a></li>
   <li><a href="#o-tal-do-pi" id="toc-o-tal-do-pi" class="nav-link" data-scroll-target="#o-tal-do-pi"><span class="header-section-number">12</span> O tal do <span class="math inline">\(\pi\)</span></a></li>
   <li><a href="#séries-numéricas" id="toc-séries-numéricas" class="nav-link" data-scroll-target="#séries-numéricas"><span class="header-section-number">13</span> Séries numéricas</a></li>
-  <li><a href="#números-complexos" id="toc-números-complexos" class="nav-link" data-scroll-target="#números-complexos"><span class="header-section-number">14</span> Números complexos</a></li>
-  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section"><span class="header-section-number">15</span> 3025</a></li>
-  <li><a href="#mais-séries" id="toc-mais-séries" class="nav-link" data-scroll-target="#mais-séries"><span class="header-section-number">16</span> Mais séries</a></li>
-  <li><a href="#fibonacci" id="toc-fibonacci" class="nav-link" data-scroll-target="#fibonacci"><span class="header-section-number">17</span> Fibonacci</a></li>
-  <li><a href="#busca-mensagem" id="toc-busca-mensagem" class="nav-link" data-scroll-target="#busca-mensagem"><span class="header-section-number">18</span> Busca mensagem</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section"><span class="header-section-number">14</span> 3025</a></li>
+  <li><a href="#mais-séries" id="toc-mais-séries" class="nav-link" data-scroll-target="#mais-séries"><span class="header-section-number">15</span> Mais séries</a></li>
   </ul>
 </nav>
     </div>
@@ -666,7 +663,7 @@ Dica
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Um número primo é divisível por um e por ele mesmo</p>
+<p>Um número primo é um número inteiro divisível <strong>somente</strong> por um e por ele mesmo</p>
 </div>
 </div>
 </section>
@@ -692,9 +689,7 @@ Dica
 <div class="callout-body-container callout-body">
 <p>A série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:</p>
 <p><span class="math display">\[
-\[
 4\frac{(-1)^k}{2k+1}
-\]
 \]</span> Portanto, o <span class="math inline">\(k\)</span> passa a ser o índice que, quando substituído, gera a série apresentada</p>
 </div>
 </div>
@@ -703,16 +698,25 @@ Dica
 <h1 data-number="13"><span class="header-section-number">13</span> Séries numéricas</h1>
 <p>Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.</p>
 </section>
-<section id="números-complexos" class="level1" data-number="14">
-<h1 data-number="14"><span class="header-section-number">14</span> Números complexos</h1>
-<p>Elabore um fluxograma que, dados dois números complexos c1 e c2, calculem as seguintes operações: soma, subtração e multiplicação. Lembrando: um número complexo possui duas partes, uma real (re) e uma imaginária (im), representado genericamente como c = re + j-im.</p>
-</section>
-<section id="section" class="level1" data-number="15">
-<h1 data-number="15"><span class="header-section-number">15</span> 3025</h1>
+<section id="section" class="level1" data-number="14">
+<h1 data-number="14"><span class="header-section-number">14</span> 3025</h1>
 <p>O número 3025 possui uma característica interessante: <span class="math inline">\(30 + 25 = 55\)</span> e <span class="math inline">\(55^2\)</span> = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+💡 Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Um número de quatro dígitos dividido por 100 resulta numa parte inteira correspondente aos dois primeiros dígitos. Por outro lado, a sobra da divisão por 100 corresponde aos dois dígitos da direita. - A parte inteira de uma divisão entre dois números pode ser obtida com <code>%/%</code> - O resto de uma divisão entre dois números pode ser obtido com <code>%%</code></p>
+</div>
+</div>
 </section>
-<section id="mais-séries" class="level1" data-number="16">
-<h1 data-number="16"><span class="header-section-number">16</span> Mais séries</h1>
+<section id="mais-séries" class="level1" data-number="15">
+<h1 data-number="15"><span class="header-section-number">15</span> Mais séries</h1>
 <p>O Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:</p>
 <p><span class="math display">\[
 \frac{2 \times 3}{X+3}
@@ -720,17 +724,6 @@ Dica
 + \frac{2 \times 7}{X+7}
 + \frac{2 \times 9}{X+9}
 \]</span></p>
-</section>
-<section id="fibonacci" class="level1" data-number="17">
-<h1 data-number="17"><span class="header-section-number">17</span> Fibonacci</h1>
-<p>Um número da série de Fibonacci é gerado a partir da soma de dois valores imediatamente anteriores. Por convenção o primeiro número, <span class="math inline">\(f_0\)</span> é 0, e o segundo é <span class="math inline">\(f_1\)</span> é 1. A partir desses valores podemos calcular o n-ésimo elemento da série assim:</p>
-<p><span class="math display">\[
-f_n = f_{n-1} + f_{n-2}
-\]</span> Elabore um fluxograma que calcule o valor <span class="math inline">\(f_n\)</span> a partir de um valor n lido</p>
-</section>
-<section id="busca-mensagem" class="level1" data-number="18">
-<h1 data-number="18"><span class="header-section-number">18</span> Busca mensagem</h1>
-<p>Elabore um fluxograma que possibilita a entrada de duas cadeias de caracteres: <strong>BUSCA</strong> e <strong>MENSAGEM</strong>, e então exiba todas as posições da cadeia contida em BUSCA que foram localizadas em MENSAGEM</p>
 
 
 </section>

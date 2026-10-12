@@ -1,0 +1,246 @@
+---
+title: "Resolução dos exercícios com fluxogramas"
+author: "Gabriel Nakamura"
+lang: pt-BR
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+# Temperatura da água
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler temperatura/]
+    B --> C{temperatura > 25?}
+    C -- Sim --> D[/Exibir "Temperatura elevada"/]
+    C -- Não --> E[/Exibir "Temperatura dentro do limite"/]
+    D --> F([Fim])
+    E --> F
+```
+
+# Contagem de indivíduos
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler número de peixes/]
+    B --> C{peixes >= 20?}
+    C -- Sim --> D[/Exibir "Meta atingida"/]
+    C -- Não --> E[/Exibir "Meta não atingida"/]
+    D --> F([Fim])
+    E --> F
+```
+
+# Verificação de uma faixa de valores
+
+A condição composta verifica se a temperatura está entre os dois limites, incluindo ambos.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler temperatura/]
+    B --> C{temperatura >= 18 AND temperatura <= 30?}
+    C -- Sim --> D[/Exibir "Dentro da faixa"/]
+    C -- Não --> E[/Exibir "Fora da faixa"/]
+    D --> F([Fim])
+    E --> F
+```
+
+# Identificação de uma espécie por características
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler comprimento e massa/]
+    B --> C{comprimento > 10 AND massa < 50?}
+    C -- Sim --> D[/Exibir "Atende aos critérios"/]
+    C -- Não --> E[/Exibir "Não atende aos critérios"/]
+    D --> F([Fim])
+    E --> F
+```
+
+# Alerta ambiental
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler temperatura e oxigênio dissolvido/]
+    B --> C{temperatura > 30 OR oxigênio < 3?}
+    C -- Sim --> D[/Exibir "Alerta ambiental"/]
+    C -- Não --> E[/Exibir "Condições sem alerta"/]
+    D --> F([Fim])
+    E --> F
+```
+
+# Classificação de um ambiente
+
+Os parênteses indicam que primeiro se avalia a condição do oxigênio **ou** do pH; esse resultado é então combinado com a condição da temperatura.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler temperatura, oxigênio e pH/]
+    B --> C{Temperatura > 28?}
+    C -- Não --> E[/Lagoa não prioritária/]
+    C -- Sim --> D{Oxigênio < 4?}
+    D -- Sim --> F[/Lagoa prioritária/]
+    D -- Não --> G{pH < 5.5?}
+    G -- Sim --> F
+    G -- Não --> E
+    E --> H([Fim])
+    F --> H
+```
+
+# Triagem de amostras biológicas
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler concentração e pureza do DNA/]
+    B --> C{Concentração > 50?}
+    C -- Sim --> D[/Encaminhar para análise adicional/]
+    C -- Não --> E{Concentração > 30?}
+    E -- Não --> F[/Não encaminhar para análise adicional/]
+    E -- Sim --> G{Pureza >= 1.8?}
+    G -- Sim --> D
+    G -- Não --> F
+    D --> H([Fim])
+    F --> H
+```
+
+# Verificação de ausência de dados
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler temperatura_registrada/]
+    B --> C{NOT temperatura_registrada?}
+    C -- Sim --> D[/Exibir "Registro incompleto"/]
+    C -- Não --> E[/Exibir "Registro completo"/]
+    D --> F([Fim])
+    E --> F
+```
+
+# Identificação de parcelas fora dos critérios
+
+A parcela é inadequada quando **não** atende simultaneamente aos dois critérios de adequação.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler área e número de espécies/]
+    B --> C{Área >= 100?}
+    C -- Não --> D[/Exibir Parcela inadequada/]
+    C -- Sim --> E{Espécies >= 10?}
+    E -- Não --> D
+    E -- Sim --> F[/Exibir Parcela adequada/]
+    D --> G([Fim])
+    F --> G
+```
+
+# Classificação de registros
+
+Neste fluxograma, `coordenadas_disponiveis` e `identificacao_confiavel` são variáveis booleanas. A identificação não pode estar marcada como duvidosa, portanto usamos `NOT identificacao_duvidosa`.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler abundância, coordenadas_disponiveis e identificacao_duvidosa/]
+    B --> C{abundância > 0 AND coordenadas_disponiveis AND NOT identificacao_duvidosa?}
+    C -- Sim --> D[/Exibir "Válido"/]
+    C -- Não --> E[/Exibir "Inválido"/]
+    D --> F([Fim])
+    E --> F
+```
+
+# Números primos
+
+Um número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo. O algoritmo testa possíveis divisores de 2 até \(n-1\); se encontrar algum divisor exato, o número não é primo.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler n/]
+    B --> C{n <= 1?}
+    C -- Sim --> D[/Exibir "Não é primo"/]
+    C -- Não --> E[ divisor = 2 ]
+    E --> F{divisor < n?}
+    F -- Não --> G[/Exibir "É primo"/]
+    F -->|Sim| H{"n / divisor<br/> == um número inteiro?"}
+    H -- Sim --> I[/Exibir "Não é primo"/]
+    H -- Não --> J[divisor = divisor + 1]
+    J --> F
+    D --> K([Fim])
+    G --> K
+    I --> K
+```
+
+# O tal do $\pi$
+
+A série de Leibniz é calculada termo a termo. Depois de cada termo, comparamos a aproximação atual com a anterior. O algoritmo termina quando a diferença absoluta entre as duas aproximações consecutivas é menor ou igual a $5 \times 10^{-12}$.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B["Definir soma = 0 e k = 0"]
+    B --> C["Definir pi_anterior = 0"]
+    C --> D["termo = 4 * (-1)^k / (2*k + 1)"]
+    D --> E["soma = soma + termo"]
+    E --> F["pi_atual = soma"]
+    F --> G{"k > 0?"}
+    G -- Não --> I["pi_anterior = pi_atual"]
+    G -- Sim --> H{"abs(pi_atual - pi_anterior) <= 0.000000000005?"}
+    H -- Sim --> J[/Exibir pi_atual/]
+    H -- Não --> I
+    I --> K["k = k + 1"]
+    K --> D
+    J --> L([Fim])
+```
+
+# Séries numéricas
+
+**Observação:** o enunciado fornecido não apresenta uma nova série matemática para este exercício. Para deixar o fluxograma utilizável sem inventar uma fórmula diferente, o diagrama abaixo aplica o mesmo procedimento da série de Leibniz para \(\pi\), usando a tolerância indicada neste exercício, \(5 \times 10^{-11}\). Se a intenção era outra série, substitua a expressão do termo pela fórmula correspondente.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B["Definir soma = 0; k = 0"]
+    B --> C["Definir valor_anterior = 0"]
+    C --> D["Calcular termo = 4 * (-1)^k / (2*k + 1)"]
+    D --> E["soma = soma + termo"]
+    E --> F["valor_atual = soma"]
+    F --> G{"k > 0 AND abs(valor_atual - valor_anterior) <= 0.00000000005?"}
+    G -->|Sim| H[/"Exibir valor_atual"/]
+    G -->|Não| I["valor_anterior = valor_atual"]
+    I --> J["k = k + 1"]
+    J --> D
+    H --> K([Fim])
+```
+
+# 3025
+
+Para um inteiro de quatro algarismos, separam-se os dois primeiros algarismos dos dois últimos. A propriedade é satisfeita quando o quadrado da soma dessas duas partes é igual ao número original.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler n/]
+    B --> C[/parte_esquerda = n %/% 100; parte_direita = n %% 100/]
+    C --> D[soma = parte_esquerda + parte_direita]
+    D --> E{soma * soma == n?}
+    E -- Sim --> F[/Exibir "Possui a propriedade"/]
+    E -- Não --> G[/Exibir "Não possui a propriedade"/]
+    F --> H([Fim])
+    G --> H
+```
+
+Considere que `%/%` representa a divisão inteira e `%%` representa o resto da divisão. O enunciado pressupõe que `n` seja um inteiro entre 1000 e 9999.
+
+# Mais séries
+
+O enunciado pede os 50 primeiros termos. Para $k$ de 1 a 50, o termo é $\frac{2(2k+1)}{X+(2k+1)}$, correspondendo aos denominadores $X+3, X+5, X+7,\ldots$. O algoritmo acumula os termos em uma soma.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/"Ler X"/]
+    B --> C["Definir soma = 0; k = 1"]
+    C --> D["termo = 2 * (2*k + 1) / (X + 2*k + 1)"]
+    D --> E["soma = soma + termo"]
+    E --> F{"k < 50?"}
+    F -->|Sim| G["k = k + 1"]
+    G --> D
+    F -->|Não| H[/"Exibir soma"/]
+    H --> I([Fim])
+```
+
+O valor de \(X\) deve ser tal que nenhum denominador \(X+3, X+5, \ldots, X+101\) seja zero.
+

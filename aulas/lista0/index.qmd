@@ -162,7 +162,7 @@ Utilize operadores relacionais e lógicos, incluindo `E` e `NÃO`.
 Elabore um fluxograma que leia um valor **n inteiro** e verifique se este **é ou não é um número primo**
 
 ::: callout-tip
-Um número primo é divisível por um e por ele mesmo
+Um número primo é um número inteiro divisível **somente** por um e por ele mesmo
 :::
 
 # O tal do $\pi$
@@ -183,9 +183,7 @@ Elabore um fluxograma que calcule e exiba o valor do número $\pi$ utilizando a 
 A série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:
 
 $$
-\[
 4\frac{(-1)^k}{2k+1}
-\]
 $$
 Portanto, o $k$ passa a ser o índice que, quando substituído, gera a série apresentada
 :::
@@ -194,13 +192,17 @@ Portanto, o $k$ passa a ser o índice que, quando substituído, gera a série ap
 
 Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.
 
-# Números complexos
-
-Elabore um fluxograma que, dados dois números complexos c1 e c2, calculem as seguintes operações: soma, subtração e multiplicação. Lembrando: um número complexo possui duas partes, uma real (re) e uma imaginária (im), representado genericamente como c = re + j-im.
 
 # 3025
 
 O número 3025 possui uma característica interessante: $30 + 25 = 55$ e $55^2$ = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.
+
+::: {.callout-tip icon=false}
+## 💡 Dica
+Um número de quatro dígitos dividido por 100 resulta numa parte inteira correspondente aos dois primeiros dígitos. Por outro lado, a sobra da divisão por 100 corresponde aos dois dígitos da direita.
+- A parte inteira de uma divisão entre dois números pode ser obtida com `%/%`
+- O resto de uma divisão entre dois números pode ser obtido com `%%`
+:::
 
 # Mais séries
 
@@ -213,14 +215,3 @@ $$
 + \frac{2 \times 9}{X+9}
 $$
 
-# Fibonacci
-
-Um número da série de Fibonacci é gerado a partir da soma de dois valores imediatamente anteriores. Por convenção o primeiro número, $f_0$ é 0, e o segundo é $f_1$ é 1. A partir desses valores podemos calcular o n-ésimo elemento da série assim:
-
-$$
-f_n = f_{n-1} + f_{n-2}
-$$ Elabore um fluxograma que calcule o valor $f_n$ a partir de um valor n lido
-
-# Busca mensagem
-
-Elabore um fluxograma que possibilita a entrada de duas cadeias de caracteres: **BUSCA** e **MENSAGEM**, e então exiba todas as posições da cadeia contida em BUSCA que foram localizadas em MENSAGEM
