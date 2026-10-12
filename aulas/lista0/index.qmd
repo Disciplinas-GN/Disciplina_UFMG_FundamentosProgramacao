@@ -5,19 +5,51 @@ lang: pt-BR
 number-sections: true
 ---
 
-Resolva os exercícios utilizando fluxogramas. Utilize os símbolos convencionais:
+Resolva os exercícios utilizando fluxogramas e os símbolos convencionais:
 
--   **Elipse:** início e fim do algoritmo.
--   **Paralelogramo:** entrada e saída de dados.
--   **Retângulo:** processamento ou atribuição de valores.
--   **Losango:** decisão ou condição lógica.
--   **Setas:** direção do fluxo de execução.
+- **Elipse:** início e fim do algoritmo.
+- **Paralelogramo:** entrada e saída de dados.
+- **Retângulo:** processamento ou atribuição de valores.
+- **Losango:** decisão ou condição lógica.
+- **Setas:** direção do fluxo de execução.
 
-Nos losangos, escreva as condições utilizando operadores relacionais e lógicos. Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados.
+Lembre-se que nos losangos é necessário escrever as condições utilizando operadores relacionais e lógicos, conforme necessário.
 
+Os **operadores relacionais** permitem comparar valores, produzindo um resultado verdadeiro ou falso. Os principais são:
+
+| Operador | Significado | Exemplo |
+|---|---|---|
+| `>` | Maior que | `idade > 5` |
+| `<` | Menor que | `temperatura < 30` |
+| `>=` | Maior ou igual a | `abundancia >= 10` |
+| `<=` | Menor ou igual a | `idade <= 20` |
+| `==` | Igual a | `especie == 1` |
+| `!=` | Diferente de | `regiao != 2` |
+
+Os **operadores lógicos** permitem combinar ou inverter condições, possibilitando representar decisões mais complexas nos fluxogramas.
+
+| Operador | Significado | Exemplo |
+|---|---|---|
+| `E` (`AND`) | As duas condições devem ser verdadeiras | `idade > 5 & idade < 10` |
+| `OU` (`OR`) | Pelo menos uma condição deve ser verdadeira | `temperatura < 10 | temperatura > 35` |
+
+Por exemplo, para verificar se uma espécie apresenta abundância entre 10 e 50 indivíduos, a condição no losango pode ser escrita como:
+
+`abundancia >= 10 & abundancia <= 50`
+
+Nesse caso, a resposta será **Sim** somente quando as duas condições forem verdadeiras. Já o operador `OU` permite que a decisão seja verdadeira quando **pelo menos uma** das condições for satisfeita.
+
+Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados em cada exercício.
+
+::: {.callout-note icon=false}
+## 💡 Dica
 Não é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.
+:::
 
-Os fluxogramas podem ser criados usando o site [drawio](https://www.drawio.com/). Você pode salvar a resposta de cada exercício diretamente no seu repositório do github usando o próprio drawio. Se preferir pode também utilizar o `mermaid` diretamente em um script, e depois salvá-lo no seu repositório.
+::: {.callout-note icon=false}
+## 💡 Dica
+Você pode criar os fluxogramas utilizando o site [draw.io](https://www.drawio.com/) e salvar os arquivos diretamente no seu repositório do GitHub. Outra opção é utilizar o **Mermaid** diretamente em um script Quarto (`.qmd`) e salvar o código no seu repositório. Nesse início prefira o drawio.
+:::
 
 # Temperatura da água
 
@@ -42,7 +74,6 @@ Uma pesquisadora considera que uma temperatura está dentro da faixa de interess
 **Tarefa:** construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.
 
 Utilize os operadores `>=` e `<=`. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.
-
 
 # Identificação de uma espécie por características
 
@@ -112,8 +143,7 @@ Considere a condição:
 
 `NÃO ((área >= 100) E (espécies >= 10))`
 
-
-# classificação de registros
+# Classificação de registros
 
 Uma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:
 
@@ -129,7 +159,7 @@ Utilize operadores relacionais e lógicos, incluindo `E` e `NÃO`.
 
 # Números primos
 
-Elabore um fluxograma que leiam um valor n inteiro e verifique se este é ou não é um número primo
+Elabore um fluxograma que leia um valor **n inteiro** e verifique se este **é ou não é um número primo**
 
 ::: callout-tip
 Um número primo é divisível por um e por ele mesmo
@@ -146,11 +176,23 @@ $$
 \right)
 $$
 
-Elabore um fluxograma que calcule e exiba o valor do número $\pi$ utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005
+Elabore um fluxograma que calcule e exiba o valor do número $\pi$ utilizando a série anterior, até que o **valor absoluto** da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005
+
+::: {.callout-tip icon=false}
+## 💡 Dica
+A série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:
+
+$$
+\[
+4\frac{(-1)^k}{2k+1}
+\]
+$$
+Portanto, o $k$ passa a ser o índice que, quando substituído, gera a série apresentada
+:::
 
 # Séries numéricas
 
-Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005. 
+Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.
 
 # Números complexos
 
@@ -158,7 +200,7 @@ Elabore um fluxograma que, dados dois números complexos c1 e c2, calculem as se
 
 # 3025
 
-O número 3025 possui uma característica interessante: $30 + 25 = 55$ e  $55^2$ = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não. 
+O número 3025 possui uma característica interessante: $30 + 25 = 55$ e $55^2$ = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.
 
 # Mais séries
 
@@ -177,8 +219,7 @@ Um número da série de Fibonacci é gerado a partir da soma de dois valores ime
 
 $$
 f_n = f_{n-1} + f_{n-2}
-$$
-Elabore um fluxograma que calcule o valor $f_n$ a partir de um valor n lido
+$$ Elabore um fluxograma que calcule o valor $f_n$ a partir de um valor n lido
 
 # Busca mensagem
 

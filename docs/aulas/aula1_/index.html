@@ -390,19 +390,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/lista0/" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lista 0 - algoritmos e lógica</span></a>
+ <span class="menu-text">Lista de exercícios - algoritmos e lógica</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/lista1/" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lista 1 - ordenação e sequências</span></a>
+ <span class="menu-text">Lista de exercícios - ordenação e sequências</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/lista2/" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lista 2 - funções</span></a>
+ <span class="menu-text">Lista de exercícios - funções</span></a>
   </div>
 </li>
       </ul>
@@ -440,9 +440,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul class="collapse">
   <li><a href="#principais-símbolos-de-fluxogramas" id="toc-principais-símbolos-de-fluxogramas" class="nav-link" data-scroll-target="#principais-símbolos-de-fluxogramas">Principais símbolos de fluxogramas</a></li>
   <li><a href="#ferramentas-para-construção-de-fluxogramas" id="toc-ferramentas-para-construção-de-fluxogramas" class="nav-link" data-scroll-target="#ferramentas-para-construção-de-fluxogramas">Ferramentas para construção de fluxogramas</a></li>
-  <li><a href="#exemplo-calcular-a-densidade-de-organismos" id="toc-exemplo-calcular-a-densidade-de-organismos" class="nav-link" data-scroll-target="#exemplo-calcular-a-densidade-de-organismos">Exemplo: calcular a densidade de organismos</a></li>
-  <li><a href="#exemplo-decisão-baseada-em-uma-condição" id="toc-exemplo-decisão-baseada-em-uma-condição" class="nav-link" data-scroll-target="#exemplo-decisão-baseada-em-uma-condição">Exemplo: decisão baseada em uma condição</a></li>
-  <li><a href="#exemplo-operadores-lógicos-em-um-fluxograma" id="toc-exemplo-operadores-lógicos-em-um-fluxograma" class="nav-link" data-scroll-target="#exemplo-operadores-lógicos-em-um-fluxograma">Exemplo: operadores lógicos em um fluxograma</a></li>
   </ul></li>
   <li><a href="#relação-entre-lógica-de-programação-código-e-fluxogramas" id="toc-relação-entre-lógica-de-programação-código-e-fluxogramas" class="nav-link" data-scroll-target="#relação-entre-lógica-de-programação-código-e-fluxogramas">Relação entre lógica de programação, código e fluxogramas</a></li>
   <li><a href="#boas-práticas" id="toc-boas-práticas" class="nav-link" data-scroll-target="#boas-práticas">Boas práticas</a></li>
@@ -871,7 +868,9 @@ Tip
 <section id="ferramentas-para-construção-de-fluxogramas" class="level3">
 <h3 class="anchored" data-anchor-id="ferramentas-para-construção-de-fluxogramas">Ferramentas para construção de fluxogramas</h3>
 <p>Existem inúmeras ferramentas que auxiliam a construção de fluxogramas. Aqui iremos utilizar duas delas. Uma aplicação em web chamada <strong><a href="https://www.drawio.com/">drawio</a></strong> e também códigos em <strong>mermaid</strong>.</p>
-<p>O Mermaid é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:</p>
+<section id="mermaid" class="level4">
+<h4 class="anchored" data-anchor-id="mermaid">mermaid</h4>
+<p>O <a href="https://github.com/mermaid-js/mermaid">mermaid</a> é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:</p>
 <div class="sourceCode" id="cb19"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">Ler os dados</span><span class="co">]</span></span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Valor maior que 10?}</span>
@@ -940,10 +939,7 @@ Tip
 </tr>
 </tbody>
 </table>
-</section>
-<section id="exemplo-calcular-a-densidade-de-organismos" class="level3">
-<h3 class="anchored" data-anchor-id="exemplo-calcular-a-densidade-de-organismos">Exemplo: calcular a densidade de organismos</h3>
-<p>O algoritmo abaixo calcula a densidade de organismos por unidade de área.</p>
+<p>Veja o exemplo abaixo um código em mermaid que produz um fluxograma de algoritmo super simplificado para calcular a densidade de organismos por unidade de área.</p>
 <div class="sourceCode" id="cb20"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">/Ler numero de organismos e area/</span><span class="co">]</span></span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    B --&gt; C<span class="co">[</span><span class="ot">Densidade = organismos dividido pela area</span><span class="co">]</span></span>
@@ -974,10 +970,7 @@ Tip
 <li>Fim do algoritmo.</li>
 </ol>
 <p>Cada etapa é executada na ordem indicada pelas setas. Isso é um exemplo de estrutura sequencial.</p>
-</section>
-<section id="exemplo-decisão-baseada-em-uma-condição" class="level3">
-<h3 class="anchored" data-anchor-id="exemplo-decisão-baseada-em-uma-condição">Exemplo: decisão baseada em uma condição</h3>
-<p>Considere um algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.</p>
+<p>Aqui abaixo veja um outro algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.</p>
 <div class="sourceCode" id="cb21"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
 <span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">/Ler abundancia/</span><span class="co">]</span></span>
 <span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Abundancia maior que 10?}</span>
@@ -1009,13 +1002,10 @@ Tip
 <li><strong>Não:</strong> a abundância é menor ou igual a 10.</li>
 </ul>
 <p>Os dois caminhos convergem novamente para o final do algoritmo.</p>
-</section>
-<section id="exemplo-operadores-lógicos-em-um-fluxograma" class="level3">
-<h3 class="anchored" data-anchor-id="exemplo-operadores-lógicos-em-um-fluxograma">Exemplo: operadores lógicos em um fluxograma</h3>
-<p>Imagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 <strong>e</strong> a área ainda não tiver sido amostrada.</p>
+<p>Operadores lógicos podem ser inseridos também. Imagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 <strong>e</strong> a área ainda não tiver sido amostrada.</p>
 <div class="sourceCode" id="cb22"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">/Ler riqueza e situacao da amostragem/</span><span class="co">]</span></span>
-<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Riqueza maior que 20 e area nao amostrada?}</span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Riqueza maior que 20 E area nao amostrada?}</span>
 <span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D<span class="co">[</span><span class="ot">/Priorizar amostragem/</span><span class="co">]</span></span>
 <span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E<span class="co">[</span><span class="ot">/Nao priorizar amostragem/</span><span class="co">]</span></span>
 <span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>    D --&gt; F(<span class="co">[</span><span class="ot">Fim</span><span class="co">]</span>)</span>
@@ -1027,7 +1017,7 @@ Tip
 <div>
 <pre class="mermaid mermaid-js">flowchart TD
     A([Inicio]) --&gt; B[/Ler riqueza e situacao da amostragem/]
-    B --&gt; C{Riqueza maior que 20 e area nao amostrada?}
+    B --&gt; C{Riqueza maior que 20 E area nao amostrada?}
     C --&gt;|Sim| D[/Priorizar amostragem/]
     C --&gt;|Nao| E[/Nao priorizar amostragem/]
     D --&gt; F([Fim])
@@ -1039,6 +1029,45 @@ Tip
 </div>
 </div>
 <p>Nesse caso, as duas condições precisam ser verdadeiras para que a área seja priorizada.</p>
+</section>
+<section id="drawio" class="level4">
+<h4 class="anchored" data-anchor-id="drawio">Drawio</h4>
+<p>O drawio também é outra ferramenta que pode ser utilizada para construção de fluxogramas. Na Barra lateral do site você pode encontrar os símbolos necessários para representar os seu algoritmo, como mostrado na figura abaixo.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/drawio_1.png" class="img-fluid figure-img" width="955"></p>
+<figcaption>Símbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985 no drawio</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Após montar o seu algoritmo utilizando os símbolos e suas relações, você pode salvar diretamente no seu repositório do github. Basta clicar em Arquivo -&gt; Salvar como. Isso abrirá uma janela. No local mostrado na imagem escolha seu repositório do github para salvar diretamente lá. Esse repositório deve ser o mesmo que você está utilizando nas aulas, correspondente a atividade.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/drawio_2.png" class="img-fluid figure-img" width="844"></p>
+<figcaption>Símbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985 no drawio</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Inicialmente, dê preferência por fazer os fluxogramas da <a href="https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/lista0/">lista sobre lógica</a> usando os fluxogramas do drawio. Quando estiver mais a vontade com a resolução dos problemas podem tentar migrar para outras alternativas, com o mermaid.</p>
+</div>
+</div>
+</section>
 </section>
 </section>
 <section id="relação-entre-lógica-de-programação-código-e-fluxogramas" class="level2">
@@ -1803,43 +1832,43 @@ Tip
 <span id="cb23-222"><a href="#cb23-222" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-223"><a href="#cb23-223" aria-hidden="true" tabindex="-1"></a>Existem inúmeras ferramentas que auxiliam a construção de fluxogramas. Aqui iremos utilizar duas delas. Uma aplicação em web chamada **[drawio](https://www.drawio.com/)** e também códigos em **mermaid**.</span>
 <span id="cb23-224"><a href="#cb23-224" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-225"><a href="#cb23-225" aria-hidden="true" tabindex="-1"></a>O Mermaid é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:</span>
+<span id="cb23-225"><a href="#cb23-225" aria-hidden="true" tabindex="-1"></a><span class="fu">#### mermaid</span></span>
 <span id="cb23-226"><a href="#cb23-226" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-227"><a href="#cb23-227" aria-hidden="true" tabindex="-1"></a><span class="in">```markdown</span></span>
-<span id="cb23-228"><a href="#cb23-228" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
-<span id="cb23-229"><a href="#cb23-229" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">Ler os dados</span><span class="co">]</span></span>
-<span id="cb23-230"><a href="#cb23-230" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Valor maior que 10?}</span>
-<span id="cb23-231"><a href="#cb23-231" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D<span class="co">[</span><span class="ot">Exibir Alto</span><span class="co">]</span></span>
-<span id="cb23-232"><a href="#cb23-232" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E<span class="co">[</span><span class="ot">Exibir Baixo</span><span class="co">]</span></span>
-<span id="cb23-233"><a href="#cb23-233" aria-hidden="true" tabindex="-1"></a>    D --&gt; F(<span class="co">[</span><span class="ot">Fim</span><span class="co">]</span>)</span>
-<span id="cb23-234"><a href="#cb23-234" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
-<span id="cb23-235"><a href="#cb23-235" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb23-236"><a href="#cb23-236" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-239"><a href="#cb23-239" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
-<span id="cb23-240"><a href="#cb23-240" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
-<span id="cb23-241"><a href="#cb23-241" aria-hidden="true" tabindex="-1"></a>    A([Inicio]) --&gt; B[Ler os dados]</span>
-<span id="cb23-242"><a href="#cb23-242" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Valor maior que <span class="dv">10</span>?}</span>
-<span id="cb23-243"><a href="#cb23-243" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[Exibir Alto]</span>
-<span id="cb23-244"><a href="#cb23-244" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E[Exibir Baixo]</span>
-<span id="cb23-245"><a href="#cb23-245" aria-hidden="true" tabindex="-1"></a>    D --&gt; F([Fim])</span>
-<span id="cb23-246"><a href="#cb23-246" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
-<span id="cb23-247"><a href="#cb23-247" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb23-248"><a href="#cb23-248" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-249"><a href="#cb23-249" aria-hidden="true" tabindex="-1"></a>Os principais símbolos e operadores que podem ser utilizados no mermaid estão nessa tabela</span>
+<span id="cb23-227"><a href="#cb23-227" aria-hidden="true" tabindex="-1"></a>O <span class="co">[</span><span class="ot">mermaid</span><span class="co">](https://github.com/mermaid-js/mermaid)</span> é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:</span>
+<span id="cb23-228"><a href="#cb23-228" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-229"><a href="#cb23-229" aria-hidden="true" tabindex="-1"></a><span class="in">```markdown</span></span>
+<span id="cb23-230"><a href="#cb23-230" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb23-231"><a href="#cb23-231" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">Ler os dados</span><span class="co">]</span></span>
+<span id="cb23-232"><a href="#cb23-232" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Valor maior que 10?}</span>
+<span id="cb23-233"><a href="#cb23-233" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D<span class="co">[</span><span class="ot">Exibir Alto</span><span class="co">]</span></span>
+<span id="cb23-234"><a href="#cb23-234" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E<span class="co">[</span><span class="ot">Exibir Baixo</span><span class="co">]</span></span>
+<span id="cb23-235"><a href="#cb23-235" aria-hidden="true" tabindex="-1"></a>    D --&gt; F(<span class="co">[</span><span class="ot">Fim</span><span class="co">]</span>)</span>
+<span id="cb23-236"><a href="#cb23-236" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
+<span id="cb23-237"><a href="#cb23-237" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb23-238"><a href="#cb23-238" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-241"><a href="#cb23-241" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
+<span id="cb23-242"><a href="#cb23-242" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb23-243"><a href="#cb23-243" aria-hidden="true" tabindex="-1"></a>    A([Inicio]) --&gt; B[Ler os dados]</span>
+<span id="cb23-244"><a href="#cb23-244" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Valor maior que <span class="dv">10</span>?}</span>
+<span id="cb23-245"><a href="#cb23-245" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[Exibir Alto]</span>
+<span id="cb23-246"><a href="#cb23-246" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E[Exibir Baixo]</span>
+<span id="cb23-247"><a href="#cb23-247" aria-hidden="true" tabindex="-1"></a>    D --&gt; F([Fim])</span>
+<span id="cb23-248"><a href="#cb23-248" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
+<span id="cb23-249"><a href="#cb23-249" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb23-250"><a href="#cb23-250" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-251"><a href="#cb23-251" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Comando <span class="pp">|</span> Significado <span class="pp">|</span></span>
-<span id="cb23-252"><a href="#cb23-252" aria-hidden="true" tabindex="-1"></a><span class="pp">|---|---|</span></span>
-<span id="cb23-253"><a href="#cb23-253" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`flowchart TD`</span> <span class="pp">|</span> Cria um fluxograma orientado de cima para baixo (*Top Down*). <span class="pp">|</span></span>
-<span id="cb23-254"><a href="#cb23-254" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`flowchart LR`</span> <span class="pp">|</span> Organiza o fluxograma da esquerda para a direita (*Left to Right*). <span class="pp">|</span></span>
-<span id="cb23-255"><a href="#cb23-255" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A --&gt; B`</span> <span class="pp">|</span> Cria uma seta de A para B. <span class="pp">|</span></span>
-<span id="cb23-256"><a href="#cb23-256" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A[Texto]`</span> <span class="pp">|</span> Cria um bloco retangular, normalmente usado para representar um processo. <span class="pp">|</span></span>
-<span id="cb23-257"><a href="#cb23-257" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A{Condição?}`</span> <span class="pp">|</span> Cria um losango para representar uma decisão. <span class="pp">|</span></span>
-<span id="cb23-258"><a href="#cb23-258" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A([Início])`</span> <span class="pp">|</span> Cria um bloco com formato de terminal, usado para início ou fim. <span class="pp">|</span></span>
-<span id="cb23-259"><a href="#cb23-259" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`--&gt;\|Sim\|`</span> <span class="pp">|</span> Adiciona uma seta identificada com o texto "Sim". <span class="pp">|</span></span>
-<span id="cb23-260"><a href="#cb23-260" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-261"><a href="#cb23-261" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: calcular a densidade de organismos</span></span>
+<span id="cb23-251"><a href="#cb23-251" aria-hidden="true" tabindex="-1"></a>Os principais símbolos e operadores que podem ser utilizados no mermaid estão nessa tabela</span>
+<span id="cb23-252"><a href="#cb23-252" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-253"><a href="#cb23-253" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Comando <span class="pp">|</span> Significado <span class="pp">|</span></span>
+<span id="cb23-254"><a href="#cb23-254" aria-hidden="true" tabindex="-1"></a><span class="pp">|---|---|</span></span>
+<span id="cb23-255"><a href="#cb23-255" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`flowchart TD`</span> <span class="pp">|</span> Cria um fluxograma orientado de cima para baixo (*Top Down*). <span class="pp">|</span></span>
+<span id="cb23-256"><a href="#cb23-256" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`flowchart LR`</span> <span class="pp">|</span> Organiza o fluxograma da esquerda para a direita (*Left to Right*). <span class="pp">|</span></span>
+<span id="cb23-257"><a href="#cb23-257" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A --&gt; B`</span> <span class="pp">|</span> Cria uma seta de A para B. <span class="pp">|</span></span>
+<span id="cb23-258"><a href="#cb23-258" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A[Texto]`</span> <span class="pp">|</span> Cria um bloco retangular, normalmente usado para representar um processo. <span class="pp">|</span></span>
+<span id="cb23-259"><a href="#cb23-259" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A{Condição?}`</span> <span class="pp">|</span> Cria um losango para representar uma decisão. <span class="pp">|</span></span>
+<span id="cb23-260"><a href="#cb23-260" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`A([Início])`</span> <span class="pp">|</span> Cria um bloco com formato de terminal, usado para início ou fim. <span class="pp">|</span></span>
+<span id="cb23-261"><a href="#cb23-261" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`--&gt;\|Sim\|`</span> <span class="pp">|</span> Adiciona uma seta identificada com o texto "Sim". <span class="pp">|</span></span>
 <span id="cb23-262"><a href="#cb23-262" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-263"><a href="#cb23-263" aria-hidden="true" tabindex="-1"></a>O algoritmo abaixo calcula a densidade de organismos por unidade de área.</span>
+<span id="cb23-263"><a href="#cb23-263" aria-hidden="true" tabindex="-1"></a>Veja o exemplo abaixo um código em mermaid que produz um fluxograma de algoritmo super simplificado para calcular  a densidade de organismos por unidade de área.</span>
 <span id="cb23-264"><a href="#cb23-264" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-265"><a href="#cb23-265" aria-hidden="true" tabindex="-1"></a><span class="in">```markdown</span></span>
 <span id="cb23-266"><a href="#cb23-266" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
@@ -1867,113 +1896,126 @@ Tip
 <span id="cb23-290"><a href="#cb23-290" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-291"><a href="#cb23-291" aria-hidden="true" tabindex="-1"></a>Cada etapa é executada na ordem indicada pelas setas. Isso é um exemplo de estrutura sequencial.</span>
 <span id="cb23-292"><a href="#cb23-292" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-293"><a href="#cb23-293" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: decisão baseada em uma condição</span></span>
+<span id="cb23-293"><a href="#cb23-293" aria-hidden="true" tabindex="-1"></a>Aqui abaixo veja um outro algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.</span>
 <span id="cb23-294"><a href="#cb23-294" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-295"><a href="#cb23-295" aria-hidden="true" tabindex="-1"></a>Considere um algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.</span>
-<span id="cb23-296"><a href="#cb23-296" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-297"><a href="#cb23-297" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-298"><a href="#cb23-298" aria-hidden="true" tabindex="-1"></a><span class="in">```markdown</span></span>
-<span id="cb23-299"><a href="#cb23-299" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
-<span id="cb23-300"><a href="#cb23-300" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">/Ler abundancia/</span><span class="co">]</span></span>
-<span id="cb23-301"><a href="#cb23-301" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Abundancia maior que 10?}</span>
-<span id="cb23-302"><a href="#cb23-302" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D<span class="co">[</span><span class="ot">/Exibir Abundancia alta/</span><span class="co">]</span></span>
-<span id="cb23-303"><a href="#cb23-303" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E<span class="co">[</span><span class="ot">/Exibir Abundancia baixa ou igual a 10/</span><span class="co">]</span></span>
-<span id="cb23-304"><a href="#cb23-304" aria-hidden="true" tabindex="-1"></a>    D --&gt; F(<span class="co">[</span><span class="ot">Fim</span><span class="co">]</span>)</span>
-<span id="cb23-305"><a href="#cb23-305" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
-<span id="cb23-306"><a href="#cb23-306" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb23-307"><a href="#cb23-307" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-310"><a href="#cb23-310" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
-<span id="cb23-311"><a href="#cb23-311" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
-<span id="cb23-312"><a href="#cb23-312" aria-hidden="true" tabindex="-1"></a>    A([Inicio]) --&gt; B[<span class="ot">/Ler abundancia/</span>]</span>
-<span id="cb23-313"><a href="#cb23-313" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Abundancia maior que <span class="dv">10</span>?}</span>
-<span id="cb23-314"><a href="#cb23-314" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[<span class="ot">/Exibir Abundancia alta/</span>]</span>
-<span id="cb23-315"><a href="#cb23-315" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E[<span class="ot">/Exibir Abundancia baixa ou igual a 10/</span>]</span>
-<span id="cb23-316"><a href="#cb23-316" aria-hidden="true" tabindex="-1"></a>    D --&gt; F([Fim])</span>
-<span id="cb23-317"><a href="#cb23-317" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
-<span id="cb23-318"><a href="#cb23-318" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb23-295"><a href="#cb23-295" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-296"><a href="#cb23-296" aria-hidden="true" tabindex="-1"></a><span class="in">```markdown</span></span>
+<span id="cb23-297"><a href="#cb23-297" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb23-298"><a href="#cb23-298" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">/Ler abundancia/</span><span class="co">]</span></span>
+<span id="cb23-299"><a href="#cb23-299" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Abundancia maior que 10?}</span>
+<span id="cb23-300"><a href="#cb23-300" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D<span class="co">[</span><span class="ot">/Exibir Abundancia alta/</span><span class="co">]</span></span>
+<span id="cb23-301"><a href="#cb23-301" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E<span class="co">[</span><span class="ot">/Exibir Abundancia baixa ou igual a 10/</span><span class="co">]</span></span>
+<span id="cb23-302"><a href="#cb23-302" aria-hidden="true" tabindex="-1"></a>    D --&gt; F(<span class="co">[</span><span class="ot">Fim</span><span class="co">]</span>)</span>
+<span id="cb23-303"><a href="#cb23-303" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
+<span id="cb23-304"><a href="#cb23-304" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb23-305"><a href="#cb23-305" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-308"><a href="#cb23-308" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
+<span id="cb23-309"><a href="#cb23-309" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb23-310"><a href="#cb23-310" aria-hidden="true" tabindex="-1"></a>    A([Inicio]) --&gt; B[<span class="ot">/Ler abundancia/</span>]</span>
+<span id="cb23-311"><a href="#cb23-311" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Abundancia maior que <span class="dv">10</span>?}</span>
+<span id="cb23-312"><a href="#cb23-312" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[<span class="ot">/Exibir Abundancia alta/</span>]</span>
+<span id="cb23-313"><a href="#cb23-313" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E[<span class="ot">/Exibir Abundancia baixa ou igual a 10/</span>]</span>
+<span id="cb23-314"><a href="#cb23-314" aria-hidden="true" tabindex="-1"></a>    D --&gt; F([Fim])</span>
+<span id="cb23-315"><a href="#cb23-315" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
+<span id="cb23-316"><a href="#cb23-316" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb23-317"><a href="#cb23-317" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-318"><a href="#cb23-318" aria-hidden="true" tabindex="-1"></a>O losango representa uma decisão. Dependendo do resultado da condição, o algoritmo segue por um dos dois caminhos:</span>
 <span id="cb23-319"><a href="#cb23-319" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-320"><a href="#cb23-320" aria-hidden="true" tabindex="-1"></a>O losango representa uma decisão. Dependendo do resultado da condição, o algoritmo segue por um dos dois caminhos:</span>
-<span id="cb23-321"><a href="#cb23-321" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-322"><a href="#cb23-322" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Sim:** a abundância é maior que 10.</span>
-<span id="cb23-323"><a href="#cb23-323" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Não:** a abundância é menor ou igual a 10.</span>
+<span id="cb23-320"><a href="#cb23-320" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Sim:** a abundância é maior que 10.</span>
+<span id="cb23-321"><a href="#cb23-321" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Não:** a abundância é menor ou igual a 10.</span>
+<span id="cb23-322"><a href="#cb23-322" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-323"><a href="#cb23-323" aria-hidden="true" tabindex="-1"></a>Os dois caminhos convergem novamente para o final do algoritmo.</span>
 <span id="cb23-324"><a href="#cb23-324" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-325"><a href="#cb23-325" aria-hidden="true" tabindex="-1"></a>Os dois caminhos convergem novamente para o final do algoritmo.</span>
+<span id="cb23-325"><a href="#cb23-325" aria-hidden="true" tabindex="-1"></a>Operadores lógicos podem ser inseridos também. Imagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 **e** a área ainda não tiver sido amostrada.</span>
 <span id="cb23-326"><a href="#cb23-326" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-327"><a href="#cb23-327" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: operadores lógicos em um fluxograma</span></span>
-<span id="cb23-328"><a href="#cb23-328" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-329"><a href="#cb23-329" aria-hidden="true" tabindex="-1"></a>Imagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 **e** a área ainda não tiver sido amostrada.</span>
-<span id="cb23-330"><a href="#cb23-330" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-331"><a href="#cb23-331" aria-hidden="true" tabindex="-1"></a><span class="in">```markdown</span></span>
-<span id="cb23-332"><a href="#cb23-332" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
-<span id="cb23-333"><a href="#cb23-333" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">/Ler riqueza e situacao da amostragem/</span><span class="co">]</span></span>
-<span id="cb23-334"><a href="#cb23-334" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Riqueza maior que 20 e area nao amostrada?}</span>
-<span id="cb23-335"><a href="#cb23-335" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D<span class="co">[</span><span class="ot">/Priorizar amostragem/</span><span class="co">]</span></span>
-<span id="cb23-336"><a href="#cb23-336" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E<span class="co">[</span><span class="ot">/Nao priorizar amostragem/</span><span class="co">]</span></span>
-<span id="cb23-337"><a href="#cb23-337" aria-hidden="true" tabindex="-1"></a>    D --&gt; F(<span class="co">[</span><span class="ot">Fim</span><span class="co">]</span>)</span>
-<span id="cb23-338"><a href="#cb23-338" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
-<span id="cb23-339"><a href="#cb23-339" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb23-340"><a href="#cb23-340" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-343"><a href="#cb23-343" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
-<span id="cb23-344"><a href="#cb23-344" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
-<span id="cb23-345"><a href="#cb23-345" aria-hidden="true" tabindex="-1"></a>    A([Inicio]) --&gt; B[<span class="ot">/Ler riqueza e situacao da amostragem/</span>]</span>
-<span id="cb23-346"><a href="#cb23-346" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Riqueza maior que <span class="dv">20</span> e area nao amostrada?}</span>
-<span id="cb23-347"><a href="#cb23-347" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[<span class="ot">/Priorizar amostragem/</span>]</span>
-<span id="cb23-348"><a href="#cb23-348" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E[<span class="ot">/Nao priorizar amostragem/</span>]</span>
-<span id="cb23-349"><a href="#cb23-349" aria-hidden="true" tabindex="-1"></a>    D --&gt; F([Fim])</span>
-<span id="cb23-350"><a href="#cb23-350" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
-<span id="cb23-351"><a href="#cb23-351" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb23-327"><a href="#cb23-327" aria-hidden="true" tabindex="-1"></a><span class="in">```markdown</span></span>
+<span id="cb23-328"><a href="#cb23-328" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb23-329"><a href="#cb23-329" aria-hidden="true" tabindex="-1"></a>    A(<span class="co">[</span><span class="ot">Inicio</span><span class="co">]</span>) --&gt; B<span class="co">[</span><span class="ot">/Ler riqueza e situacao da amostragem/</span><span class="co">]</span></span>
+<span id="cb23-330"><a href="#cb23-330" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Riqueza maior que 20 E area nao amostrada?}</span>
+<span id="cb23-331"><a href="#cb23-331" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D<span class="co">[</span><span class="ot">/Priorizar amostragem/</span><span class="co">]</span></span>
+<span id="cb23-332"><a href="#cb23-332" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E<span class="co">[</span><span class="ot">/Nao priorizar amostragem/</span><span class="co">]</span></span>
+<span id="cb23-333"><a href="#cb23-333" aria-hidden="true" tabindex="-1"></a>    D --&gt; F(<span class="co">[</span><span class="ot">Fim</span><span class="co">]</span>)</span>
+<span id="cb23-334"><a href="#cb23-334" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
+<span id="cb23-335"><a href="#cb23-335" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb23-336"><a href="#cb23-336" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-339"><a href="#cb23-339" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
+<span id="cb23-340"><a href="#cb23-340" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb23-341"><a href="#cb23-341" aria-hidden="true" tabindex="-1"></a>    A([Inicio]) --&gt; B[<span class="ot">/Ler riqueza e situacao da amostragem/</span>]</span>
+<span id="cb23-342"><a href="#cb23-342" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Riqueza maior que <span class="dv">20</span> E area nao amostrada?}</span>
+<span id="cb23-343"><a href="#cb23-343" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[<span class="ot">/Priorizar amostragem/</span>]</span>
+<span id="cb23-344"><a href="#cb23-344" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Nao| E[<span class="ot">/Nao priorizar amostragem/</span>]</span>
+<span id="cb23-345"><a href="#cb23-345" aria-hidden="true" tabindex="-1"></a>    D --&gt; F([Fim])</span>
+<span id="cb23-346"><a href="#cb23-346" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
+<span id="cb23-347"><a href="#cb23-347" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb23-348"><a href="#cb23-348" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-349"><a href="#cb23-349" aria-hidden="true" tabindex="-1"></a>Nesse caso, as duas condições precisam ser verdadeiras para que a área seja priorizada.</span>
+<span id="cb23-350"><a href="#cb23-350" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-351"><a href="#cb23-351" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Drawio</span></span>
 <span id="cb23-352"><a href="#cb23-352" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-353"><a href="#cb23-353" aria-hidden="true" tabindex="-1"></a>Nesse caso, as duas condições precisam ser verdadeiras para que a área seja priorizada.</span>
+<span id="cb23-353"><a href="#cb23-353" aria-hidden="true" tabindex="-1"></a>O drawio também é outra ferramenta que pode ser utilizada para construção de fluxogramas. Na Barra lateral do site você pode encontrar os símbolos necessários para representar os seu algoritmo, como mostrado na figura abaixo.</span>
 <span id="cb23-354"><a href="#cb23-354" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-355"><a href="#cb23-355" aria-hidden="true" tabindex="-1"></a><span class="fu">## Relação entre lógica de programação, código e fluxogramas</span></span>
-<span id="cb23-356"><a href="#cb23-356" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-357"><a href="#cb23-357" aria-hidden="true" tabindex="-1"></a>Um mesmo algoritmo pode ser representado de diferentes maneiras.</span>
+<span id="cb23-355"><a href="#cb23-355" aria-hidden="true" tabindex="-1"></a><span class="in">```{r echo=FALSE,eval=TRUE,fig.cap="Símbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985 no drawio"}</span></span>
+<span id="cb23-356"><a href="#cb23-356" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">include_graphics</span>(<span class="st">"images/drawio_1.png"</span>)</span>
+<span id="cb23-357"><a href="#cb23-357" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb23-358"><a href="#cb23-358" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-359"><a href="#cb23-359" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Representação <span class="pp">|</span> Característica <span class="pp">|</span> Exemplo <span class="pp">|</span></span>
-<span id="cb23-360"><a href="#cb23-360" aria-hidden="true" tabindex="-1"></a><span class="pp">|---|---|---|</span></span>
-<span id="cb23-361"><a href="#cb23-361" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Linguagem natural <span class="pp">|</span> Descreve as etapas usando palavras. <span class="pp">|</span> Leia os dados, calcule a densidade e apresente o resultado. <span class="pp">|</span></span>
-<span id="cb23-362"><a href="#cb23-362" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Fluxograma <span class="pp">|</span> Representa visualmente as etapas e as conexões. <span class="pp">|</span> Símbolos de entrada, processo e saída conectados por setas. <span class="pp">|</span></span>
-<span id="cb23-363"><a href="#cb23-363" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Código <span class="pp">|</span> Especifica as instruções em uma linguagem de programação. <span class="pp">|</span> <span class="in">`densidade &lt;- numero_organismos / area_amostrada`</span> <span class="pp">|</span></span>
+<span id="cb23-359"><a href="#cb23-359" aria-hidden="true" tabindex="-1"></a>Após montar o seu algoritmo utilizando os símbolos e suas relações, você pode salvar diretamente no seu repositório do github. Basta clicar em Arquivo -&gt; Salvar como. Isso abrirá uma janela. No local mostrado na imagem escolha seu repositório do github para salvar diretamente lá. Esse repositório deve ser o mesmo que você está utilizando nas aulas, correspondente a atividade.</span>
+<span id="cb23-360"><a href="#cb23-360" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-361"><a href="#cb23-361" aria-hidden="true" tabindex="-1"></a><span class="in">```{r echo=FALSE,eval=TRUE,fig.cap="Símbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985 no drawio"}</span></span>
+<span id="cb23-362"><a href="#cb23-362" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">include_graphics</span>(<span class="st">"images/drawio_2.png"</span>)</span>
+<span id="cb23-363"><a href="#cb23-363" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb23-364"><a href="#cb23-364" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-365"><a href="#cb23-365" aria-hidden="true" tabindex="-1"></a>As três representações expressam a mesma lógica, mas possuem finalidades diferentes. A linguagem natural facilita a descrição inicial, o fluxograma ajuda a visualizar o fluxo de execução e o código permite executar o algoritmo no computador.</span>
-<span id="cb23-366"><a href="#cb23-366" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-367"><a href="#cb23-367" aria-hidden="true" tabindex="-1"></a>::: callout-tip</span>
-<span id="cb23-368"><a href="#cb23-368" aria-hidden="true" tabindex="-1"></a>Antes de iniciar a resolução de um problema (algoritmo) tente sempre quebrar esse problema em problemas menores que podem ser executados até atingir o objetivo final do algoritmo. </span>
-<span id="cb23-369"><a href="#cb23-369" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb23-370"><a href="#cb23-370" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-371"><a href="#cb23-371" aria-hidden="true" tabindex="-1"></a><span class="fu">## Boas práticas</span></span>
-<span id="cb23-372"><a href="#cb23-372" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-373"><a href="#cb23-373" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Defina claramente o problema antes de escrever o algoritmo.</span>
-<span id="cb23-374"><a href="#cb23-374" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Organize as instruções sequenciais em uma ordem lógica.</span>
-<span id="cb23-375"><a href="#cb23-375" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Utilize nomes de variáveis que indiquem o significado dos dados.</span>
-<span id="cb23-376"><a href="#cb23-376" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Diferencie atribuição (<span class="in">`&lt;-`</span>) de comparação de igualdade (<span class="in">`==`</span>).</span>
-<span id="cb23-377"><a href="#cb23-377" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Verifique se as condições relacionais representam corretamente o problema.</span>
-<span id="cb23-378"><a href="#cb23-378" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Utilize operadores lógicos para combinar condições quando necessário.</span>
-<span id="cb23-379"><a href="#cb23-379" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Identifique claramente os caminhos de saída de cada decisão em um fluxograma.</span>
-<span id="cb23-380"><a href="#cb23-380" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Rotule os caminhos de decisão, por exemplo, com <span class="in">`Sim`</span> e <span class="in">`Não`</span>.</span>
-<span id="cb23-381"><a href="#cb23-381" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Verifique se todos os caminhos possíveis chegam a um ponto de conclusão adequado.</span>
-<span id="cb23-382"><a href="#cb23-382" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-383"><a href="#cb23-383" aria-hidden="true" tabindex="-1"></a><span class="fu">## Resumão</span></span>
-<span id="cb23-384"><a href="#cb23-384" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-385"><a href="#cb23-385" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Estruturas sequenciais:** executam instruções em uma ordem definida.</span>
-<span id="cb23-386"><a href="#cb23-386" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Operadores relacionais:** comparam valores e produzem resultados lógicos.</span>
-<span id="cb23-387"><a href="#cb23-387" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Operadores lógicos:** combinam ou invertem condições.</span>
-<span id="cb23-388"><a href="#cb23-388" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Fluxogramas:** representam graficamente as etapas e o fluxo de execução de um algoritmo.</span>
-<span id="cb23-389"><a href="#cb23-389" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**ISO 5807:1985:** estabelece símbolos e convenções para documentar fluxogramas e outros elementos de processamento de informações.</span>
-<span id="cb23-390"><a href="#cb23-390" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-391"><a href="#cb23-391" aria-hidden="true" tabindex="-1"></a>Esses conceitos formam a base para compreender estruturas condicionais, estruturas de repetição e a construção de algoritmos mais complexos em R.</span>
-<span id="cb23-392"><a href="#cb23-392" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-393"><a href="#cb23-393" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-394"><a href="#cb23-394" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-395"><a href="#cb23-395" aria-hidden="true" tabindex="-1"></a><span class="fu"># Slides da aula</span></span>
-<span id="cb23-396"><a href="#cb23-396" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-397"><a href="#cb23-397" aria-hidden="true" tabindex="-1"></a>::: {style="width: 100%; height: 80vh;"}</span>
-<span id="cb23-398"><a href="#cb23-398" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">iframe</span><span class="ot"> src</span><span class="op">=</span><span class="st">"arquivos/Aula1_Algoritmos_Logica.pdf"</span><span class="ot"> width</span><span class="op">=</span><span class="st">"100%"</span><span class="ot"> height</span><span class="op">=</span><span class="st">"100%"</span><span class="ot"> style</span><span class="op">=</span><span class="st">"border: none;"</span><span class="dt">&gt;</span></span>
-<span id="cb23-399"><a href="#cb23-399" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-400"><a href="#cb23-400" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">iframe</span><span class="dt">&gt;</span></span>
-<span id="cb23-401"><a href="#cb23-401" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb23-402"><a href="#cb23-402" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-403"><a href="#cb23-403" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">**Abrir o PDF em uma nova página**</span><span class="co">](arquivos/Aula1_Algoritmos_Logica.pdf)</span>{target="_blank"}</span>
+<span id="cb23-365"><a href="#cb23-365" aria-hidden="true" tabindex="-1"></a>::: callout-tip</span>
+<span id="cb23-366"><a href="#cb23-366" aria-hidden="true" tabindex="-1"></a>Inicialmente, dê preferência por fazer os fluxogramas da <span class="co">[</span><span class="ot">lista sobre lógica</span><span class="co">](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/lista0/)</span> usando os fluxogramas do drawio. Quando estiver mais a vontade com a resolução dos problemas podem tentar migrar para outras alternativas, com o mermaid.</span>
+<span id="cb23-367"><a href="#cb23-367" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb23-368"><a href="#cb23-368" aria-hidden="true" tabindex="-1"></a><span class="fu">## Relação entre lógica de programação, código e fluxogramas</span></span>
+<span id="cb23-369"><a href="#cb23-369" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-370"><a href="#cb23-370" aria-hidden="true" tabindex="-1"></a>Um mesmo algoritmo pode ser representado de diferentes maneiras.</span>
+<span id="cb23-371"><a href="#cb23-371" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-372"><a href="#cb23-372" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Representação <span class="pp">|</span> Característica <span class="pp">|</span> Exemplo <span class="pp">|</span></span>
+<span id="cb23-373"><a href="#cb23-373" aria-hidden="true" tabindex="-1"></a><span class="pp">|---|---|---|</span></span>
+<span id="cb23-374"><a href="#cb23-374" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Linguagem natural <span class="pp">|</span> Descreve as etapas usando palavras. <span class="pp">|</span> Leia os dados, calcule a densidade e apresente o resultado. <span class="pp">|</span></span>
+<span id="cb23-375"><a href="#cb23-375" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Fluxograma <span class="pp">|</span> Representa visualmente as etapas e as conexões. <span class="pp">|</span> Símbolos de entrada, processo e saída conectados por setas. <span class="pp">|</span></span>
+<span id="cb23-376"><a href="#cb23-376" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Código <span class="pp">|</span> Especifica as instruções em uma linguagem de programação. <span class="pp">|</span> <span class="in">`densidade &lt;- numero_organismos / area_amostrada`</span> <span class="pp">|</span></span>
+<span id="cb23-377"><a href="#cb23-377" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-378"><a href="#cb23-378" aria-hidden="true" tabindex="-1"></a>As três representações expressam a mesma lógica, mas possuem finalidades diferentes. A linguagem natural facilita a descrição inicial, o fluxograma ajuda a visualizar o fluxo de execução e o código permite executar o algoritmo no computador.</span>
+<span id="cb23-379"><a href="#cb23-379" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-380"><a href="#cb23-380" aria-hidden="true" tabindex="-1"></a>::: callout-tip</span>
+<span id="cb23-381"><a href="#cb23-381" aria-hidden="true" tabindex="-1"></a>Antes de iniciar a resolução de um problema (algoritmo) tente sempre quebrar esse problema em problemas menores que podem ser executados até atingir o objetivo final do algoritmo. </span>
+<span id="cb23-382"><a href="#cb23-382" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb23-383"><a href="#cb23-383" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-384"><a href="#cb23-384" aria-hidden="true" tabindex="-1"></a><span class="fu">## Boas práticas</span></span>
+<span id="cb23-385"><a href="#cb23-385" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-386"><a href="#cb23-386" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Defina claramente o problema antes de escrever o algoritmo.</span>
+<span id="cb23-387"><a href="#cb23-387" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Organize as instruções sequenciais em uma ordem lógica.</span>
+<span id="cb23-388"><a href="#cb23-388" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Utilize nomes de variáveis que indiquem o significado dos dados.</span>
+<span id="cb23-389"><a href="#cb23-389" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Diferencie atribuição (<span class="in">`&lt;-`</span>) de comparação de igualdade (<span class="in">`==`</span>).</span>
+<span id="cb23-390"><a href="#cb23-390" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Verifique se as condições relacionais representam corretamente o problema.</span>
+<span id="cb23-391"><a href="#cb23-391" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Utilize operadores lógicos para combinar condições quando necessário.</span>
+<span id="cb23-392"><a href="#cb23-392" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Identifique claramente os caminhos de saída de cada decisão em um fluxograma.</span>
+<span id="cb23-393"><a href="#cb23-393" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Rotule os caminhos de decisão, por exemplo, com <span class="in">`Sim`</span> e <span class="in">`Não`</span>.</span>
+<span id="cb23-394"><a href="#cb23-394" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Verifique se todos os caminhos possíveis chegam a um ponto de conclusão adequado.</span>
+<span id="cb23-395"><a href="#cb23-395" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-396"><a href="#cb23-396" aria-hidden="true" tabindex="-1"></a><span class="fu">## Resumão</span></span>
+<span id="cb23-397"><a href="#cb23-397" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-398"><a href="#cb23-398" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Estruturas sequenciais:** executam instruções em uma ordem definida.</span>
+<span id="cb23-399"><a href="#cb23-399" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Operadores relacionais:** comparam valores e produzem resultados lógicos.</span>
+<span id="cb23-400"><a href="#cb23-400" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Operadores lógicos:** combinam ou invertem condições.</span>
+<span id="cb23-401"><a href="#cb23-401" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Fluxogramas:** representam graficamente as etapas e o fluxo de execução de um algoritmo.</span>
+<span id="cb23-402"><a href="#cb23-402" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**ISO 5807:1985:** estabelece símbolos e convenções para documentar fluxogramas e outros elementos de processamento de informações.</span>
+<span id="cb23-403"><a href="#cb23-403" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-404"><a href="#cb23-404" aria-hidden="true" tabindex="-1"></a>Esses conceitos formam a base para compreender estruturas condicionais, estruturas de repetição e a construção de algoritmos mais complexos em R.</span>
+<span id="cb23-405"><a href="#cb23-405" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-406"><a href="#cb23-406" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-407"><a href="#cb23-407" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-408"><a href="#cb23-408" aria-hidden="true" tabindex="-1"></a><span class="fu"># Slides da aula</span></span>
+<span id="cb23-409"><a href="#cb23-409" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-410"><a href="#cb23-410" aria-hidden="true" tabindex="-1"></a>::: {style="width: 100%; height: 80vh;"}</span>
+<span id="cb23-411"><a href="#cb23-411" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">iframe</span><span class="ot"> src</span><span class="op">=</span><span class="st">"arquivos/Aula1_Algoritmos_Logica.pdf"</span><span class="ot"> width</span><span class="op">=</span><span class="st">"100%"</span><span class="ot"> height</span><span class="op">=</span><span class="st">"100%"</span><span class="ot"> style</span><span class="op">=</span><span class="st">"border: none;"</span><span class="dt">&gt;</span></span>
+<span id="cb23-412"><a href="#cb23-412" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-413"><a href="#cb23-413" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">iframe</span><span class="dt">&gt;</span></span>
+<span id="cb23-414"><a href="#cb23-414" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb23-415"><a href="#cb23-415" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-416"><a href="#cb23-416" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">**Abrir o PDF em uma nova página**</span><span class="co">](arquivos/Aula1_Algoritmos_Logica.pdf)</span>{target="_blank"}</span>
 </code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
 </div></div></div></div></div>
 </div> <!-- /content -->

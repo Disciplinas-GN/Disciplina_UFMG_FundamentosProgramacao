@@ -43,11 +43,11 @@ website:
             href: aulas/aula3_/index.qmd
       - section: "Listas de exercícios"
         contents:
-          - text: "Lista 0 - algoritmos e lógica"
+          - text: "Lista de exercícios - algoritmos e lógica"
             href: aulas/lista0/
-          - text: "Lista 1 - ordenação e sequências"
+          - text: "Lista de exercícios - ordenação e sequências"
             href: aulas/lista1/
-          - text: "Lista 2 - funções"
+          - text: "Lista de exercícios - funções"
             href: aulas/lista2/
 format:
   html:

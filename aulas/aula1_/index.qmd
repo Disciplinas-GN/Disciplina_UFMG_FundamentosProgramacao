@@ -208,7 +208,9 @@ knitr::include_graphics("images/fluxogram_symbols.jpg")
 
 Existem inúmeras ferramentas que auxiliam a construção de fluxogramas. Aqui iremos utilizar duas delas. Uma aplicação em web chamada **[drawio](https://www.drawio.com/)** e também códigos em **mermaid**.
 
-O Mermaid é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:
+#### mermaid
+
+O [mermaid](https://github.com/mermaid-js/mermaid) é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:
 
 ```markdown
 flowchart TD
@@ -242,9 +244,7 @@ Os principais símbolos e operadores que podem ser utilizados no mermaid estão 
 | `A([Início])` | Cria um bloco com formato de terminal, usado para início ou fim. |
 | `-->\|Sim\|` | Adiciona uma seta identificada com o texto "Sim". |
 
-### Exemplo: calcular a densidade de organismos
-
-O algoritmo abaixo calcula a densidade de organismos por unidade de área.
+Veja o exemplo abaixo um código em mermaid que produz um fluxograma de algoritmo super simplificado para calcular  a densidade de organismos por unidade de área.
 
 ```markdown
 flowchart TD
@@ -272,9 +272,7 @@ O fluxograma apresenta uma estrutura sequencial:
 
 Cada etapa é executada na ordem indicada pelas setas. Isso é um exemplo de estrutura sequencial.
 
-### Exemplo: decisão baseada em uma condição
-
-Considere um algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.
+Aqui abaixo veja um outro algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.
 
 
 ```markdown
@@ -304,14 +302,12 @@ O losango representa uma decisão. Dependendo do resultado da condição, o algo
 
 Os dois caminhos convergem novamente para o final do algoritmo.
 
-### Exemplo: operadores lógicos em um fluxograma
-
-Imagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 **e** a área ainda não tiver sido amostrada.
+Operadores lógicos podem ser inseridos também. Imagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 **e** a área ainda não tiver sido amostrada.
 
 ```markdown
 flowchart TD
     A([Inicio]) --> B[/Ler riqueza e situacao da amostragem/]
-    B --> C{Riqueza maior que 20 e area nao amostrada?}
+    B --> C{Riqueza maior que 20 E area nao amostrada?}
     C -->|Sim| D[/Priorizar amostragem/]
     C -->|Nao| E[/Nao priorizar amostragem/]
     D --> F([Fim])
@@ -321,7 +317,7 @@ flowchart TD
 ```{mermaid}
 flowchart TD
     A([Inicio]) --> B[/Ler riqueza e situacao da amostragem/]
-    B --> C{Riqueza maior que 20 e area nao amostrada?}
+    B --> C{Riqueza maior que 20 E area nao amostrada?}
     C -->|Sim| D[/Priorizar amostragem/]
     C -->|Nao| E[/Nao priorizar amostragem/]
     D --> F([Fim])
@@ -330,6 +326,23 @@ flowchart TD
 
 Nesse caso, as duas condições precisam ser verdadeiras para que a área seja priorizada.
 
+#### Drawio
+
+O drawio também é outra ferramenta que pode ser utilizada para construção de fluxogramas. Na Barra lateral do site você pode encontrar os símbolos necessários para representar os seu algoritmo, como mostrado na figura abaixo.
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Símbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985 no drawio"}
+knitr::include_graphics("images/drawio_1.png")
+```
+
+Após montar o seu algoritmo utilizando os símbolos e suas relações, você pode salvar diretamente no seu repositório do github. Basta clicar em Arquivo -> Salvar como. Isso abrirá uma janela. No local mostrado na imagem escolha seu repositório do github para salvar diretamente lá. Esse repositório deve ser o mesmo que você está utilizando nas aulas, correspondente a atividade.
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Símbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985 no drawio"}
+knitr::include_graphics("images/drawio_2.png")
+```
+
+::: callout-tip
+Inicialmente, dê preferência por fazer os fluxogramas da [lista sobre lógica](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/lista0/) usando os fluxogramas do drawio. Quando estiver mais a vontade com a resolução dos problemas podem tentar migrar para outras alternativas, com o mermaid.
+:::
 ## Relação entre lógica de programação, código e fluxogramas
 
 Um mesmo algoritmo pode ser representado de diferentes maneiras.

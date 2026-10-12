@@ -382,19 +382,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/lista0/" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Lista 0 - algoritmos e lógica</span></a>
+ <span class="menu-text">Lista de exercícios - algoritmos e lógica</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/lista1/" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lista 1 - ordenação e sequências</span></a>
+ <span class="menu-text">Lista de exercícios - ordenação e sequências</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/lista2/" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lista 2 - funções</span></a>
+ <span class="menu-text">Lista de exercícios - funções</span></a>
   </div>
 </li>
       </ul>
@@ -418,7 +418,7 @@ window.Quarto = {
   <li><a href="#triagem-de-amostras-biológicas" id="toc-triagem-de-amostras-biológicas" class="nav-link" data-scroll-target="#triagem-de-amostras-biológicas"><span class="header-section-number">7</span> Triagem de amostras biológicas</a></li>
   <li><a href="#verificação-de-ausência-de-dados" id="toc-verificação-de-ausência-de-dados" class="nav-link" data-scroll-target="#verificação-de-ausência-de-dados"><span class="header-section-number">8</span> Verificação de ausência de dados</a></li>
   <li><a href="#identificação-de-parcelas-fora-dos-critérios" id="toc-identificação-de-parcelas-fora-dos-critérios" class="nav-link" data-scroll-target="#identificação-de-parcelas-fora-dos-critérios"><span class="header-section-number">9</span> Identificação de parcelas fora dos critérios</a></li>
-  <li><a href="#classificação-de-registros" id="toc-classificação-de-registros" class="nav-link" data-scroll-target="#classificação-de-registros"><span class="header-section-number">10</span> classificação de registros</a></li>
+  <li><a href="#classificação-de-registros" id="toc-classificação-de-registros" class="nav-link" data-scroll-target="#classificação-de-registros"><span class="header-section-number">10</span> Classificação de registros</a></li>
   <li><a href="#números-primos" id="toc-números-primos" class="nav-link" data-scroll-target="#números-primos"><span class="header-section-number">11</span> Números primos</a></li>
   <li><a href="#o-tal-do-pi" id="toc-o-tal-do-pi" class="nav-link" data-scroll-target="#o-tal-do-pi"><span class="header-section-number">12</span> O tal do <span class="math inline">\(\pi\)</span></a></li>
   <li><a href="#séries-numéricas" id="toc-séries-numéricas" class="nav-link" data-scroll-target="#séries-numéricas"><span class="header-section-number">13</span> Séries numéricas</a></li>
@@ -459,7 +459,7 @@ window.Quarto = {
 </header>
 
 
-<p>Resolva os exercícios utilizando fluxogramas. Utilize os símbolos convencionais:</p>
+<p>Resolva os exercícios utilizando fluxogramas e os símbolos convencionais:</p>
 <ul>
 <li><strong>Elipse:</strong> início e fim do algoritmo.</li>
 <li><strong>Paralelogramo:</strong> entrada e saída de dados.</li>
@@ -467,9 +467,106 @@ window.Quarto = {
 <li><strong>Losango:</strong> decisão ou condição lógica.</li>
 <li><strong>Setas:</strong> direção do fluxo de execução.</li>
 </ul>
-<p>Nos losangos, escreva as condições utilizando operadores relacionais e lógicos. Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados.</p>
+<p>Lembre-se que nos losangos é necessário escrever as condições utilizando operadores relacionais e lógicos, conforme necessário.</p>
+<p>Os <strong>operadores relacionais</strong> permitem comparar valores, produzindo um resultado verdadeiro ou falso. Os principais são:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Operador</th>
+<th>Significado</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>&gt;</code></td>
+<td>Maior que</td>
+<td><code>idade &gt; 5</code></td>
+</tr>
+<tr class="even">
+<td><code>&lt;</code></td>
+<td>Menor que</td>
+<td><code>temperatura &lt; 30</code></td>
+</tr>
+<tr class="odd">
+<td><code>&gt;=</code></td>
+<td>Maior ou igual a</td>
+<td><code>abundancia &gt;= 10</code></td>
+</tr>
+<tr class="even">
+<td><code>&lt;=</code></td>
+<td>Menor ou igual a</td>
+<td><code>idade &lt;= 20</code></td>
+</tr>
+<tr class="odd">
+<td><code>==</code></td>
+<td>Igual a</td>
+<td><code>especie == 1</code></td>
+</tr>
+<tr class="even">
+<td><code>!=</code></td>
+<td>Diferente de</td>
+<td><code>regiao != 2</code></td>
+</tr>
+</tbody>
+</table>
+<p>Os <strong>operadores lógicos</strong> permitem combinar ou inverter condições, possibilitando representar decisões mais complexas nos fluxogramas.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Operador</th>
+<th>Significado</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>E</code> (<code>AND</code>)</td>
+<td>As duas condições devem ser verdadeiras</td>
+<td><code>idade &gt; 5 &amp; idade &lt; 10</code></td>
+</tr>
+<tr class="even">
+<td><code>OU</code> (<code>OR</code>)</td>
+<td>Pelo menos uma condição deve ser verdadeira</td>
+<td><code>temperatura &lt; 10 | temperatura &gt; 35</code></td>
+</tr>
+</tbody>
+</table>
+<p>Por exemplo, para verificar se uma espécie apresenta abundância entre 10 e 50 indivíduos, a condição no losango pode ser escrita como:</p>
+<p><code>abundancia &gt;= 10 &amp; abundancia &lt;= 50</code></p>
+<p>Nesse caso, a resposta será <strong>Sim</strong> somente quando as duas condições forem verdadeiras. Já o operador <code>OU</code> permite que a decisão seja verdadeira quando <strong>pelo menos uma</strong> das condições for satisfeita.</p>
+<p>Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados em cada exercício.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+💡 Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <p>Não é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.</p>
-<p>Os fluxogramas podem ser criados usando o site <a href="https://www.drawio.com/">drawio</a>. Você pode salvar a resposta de cada exercício diretamente no seu repositório do github usando o próprio drawio. Se preferir pode também utilizar o <code>mermaid</code> diretamente em um script, e depois salvá-lo no seu repositório.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+💡 Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Você pode criar os fluxogramas utilizando o site <a href="https://www.drawio.com/">draw.io</a> e salvar os arquivos diretamente no seu repositório do GitHub. Outra opção é utilizar o <strong>Mermaid</strong> diretamente em um script Quarto (<code>.qmd</code>) e salvar o código no seu repositório. Nesse início prefira o drawio.</p>
+</div>
+</div>
 <section id="temperatura-da-água" class="level1" data-number="1">
 <h1 data-number="1"><span class="header-section-number">1</span> Temperatura da água</h1>
 <p>Um pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.</p>
@@ -545,7 +642,7 @@ window.Quarto = {
 <p><code>NÃO ((área &gt;= 100) E (espécies &gt;= 10))</code></p>
 </section>
 <section id="classificação-de-registros" class="level1" data-number="10">
-<h1 data-number="10"><span class="header-section-number">10</span> classificação de registros</h1>
+<h1 data-number="10"><span class="header-section-number">10</span> Classificação de registros</h1>
 <p>Uma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:</p>
 <ul>
 <li>a abundância for maior que zero;</li>
@@ -558,7 +655,7 @@ window.Quarto = {
 </section>
 <section id="números-primos" class="level1" data-number="11">
 <h1 data-number="11"><span class="header-section-number">11</span> Números primos</h1>
-<p>Elabore um fluxograma que leiam um valor n inteiro e verifique se este é ou não é um número primo</p>
+<p>Elabore um fluxograma que leia um valor <strong>n inteiro</strong> e verifique se este <strong>é ou não é um número primo</strong></p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -582,7 +679,25 @@ Dica
 - \frac{1}{7} + \frac{1}{9} - \cdots
 \right)
 \]</span></p>
-<p>Elabore um fluxograma que calcule e exiba o valor do número <span class="math inline">\(\pi\)</span> utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005</p>
+<p>Elabore um fluxograma que calcule e exiba o valor do número <span class="math inline">\(\pi\)</span> utilizando a série anterior, até que o <strong>valor absoluto</strong> da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+💡 Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:</p>
+<p><span class="math display">\[
+\[
+4\frac{(-1)^k}{2k+1}
+\]
+\]</span> Portanto, o <span class="math inline">\(k\)</span> passa a ser o índice que, quando substituído, gera a série apresentada</p>
+</div>
+</div>
 </section>
 <section id="séries-numéricas" class="level1" data-number="13">
 <h1 data-number="13"><span class="header-section-number">13</span> Séries numéricas</h1>
