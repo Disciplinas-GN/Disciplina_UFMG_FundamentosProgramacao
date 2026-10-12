@@ -31,10 +31,10 @@ densidade
 
 Nesse exemplo, as instruções são executadas sequencialmente:
 
-1. Atribuímos o número de organismos a uma variável `numero_organismos`.
-2. Atribuímos a área amostrada a uma variável `area_amostrada`.
-3. Calculamos a densidade.
-4. Apresentamos o resultado.
+1.  Atribuímos o número de organismos a uma variável `numero_organismos`.
+2.  Atribuímos a área amostrada a uma variável `area_amostrada`.
+3.  Calculamos a densidade.
+4.  Apresentamos o resultado.
 
 ::: callout-important
 A ordem importa: precisamos definir as variáveis utilizadas no cálculo antes de executar a operação que depende delas.
@@ -42,10 +42,9 @@ A ordem importa: precisamos definir as variáveis utilizadas no cálculo antes d
 
 ### Características das estruturas sequenciais
 
-- As instruções são executadas em uma ordem definida.
-- Cada instrução pode utilizar valores produzidos por instruções anteriores.
-- A sequência pode incluir cálculos, atribuições, leitura de dados e apresentação de resultados.
-
+-   As instruções são executadas em uma ordem definida.
+-   Cada instrução pode utilizar valores produzidos por instruções anteriores.
+-   A sequência pode incluir cálculos, atribuições, leitura de dados e apresentação de resultados.
 
 ## Operadores relacionais
 
@@ -55,14 +54,14 @@ São utilizados para verificar condições, comparar valores e controlar o compo
 
 ### Principais operadores relacionais em R
 
-| Operador | Significado | Exemplo | Resultado |
-|:---:|---|---|:---:|
-| `>` | Maior que | `8 > 5` | `TRUE` |
-| `<` | Menor que | `3 < 7` | `TRUE` |
-| `>=` | Maior ou igual a | `5 >= 5` | `TRUE` |
-| `<=` | Menor ou igual a | `4 <= 3` | `FALSE` |
-| `==` | Igual a | `6 == 6` | `TRUE` |
-| `!=` | Diferente de | `6 != 2` | `TRUE` |
+| Operador | Significado      | Exemplo  | Resultado |
+|:--------:|------------------|----------|:---------:|
+|   `>`    | Maior que        | `8 > 5`  |  `TRUE`   |
+|   `<`    | Menor que        | `3 < 7`  |  `TRUE`   |
+|   `>=`   | Maior ou igual a | `5 >= 5` |  `TRUE`   |
+|   `<=`   | Menor ou igual a | `4 <= 3` |  `FALSE`  |
+|   `==`   | Igual a          | `6 == 6` |  `TRUE`   |
+|   `!=`   | Diferente de     | `6 != 2` |  `TRUE`   |
 
 **Atenção:** o operador `==` verifica se dois valores são iguais. Já o operador `<-` atribui um valor a uma variável.
 
@@ -92,13 +91,13 @@ Os **operadores lógicos** combinam ou modificam valores lógicos (`TRUE` e `FAL
 
 ### Principais operadores lógicos em R
 
-| Operador | Significado | Exemplo | Resultado |
-|:---:|---|---|:---:|
-| `&` | E lógico, elemento a elemento | `TRUE & FALSE` | `FALSE` |
-| `\|` | OU lógico, elemento a elemento | `TRUE \| FALSE` | `TRUE` |
-| `!` | NÃO lógico: inverte o valor | `!TRUE` | `FALSE` |
-| `&&` | E lógico, avalia o primeiro elemento | `TRUE && FALSE` | `FALSE` |
-| `\|\|` | OU lógico, avalia o primeiro elemento | `FALSE \|\| TRUE` | `TRUE` |
+| Operador | Significado                           | Exemplo         | Resultado |
+|:------------------:|----------------|----------------|:------------------:|
+|   `&`    | E lógico, elemento a elemento         | `TRUE & FALSE`  |  `FALSE`  |
+|   `|`    | OU lógico, elemento a elemento        | `TRUE | FALSE`  |  `TRUE`   |
+|   `!`    | NÃO lógico: inverte o valor           | `!TRUE`         |  `FALSE`  |
+|   `&&`   | E lógico, avalia o primeiro elemento  | `TRUE && FALSE` |  `FALSE`  |
+|   `||`   | OU lógico, avalia o primeiro elemento | `FALSE || TRUE` |  `TRUE`   |
 
 Em R, a principal diferença entre `&` e `&&`, assim como entre `|` e `||`, é que os operadores duplicados consideram apenas o primeiro elemento de cada expressão e podem interromper a avaliação assim que o resultado estiver determinado.
 
@@ -108,12 +107,12 @@ Para comparações de vetores, geralmente utilizamos `&` e `|`. Para condições
 
 O resultado é verdadeiro somente quando **todas as condições** são verdadeiras.
 
-| Condição A | Condição B | A E B |
-|:---:|:---:|:---:|
-| `TRUE` | `TRUE` | `TRUE` |
-| `TRUE` | `FALSE` | `FALSE` |
-| `FALSE` | `TRUE` | `FALSE` |
-| `FALSE` | `FALSE` | `FALSE` |
+| Condição A | Condição B |  A E B  |
+|:----------:|:----------:|:-------:|
+|   `TRUE`   |   `TRUE`   | `TRUE`  |
+|   `TRUE`   |  `FALSE`   | `FALSE` |
+|  `FALSE`   |   `TRUE`   | `FALSE` |
+|  `FALSE`   |  `FALSE`   | `FALSE` |
 
 Exemplo: identificar organismos com comprimento maior que 10 cm e menor ou igual a 20 cm.
 
@@ -129,12 +128,12 @@ Note que as duas condições precisam ser verdadeiras para que o resultado final
 
 O resultado é verdadeiro quando **pelo menos uma das condições** é verdadeira.
 
-| Condição A | Condição B | A OU B |
-|:---:|:---:|:---:|
-| `TRUE` | `TRUE` | `TRUE` |
-| `TRUE` | `FALSE` | `TRUE` |
-| `FALSE` | `TRUE` | `TRUE` |
-| `FALSE` | `FALSE` | `FALSE` |
+| Condição A | Condição B | A OU B  |
+|:----------:|:----------:|:-------:|
+|   `TRUE`   |   `TRUE`   | `TRUE`  |
+|   `TRUE`   |  `FALSE`   | `TRUE`  |
+|  `FALSE`   |   `TRUE`   | `TRUE`  |
+|  `FALSE`   |  `FALSE`   | `FALSE` |
 
 Exemplo: selecionar áreas com abundância inferior a 5 ou superior a 30 organismos.
 
@@ -189,7 +188,7 @@ A norma **ISO 5807:1985 — Information processing — Documentation symbols and
 Os símbolos abaixo representam elementos comuns de fluxogramas de programas segundo as convenções da ISO 5807:1985.
 
 | Símbolo | Formato | Função |
-|---|---|---|
+|------------------------|------------------------|------------------------|
 | Terminal | Elipse | Indica o início ou o fim do fluxo. |
 | Processo | Retângulo | Representa uma operação ou instrução, como um cálculo ou uma atribuição. |
 | Entrada/saída | Paralelogramo | Representa a entrada ou a saída de dados. |
@@ -206,13 +205,13 @@ knitr::include_graphics("images/fluxogram_symbols.jpg")
 
 ### Ferramentas para construção de fluxogramas
 
-Existem inúmeras ferramentas que auxiliam a construção de fluxogramas. Aqui iremos utilizar duas delas. Uma aplicação em web chamada **[drawio](https://www.drawio.com/)** e também códigos em **mermaid**.
+Existem inúmeras ferramentas que auxiliam a construção de fluxogramas. Aqui iremos utilizar duas delas. Uma aplicação em web chamada [**drawio**](https://www.drawio.com/) e também códigos em **mermaid**.
 
 #### mermaid
 
 O [mermaid](https://github.com/mermaid-js/mermaid) é uma ferramenta que permite criar diagramas a partir de texto usando uma sintaxe simples. Em vez de desenhar manualmente cada símbolo e seta, você descreve os elementos e suas conexões em um bloco de código, e o sistema gera o diagrama automaticamente, por exemplo:
 
-```markdown
+``` markdown
 flowchart TD
     A([Inicio]) --> B[Ler os dados]
     B --> C{Valor maior que 10?}
@@ -235,7 +234,7 @@ flowchart TD
 Os principais símbolos e operadores que podem ser utilizados no mermaid estão nessa tabela
 
 | Comando | Significado |
-|---|---|
+|------------------------------------|------------------------------------|
 | `flowchart TD` | Cria um fluxograma orientado de cima para baixo (*Top Down*). |
 | `flowchart LR` | Organiza o fluxograma da esquerda para a direita (*Left to Right*). |
 | `A --> B` | Cria uma seta de A para B. |
@@ -244,9 +243,9 @@ Os principais símbolos e operadores que podem ser utilizados no mermaid estão 
 | `A([Início])` | Cria um bloco com formato de terminal, usado para início ou fim. |
 | `-->\|Sim\|` | Adiciona uma seta identificada com o texto "Sim". |
 
-Veja o exemplo abaixo um código em mermaid que produz um fluxograma de algoritmo super simplificado para calcular  a densidade de organismos por unidade de área.
+Veja o exemplo abaixo um código em mermaid que produz um fluxograma de algoritmo super simplificado para calcular a densidade de organismos por unidade de área.
 
-```markdown
+``` markdown
 flowchart TD
     A([Inicio]) --> B[/Ler numero de organismos e area/]
     B --> C[Densidade = organismos dividido pela area]
@@ -264,18 +263,17 @@ flowchart TD
 
 O fluxograma apresenta uma estrutura sequencial:
 
-1. Início do algoritmo.
-2. Entrada dos dados.
-3. Cálculo da densidade.
-4. Apresentação do resultado.
-5. Fim do algoritmo.
+1.  Início do algoritmo.
+2.  Entrada dos dados.
+3.  Cálculo da densidade.
+4.  Apresentação do resultado.
+5.  Fim do algoritmo.
 
 Cada etapa é executada na ordem indicada pelas setas. Isso é um exemplo de estrutura sequencial.
 
 Aqui abaixo veja um outro algoritmo que verifica se a abundância de uma espécie é superior a 10 indivíduos.
 
-
-```markdown
+``` markdown
 flowchart TD
     A([Inicio]) --> B[/Ler abundancia/]
     B --> C{Abundancia maior que 10?}
@@ -297,14 +295,14 @@ flowchart TD
 
 O losango representa uma decisão. Dependendo do resultado da condição, o algoritmo segue por um dos dois caminhos:
 
-- **Sim:** a abundância é maior que 10.
-- **Não:** a abundância é menor ou igual a 10.
+-   **Sim:** a abundância é maior que 10.
+-   **Não:** a abundância é menor ou igual a 10.
 
 Os dois caminhos convergem novamente para o final do algoritmo.
 
 Operadores lógicos podem ser inseridos também. Imagine que queremos classificar uma área como prioritária para amostragem quando a riqueza de espécies for superior a 20 **e** a área ainda não tiver sido amostrada.
 
-```markdown
+``` markdown
 flowchart TD
     A([Inicio]) --> B[/Ler riqueza e situacao da amostragem/]
     B --> C{Riqueza maior que 20 E area nao amostrada?}
@@ -334,7 +332,7 @@ O drawio também é outra ferramenta que pode ser utilizada para construção de
 knitr::include_graphics("images/drawio_1.png")
 ```
 
-Após montar o seu algoritmo utilizando os símbolos e suas relações, você pode salvar diretamente no seu repositório do github. Basta clicar em Arquivo -> Salvar como. Isso abrirá uma janela. No local mostrado na imagem escolha seu repositório do github para salvar diretamente lá. Esse repositório deve ser o mesmo que você está utilizando nas aulas, correspondente a atividade.
+Após montar o seu algoritmo utilizando os símbolos e suas relações, você pode salvar diretamente no seu repositório do github. Basta clicar em Arquivo -\> Salvar como. Isso abrirá uma janela. No local mostrado na imagem escolha seu repositório do github para salvar diretamente lá. Esse repositório deve ser o mesmo que você está utilizando nas aulas, correspondente a atividade.
 
 ```{r echo=FALSE,eval=TRUE,fig.cap="Símbolos usados em fluxogramas de algoritmos seguindo a norma ISO 5807:1985 no drawio"}
 knitr::include_graphics("images/drawio_2.png")
@@ -343,12 +341,13 @@ knitr::include_graphics("images/drawio_2.png")
 ::: callout-tip
 Inicialmente, dê preferência por fazer os fluxogramas da [lista sobre lógica](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/lista0/) usando os fluxogramas do drawio. Quando estiver mais a vontade com a resolução dos problemas podem tentar migrar para outras alternativas, com o mermaid.
 :::
+
 ## Relação entre lógica de programação, código e fluxogramas
 
 Um mesmo algoritmo pode ser representado de diferentes maneiras.
 
 | Representação | Característica | Exemplo |
-|---|---|---|
+|------------------------|------------------------|------------------------|
 | Linguagem natural | Descreve as etapas usando palavras. | Leia os dados, calcule a densidade e apresente o resultado. |
 | Fluxograma | Representa visualmente as etapas e as conexões. | Símbolos de entrada, processo e saída conectados por setas. |
 | Código | Especifica as instruções em uma linguagem de programação. | `densidade <- numero_organismos / area_amostrada` |
@@ -356,32 +355,30 @@ Um mesmo algoritmo pode ser representado de diferentes maneiras.
 As três representações expressam a mesma lógica, mas possuem finalidades diferentes. A linguagem natural facilita a descrição inicial, o fluxograma ajuda a visualizar o fluxo de execução e o código permite executar o algoritmo no computador.
 
 ::: callout-tip
-Antes de iniciar a resolução de um problema (algoritmo) tente sempre quebrar esse problema em problemas menores que podem ser executados até atingir o objetivo final do algoritmo. 
+Antes de iniciar a resolução de um problema (algoritmo) tente sempre quebrar esse problema em problemas menores que podem ser executados até atingir o objetivo final do algoritmo.
 :::
 
 ## Boas práticas
 
-- Defina claramente o problema antes de escrever o algoritmo.
-- Organize as instruções sequenciais em uma ordem lógica.
-- Utilize nomes de variáveis que indiquem o significado dos dados.
-- Diferencie atribuição (`<-`) de comparação de igualdade (`==`).
-- Verifique se as condições relacionais representam corretamente o problema.
-- Utilize operadores lógicos para combinar condições quando necessário.
-- Identifique claramente os caminhos de saída de cada decisão em um fluxograma.
-- Rotule os caminhos de decisão, por exemplo, com `Sim` e `Não`.
-- Verifique se todos os caminhos possíveis chegam a um ponto de conclusão adequado.
+-   Defina claramente o problema antes de escrever o algoritmo.
+-   Organize as instruções sequenciais em uma ordem lógica.
+-   Utilize nomes de variáveis que indiquem o significado dos dados.
+-   Diferencie atribuição (`<-`) de comparação de igualdade (`==`).
+-   Verifique se as condições relacionais representam corretamente o problema.
+-   Utilize operadores lógicos para combinar condições quando necessário.
+-   Identifique claramente os caminhos de saída de cada decisão em um fluxograma.
+-   Rotule os caminhos de decisão, por exemplo, com `Sim` e `Não`.
+-   Verifique se todos os caminhos possíveis chegam a um ponto de conclusão adequado.
 
 ## Resumão
 
-- **Estruturas sequenciais:** executam instruções em uma ordem definida.
-- **Operadores relacionais:** comparam valores e produzem resultados lógicos.
-- **Operadores lógicos:** combinam ou invertem condições.
-- **Fluxogramas:** representam graficamente as etapas e o fluxo de execução de um algoritmo.
-- **ISO 5807:1985:** estabelece símbolos e convenções para documentar fluxogramas e outros elementos de processamento de informações.
+-   **Estruturas sequenciais:** executam instruções em uma ordem definida.
+-   **Operadores relacionais:** comparam valores e produzem resultados lógicos.
+-   **Operadores lógicos:** combinam ou invertem condições.
+-   **Fluxogramas:** representam graficamente as etapas e o fluxo de execução de um algoritmo.
+-   **ISO 5807:1985:** estabelece símbolos e convenções para documentar fluxogramas e outros elementos de processamento de informações.
 
 Esses conceitos formam a base para compreender estruturas condicionais, estruturas de repetição e a construção de algoritmos mais complexos em R.
-
-
 
 # Slides da aula
 

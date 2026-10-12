@@ -148,7 +148,7 @@ flowchart TD
 
 # Números primos
 
-Um número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo. O algoritmo testa possíveis divisores de 2 até \(n-1\); se encontrar algum divisor exato, o número não é primo.
+Um número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo. O algoritmo testa possíveis divisores de 2 até (n-1); se encontrar algum divisor exato, o número não é primo.
 
 ```{mermaid}
 flowchart TD
@@ -190,7 +190,7 @@ flowchart TD
 
 # Séries numéricas
 
-**Observação:** o enunciado fornecido não apresenta uma nova série matemática para este exercício. Para deixar o fluxograma utilizável sem inventar uma fórmula diferente, o diagrama abaixo aplica o mesmo procedimento da série de Leibniz para \(\pi\), usando a tolerância indicada neste exercício, \(5 \times 10^{-11}\). Se a intenção era outra série, substitua a expressão do termo pela fórmula correspondente.
+**Observação:** o enunciado fornecido não apresenta uma nova série matemática para este exercício. Para deixar o fluxograma utilizável sem inventar uma fórmula diferente, o diagrama abaixo aplica o mesmo procedimento da série de Leibniz para (\pi), usando a tolerância indicada neste exercício, (5 \times 10\^{-11}). Se a intenção era outra série, substitua a expressão do termo pela fórmula correspondente.
 
 ```{mermaid}
 flowchart TD
@@ -242,5 +242,4 @@ flowchart TD
     H --> I([Fim])
 ```
 
-O valor de \(X\) deve ser tal que nenhum denominador \(X+3, X+5, \ldots, X+101\) seja zero.
-
+O valor de (X) deve ser tal que nenhum denominador (X+3, X+5, \ldots, X+101) seja zero.
