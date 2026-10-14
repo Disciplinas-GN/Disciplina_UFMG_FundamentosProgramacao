@@ -49,6 +49,10 @@ website:
             href: aulas/lista1/
           - text: "Lista de exercícios - funções"
             href: aulas/lista2/
+      - section: "Tutoriais"
+        contents:
+          - text: "Como salvar sua lista usando o github"
+            href: aulas/tutoriais/listas_no_github/
 format:
   html:
     theme:

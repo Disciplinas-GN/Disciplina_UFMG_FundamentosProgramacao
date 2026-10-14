@@ -1,0 +1,52 @@
+---
+title: "Salvando sua lista no seu repositório do Github"
+author: "Gabriel Nakamura"
+lang: pt-BR
+number-sections: true
+---
+
+# Aceitar o assignment no GitHub Classroom
+
+No início de todas as listas de exercícios você verá um botão verde como o ilustrado abaixo:
+
+```{=html}
+<div style="text-align: center; margin: 25px 0;">
+  <a href="COLE_AQUI_O_LINK_DO_ASSIGNMENT"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="
+       display: inline-block;
+       background-color: #238636;
+       color: white;
+       padding: 12px 24px;
+       border-radius: 6px;
+       text-decoration: none;
+       font-weight: bold;
+       font-size: 16px;
+     ">
+    Aceitar assignment no GitHub Classroom
+  </a>
+</div>
+```
+
+Clique nesse botão para aceitar a tarefa. Esse passo é feito para que um repositório específico seja criado no seu github e assim as tarefas podem ser salvas. Esse repositório funciona como uma pasta particular, que não ocupa espaço no seu computador e que apenas o professor responsável pela disciplina tem acesso.
+
+Lembrem-se que para que tudo isso funcione você precisa ter feito o tutorial inicial de configuração que está disponível [aqui](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula0_preparacao_computadores/).
+
+# Salvar fluxogramas no github
+
+Para salvar os fluxogramas no drawio você primeiro precisa aceitar o tarefa, como mostrado acima. Após isso abra o site [drawio](https://www.drawio.com/). Comece seu fluxograma e para salvar clique em Arquivo e salvar como, como mostrado na figura abaixo.
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Salvando trabalhos do drawio no Github"}
+knitr::include_graphics("imagens/drawio1.png")
+```
+
+Isso abrirá uma janelinha e você deve escolher a opção Github - nome do seu repositório. O nome do seu repositório deve ser algo como "Classroom_UFMG_Fundamentos_Programacao-seuUserName".
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Salvando trabalhos do drawio no Github"}
+knitr::include_graphics("imagens/drawio2.png")
+```
+
+Na primeira vez que salvar um trabalho, você precisará autorizar o draw.io a acessar seu repositório no GitHub. Para isso, clique em Aceitar ou Permitir. Você será redirecionado para o GitHub, onde deverá conceder a autorização solicitada.
+
+Após concluir essa etapa, sempre que quiser salvar um trabalho, basta selecionar seu repositório do GitHub como local de destino.

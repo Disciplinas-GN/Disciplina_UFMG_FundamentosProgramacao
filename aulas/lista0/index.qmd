@@ -5,31 +5,59 @@ lang: pt-BR
 number-sections: true
 ---
 
+Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e abrir um repositório no github para salvar as suas resoluções para os problemas desta lista.
+
+```{=html}
+<div style="text-align: center; margin: 25px 0;">
+  <a href="https://classroom50.org/Disciplinas-GN/fundamentos-de-programacao-c-biologicas/assignments/algoritmos-e-logica/accept"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="
+       display: inline-block;
+       background-color: #238636;
+       color: white;
+       padding: 12px 24px;
+       border-radius: 6px;
+       text-decoration: none;
+       font-weight: bold;
+       font-size: 16px;
+     ">
+    Aceitar assignment no GitHub Classroom
+  </a>
+</div>
+```
+
+::: {.callout-note icon=false}
+## ⚠️ **Importante:**
+
+Você precisa estar conectado à sua conta do GitHub para aceitar a atividade. Após o aceite, o GitHub Classroom criará seu repositório individual.
+:::
+
 Resolva os exercícios utilizando fluxogramas e os símbolos convencionais:
 
-- **Elipse:** início e fim do algoritmo.
-- **Paralelogramo:** entrada e saída de dados.
-- **Retângulo:** processamento ou atribuição de valores.
-- **Losango:** decisão ou condição lógica.
-- **Setas:** direção do fluxo de execução.
+-   **Elipse:** início e fim do algoritmo.
+-   **Paralelogramo:** entrada e saída de dados.
+-   **Retângulo:** processamento ou atribuição de valores.
+-   **Losango:** decisão ou condição lógica.
+-   **Setas:** direção do fluxo de execução.
 
 Lembre-se que nos losangos é necessário escrever as condições utilizando operadores relacionais e lógicos, conforme necessário.
 
 Os **operadores relacionais** permitem comparar valores, produzindo um resultado verdadeiro ou falso. Os principais são:
 
-| Operador | Significado | Exemplo |
-|---|---|---|
-| `>` | Maior que | `idade > 5` |
-| `<` | Menor que | `temperatura < 30` |
-| `>=` | Maior ou igual a | `abundancia >= 10` |
-| `<=` | Menor ou igual a | `idade <= 20` |
-| `==` | Igual a | `especie == 1` |
-| `!=` | Diferente de | `regiao != 2` |
+| Operador | Significado      | Exemplo            |
+|----------|------------------|--------------------|
+| `>`      | Maior que        | `idade > 5`        |
+| `<`      | Menor que        | `temperatura < 30` |
+| `>=`     | Maior ou igual a | `abundancia >= 10` |
+| `<=`     | Menor ou igual a | `idade <= 20`      |
+| `==`     | Igual a          | `especie == 1`     |
+| `!=`     | Diferente de     | `regiao != 2`      |
 
 Os **operadores lógicos** permitem combinar ou inverter condições, possibilitando representar decisões mais complexas nos fluxogramas.
 
 | Operador | Significado | Exemplo |
-|---|---|---|
+|------------------------|------------------------|------------------------|
 | `E` (`AND`) | As duas condições devem ser verdadeiras | `idade > 5 & idade < 10` |
 | `OU` (`OR`) | Pelo menos uma condição deve ser verdadeira | `temperatura < 10 | temperatura > 35` |
 
@@ -41,13 +69,19 @@ Nesse caso, a resposta será **Sim** somente quando as duas condições forem ve
 
 Considere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados em cada exercício.
 
-::: {.callout-note icon=false}
+::: {.callout-note icon="false"}
+Veja [esse tutorial]() para aprender como salvar as tarefas no seu repositório do Github
+:::
+
+::: {.callout-note icon="false"}
 ## 💡 Dica
+
 Não é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.
 :::
 
-::: {.callout-note icon=false}
+::: {.callout-note icon="false"}
 ## 💡 Dica
+
 Você pode criar os fluxogramas utilizando o site [draw.io](https://www.drawio.com/) e salvar os arquivos diretamente no seu repositório do GitHub. Outra opção é utilizar o **Mermaid** diretamente em um script Quarto (`.qmd`) e salvar o código no seu repositório. Nesse início prefira o drawio.
 :::
 
@@ -178,30 +212,28 @@ $$
 
 Elabore um fluxograma que calcule e exiba o valor do número $\pi$ utilizando a série anterior, até que o **valor absoluto** da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005
 
-::: {.callout-tip icon=false}
+::: {.callout-tip icon="false"}
 ## 💡 Dica
+
 A série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:
 
 $$
 4\frac{(-1)^k}{2k+1}
-$$
-Portanto, o $k$ passa a ser o índice que, quando substituído, gera a série apresentada
+$$ Portanto, o $k$ passa a ser o índice que, quando substituído, gera a série apresentada
 :::
 
 # Séries numéricas
 
 Elabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.
 
-
 # 3025
 
 O número 3025 possui uma característica interessante: $30 + 25 = 55$ e $55^2$ = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.
 
-::: {.callout-tip icon=false}
+::: {.callout-tip icon="false"}
 ## 💡 Dica
-Um número de quatro dígitos dividido por 100 resulta numa parte inteira correspondente aos dois primeiros dígitos. Por outro lado, a sobra da divisão por 100 corresponde aos dois dígitos da direita.
-- A parte inteira de uma divisão entre dois números pode ser obtida com `%/%`
-- O resto de uma divisão entre dois números pode ser obtido com `%%`
+
+Um número de quatro dígitos dividido por 100 resulta numa parte inteira correspondente aos dois primeiros dígitos. Por outro lado, a sobra da divisão por 100 corresponde aos dois dígitos da direita. - A parte inteira de uma divisão entre dois números pode ser obtida com `%/%` - O resto de uma divisão entre dois números pode ser obtido com `%%`
 :::
 
 # Mais séries
@@ -214,4 +246,3 @@ $$
 + \frac{2 \times 7}{X+7}
 + \frac{2 \times 9}{X+9}
 $$
-

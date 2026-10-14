@@ -1,0 +1,15 @@
+{
+  "hash": "575315c255e310820d7aa8e986c05124",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Salvando sua lista no seu repositório do Github\"\nauthor: \"Gabriel Nakamura\"\nlang: pt-BR\nnumber-sections: true\n---\n\n# Aceitar o assignment no GitHub Classroom\n\nNo início de todas as listas de exercícios você verá um botão verde como o ilustrado abaixo:\n\n```{=html}\n<div style=\"text-align: center; margin: 25px 0;\">\n  <a href=\"COLE_AQUI_O_LINK_DO_ASSIGNMENT\"\n     target=\"_blank\"\n     rel=\"noopener noreferrer\"\n     style=\"\n       display: inline-block;\n       background-color: #238636;\n       color: white;\n       padding: 12px 24px;\n       border-radius: 6px;\n       text-decoration: none;\n       font-weight: bold;\n       font-size: 16px;\n     \">\n    Aceitar assignment no GitHub Classroom\n  </a>\n</div>\n```\n\nClique nesse botão para aceitar a tarefa. Esse passo é feito para que um repositório específico seja criado no seu github e assim as tarefas podem ser salvas. Esse repositório funciona como uma pasta particular, que não ocupa espaço no seu computador e que apenas o professor responsável pela disciplina tem acesso.\n\nLembrem-se que para que tudo isso funcione você precisa ter feito o tutorial inicial de configuração que está disponível [aqui](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula0_preparacao_computadores/).\n\n# Salvar fluxogramas no github\n\nPara salvar os fluxogramas no drawio você primeiro precisa aceitar o tarefa, como mostrado acima. Após isso abra o site [drawio](https://www.drawio.com/). Comece seu fluxograma e para salvar clique em Arquivo e salvar como, como mostrado na figura abaixo.\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Salvando trabalhos do drawio no Github](imagens/drawio1.png){width=752}\n:::\n:::\n\n\nIsso abrirá uma janelinha e você deve escolher a opção Github - nome do seu repositório. O nome do seu repositório deve ser algo como \"Classroom_UFMG_Fundamentos_Programacao-seuUserName\".\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Salvando trabalhos do drawio no Github](imagens/drawio2.png){width=447}\n:::\n:::\n\n\nNa primeira vez que salvar um trabalho, você precisará autorizar o draw.io a acessar seu repositório no GitHub. Para isso, clique em Aceitar ou Permitir. Você será redirecionado para o GitHub, onde deverá conceder a autorização solicitada.\n\nApós concluir essa etapa, sempre que quiser salvar um trabalho, basta selecionar seu repositório do GitHub como local de destino.\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
