@@ -1,5 +1,6 @@
 ---
 title: "Aula 1 - Algoritmos e lógica de programação"
+author: Gabriel Nakamura
 format:
   html:
     code-copy: true
@@ -10,41 +11,7 @@ format:
 
 # Resumo de conteúdo de aula
 
-## Estruturas sequenciais
-
-Uma **estrutura sequencial** é uma sequência de instruções executadas uma após a outra, na ordem em que foram escritas. Cada instrução é executada antes que a próxima seja iniciada.
-
-É a estrutura mais básica da programação e permite organizar operações, atribuições, cálculos e apresentação de resultados.
-
-### Exemplo em R
-
-Imagine que queremos calcular a densidade de organismos em uma área amostrada.
-
-```{r}
-numero_organismos <- 120
-area_amostrada <- 30
-
-densidade <- numero_organismos / area_amostrada
-
-densidade
-```
-
-Nesse exemplo, as instruções são executadas sequencialmente:
-
-1.  Atribuímos o número de organismos a uma variável `numero_organismos`.
-2.  Atribuímos a área amostrada a uma variável `area_amostrada`.
-3.  Calculamos a densidade.
-4.  Apresentamos o resultado.
-
-::: callout-important
-A ordem importa: precisamos definir as variáveis utilizadas no cálculo antes de executar a operação que depende delas.
-:::
-
-### Características das estruturas sequenciais
-
--   As instruções são executadas em uma ordem definida.
--   Cada instrução pode utilizar valores produzidos por instruções anteriores.
--   A sequência pode incluir cálculos, atribuições, leitura de dados e apresentação de resultados.
+Nessa seção você pode revisitar os conteúdos vistos em aula sobre operadores lógicos, relacionais e representação de algoritmos.
 
 ## Operadores relacionais
 
@@ -92,7 +59,7 @@ Os **operadores lógicos** combinam ou modificam valores lógicos (`TRUE` e `FAL
 ### Principais operadores lógicos em R
 
 | Operador | Significado                           | Exemplo         | Resultado |
-|:------------------:|----------------|----------------|:------------------:|
+|:-----------------:|------------------|------------------|:-----------------:|
 |   `&`    | E lógico, elemento a elemento         | `TRUE & FALSE`  |  `FALSE`  |
 |   `|`    | OU lógico, elemento a elemento        | `TRUE | FALSE`  |  `TRUE`   |
 |   `!`    | NÃO lógico: inverte o valor           | `!TRUE`         |  `FALSE`  |

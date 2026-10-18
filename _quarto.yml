@@ -37,7 +37,7 @@ website:
             href: aulas/aula0_preparacao_computadores/index.qmd
           - text: "Aula 1 - Algoritmos e lógica de programação"
             href: aulas/aula1_/index.qmd
-          - text: "Aula 2"
+          - text: "Aula 2 - Estruturas de programação"
             href: aulas/aula2_/index.qmd
           - text: "Aula 3"
             href: aulas/aula3_/index.qmd

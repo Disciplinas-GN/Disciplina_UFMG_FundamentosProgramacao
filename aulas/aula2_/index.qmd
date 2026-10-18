@@ -1,5 +1,6 @@
 ---
-title: "Aula 2"
+title: "Aula 2 - estruturas primitivas de programação"
+author: Gabriel Nakamura
 format:
   html:
     code-copy: true
@@ -8,18 +9,383 @@ format:
       toggle: true 
 filters:
   - shinylive
+number-sections: true
 ---
 
-::: callout-note
-Em construção...
-:::
+Nesta seção você encontrará uma breve explicação para aquilo que chamamos de **estruturas de programação**. Segundo Bohm e Jacopini (1996) essas estruturas permitem a criação de qualquer algoritmo possível de ser implementado em um computador. Portanto, essa seção tem grande importância para todos os conteúdos que veremos posteriormente, bem como para a criação dos algoritmos que iremos criar daqui em diante. A partir daqui começaremos a utilizar o R como a linguagem para expressar os comandos desejados.
 
-## Slides da aula
+# Estruturas sequenciais
+
+As **estruturas sequenciais** são aquelas em que as instruções são executadas uma após a outra, na ordem em que aparecem no algoritmo, de maneira imperativa (sem nenhum desvio). Cada instrução é executada antes de a próxima começar.
+
+Esse tipo de estrutura é utilizado quando um problema pode ser resolvido por uma sequência definida de operações, sem a necessidade de tomar decisões ou repetir instruções.
+
+## Exemplo 1: calcular a densidade populacional
+
+Imagine que queremos calcular a densidade de uma população de animais em uma determinada área.
+
+```{r}
+# Número de indivíduos observados
+individuos <- 150
+
+# Área amostrada em hectares
+area <- 30
+
+# Calcular a densidade populacional
+densidade <- individuos / area
+
+# Exibir o resultado
+densidade
+```
+
+Nesse exemplo, as instruções são executadas na seguinte ordem:
+
+1. Armazenar o número de indivíduos.
+2. Armazenar a área amostrada.
+3. Dividir o número de indivíduos pela área.
+4. Exibir o resultado.
+
+A densidade populacional calculada é de 5 indivíduos por hectare.
+
+## Exemplo 2: calcular a média de abundância
+
+```{r}
+# Abundância de indivíduos em três parcelas
+parcela_1 <- 12
+parcela_2 <- 18
+parcela_3 <- 15
+
+# Calcular a média
+media <- (parcela_1 + parcela_2 + parcela_3) / 3
+
+# Exibir o resultado
+media
+```
+
+As operações são realizadas sequencialmente, sem que o programa precise escolher entre alternativas.
+
+## Fluxograma de uma estrutura sequencial
+
+Uma estrutura sequincial pode ser representada pelo seguinte fluxograma geral:
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler os dados/]
+    B --> C[Realizar os cálculos]
+    C --> D[/Exibir o resultado/]
+    D --> E([Fim])
+```
+
+# Estruturas de decisão
+
+As **estruturas de decisão** permitem que um algoritmo escolha quais instruções executar de acordo com uma **condição**. Em R, as principais estruturas de decisão são `if`, `if...else` e `if...else if...else`. 
+
+As condições normalmente utilizam operadores relacionais e lógicos, que produzem resultados `TRUE` ou `FALSE`. Caso não se lembre do que são e quais são os principais operadores relacionais e lógicos em R volte para [esta seção](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula1_/#operadores-relacionais).
+
+## Estrutura `if`
+
+A estrutura `if` executa um bloco de código somente quando determinada condição é verdadeira.
+
+Sintaxe:
+
+```r
+if (condicao) {
+  # Instruções executadas se a condição for TRUE
+}
+```
+
+### Exemplo: verificar uma abundância
+
+```{r}
+abundancia <- 25
+
+if (abundancia > 20) {
+  print("Abundância elevada")
+}
+```
+
+Como a abundância é maior que 20 (TRUE), a mensagem será exibida. Caso contrário (FALSE), **nenhuma instrução dentro do bloco será executada**.
+
+## 2.2. Estrutura `if...else`
+
+A estrutura `if...else` permite escolher entre dois caminhos: um quando a condição é verdadeira e outro quando ela é falsa.
+
+Sintaxe:
+
+```r
+if (condicao) {
+  # Instruções se TRUE
+} else {
+  # Instruções se FALSE
+}
+```
+
+### Exemplo: classificar uma espécie
+
+```{r}
+individuos <- 8
+
+if (individuos >= 10) {
+  print("Espécie abundante")
+} else {
+  print("Espécie pouco abundante")
+}
+```
+
+Como o número de indivíduos é menor que 10, o programa exibirá `"Espécie pouco abundante"`.
+
+## Estrutura `if...else if...else`
+
+Quando existem mais de duas possibilidades, podemos utilizar `else if` para avaliar condições adicionais.
+
+### Exemplo: classificar a riqueza de espécies
+
+```{r}
+riqueza <- 12
+
+if (riqueza < 5) {
+  print("Riqueza baixa")
+} else if (riqueza < 15) {
+  print("Riqueza intermediária")
+} else {
+  print("Riqueza elevada")
+}
+```
+
+Nesse exemplo:
+
+- Riqueza menor que 5: baixa.
+- Riqueza maior ou igual a 5 e menor que 15: intermediária.
+- Riqueza maior ou igual a 15: elevada.
+
+O programa verifica as condições na ordem em que foram escritas e executa somente o primeiro bloco cuja condição seja verdadeira.
+
+## Fluxograma de uma estrutura de decisão
+
+As estruturas de decisão podem ser representadas da seguinte forma, em um fluxograma. Lembre-se que para resolver a [lista 1](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/lista0/) de exercícios vocês já utilizaram esse tipo de estrutura.
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[/Ler a abundância/]
+    B --> C{Abundância maior que 20?}
+    C -->|Sim| D[/Exibir "Elevada"/]
+    C -->|Não| E[/Exibir "Baixa ou igual a 20"/]
+    D --> F([Fim])
+    E --> F
+```
+
+## Operadores utilizados nas condições
+
+Os operadores relacionais e lógicos permitem construir condições mais elaboradas.
+
+| Operador em R | Significado | Exemplo |
+|:--|:--|:--|
+| `>` | Maior que | `x > 10` |
+| `<` | Menor que | `x < 10` |
+| `>=` | Maior ou igual a | `x >= 10` |
+| `<=` | Menor ou igual a | `x <= 10` |
+| `==` | Igual a | `x == 10` |
+| `!=` | Diferente de | `x != 10` |
+| `&` | E lógico, elemento a elemento | `x > 5 & x < 20` |
+| `|` | OU lógico, elemento a elemento | `x < 5 | x > 20` |
+| `!` | Negação lógica | `!(x > 10)` |
+| `&&` | E lógico, considerando o primeiro elemento | `x > 5 && y < 20` |
+| `||` | OU lógico, considerando o primeiro elemento | `x < 5 || y > 20` |
+
+### Exemplo: combinar condições
+
+```{r}
+temperatura <- 25
+umidade <- 70
+
+if (temperatura > 20 && umidade > 60) {
+  print("Condições favoráveis")
+} else {
+  print("Condições não atendem aos critérios")
+}
+```
+
+O programa exibirá `"Condições favoráveis"` somente se as duas condições forem verdadeiras.
+
+**Atenção:** em R, `&` e `|` são usados frequentemente para avaliar vetores elemento a elemento. Já `&&` e `||` são apropriados para condições de decisão que precisam avaliar apenas o primeiro elemento lógico.
+
+# Estruturas de repetição
+
+As **estruturas de repetição** permitem executar um conjunto de instruções várias vezes, evitando a necessidade de escrever o mesmo código repetidamente.
+
+Em R, as principais estruturas de repetição são `for`, `while` e `repeat`.
+
+## 3.1. Estrutura `for`
+
+A estrutura `for` é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.
+
+Sintaxe:
+
+```r
+for (variavel in sequencia) {
+  # Instruções que serão repetidas
+}
+```
+
+A cada repetição, a **variável** assume o próximo valor da **sequência**.
+
+### Exemplo 1: contar indivíduos em parcelas
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+for (i in 1:length(abundancias)) {
+  print(abundancias[i])
+}
+```
+
+O programa exibirá a abundância de cada parcela, uma de cada vez.
+
+Nesse exemplo:
+
+- `abundancias` é um vetor com os dados.
+- `i` indica a posição do elemento que será acessado.
+- `abundancias[i]` retorna o valor armazenado naquela posição.
+
+Esse mesmo código pode ser escrito da seguinte maneira:
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+for (i in abundancias) {
+  print(i)
+}
+```
+
+Nesse caso o índice i assume cada valor contido no vetor abundância. Diferentemente do exemplo anterior, aqui ele indica diretamente o valor, e não a posição.
+
+### Exemplo 2: calcular o total de indivíduos
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+
+for (i in 1:length(abundancias)) {
+  total <- total + abundancias[i]
+}
+
+total
+```
+
+A cada repetição, o programa acrescenta a abundância da parcela atual ao total acumulado.
+
+O resultado final é 72 indivíduos.
+
+## 3.2. Estrutura `while`
+
+A estrutura `while` repete um bloco de instruções **enquanto uma condição for verdadeira**.
+
+Sintaxe:
+
+```r
+while (condicao) {
+  # Instruções repetidas
+}
+```
+
+Antes de cada repetição, o programa verifica a condição. Se ela for falsa desde o início, nenhuma repetição será realizada.
+
+### Exemplo: acumular abundâncias até atingir um limite
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+i <- 1
+
+while (total < 30 && i <= length(abundancias)) {
+  total <- total + abundancias[i]
+  i <- i + 1
+}
+
+print(total)
+```
+
+O programa soma as abundâncias na ordem do vetor até que o total alcance ou ultrapasse 30, ou até que todos os elementos tenham sido utilizados.
+
+Nesse exemplo, o resultado será 45, pois a soma passa de 30 ao incluir o terceiro elemento.
+
+Observe que a variável `i` é incrementada a cada repetição. Sem essa atualização, o programa poderia continuar indefinidamente se a condição permanecesse verdadeira.
+
+## 3.3. Estrutura `repeat`
+
+A estrutura `repeat` executa um bloco de instruções repetidamente até que um comando `break` interrompa o processo.
+
+Sintaxe:
+
+```r
+repeat {
+  # Instruções repetidas
+
+  if (condicao_de_parada) {
+    break
+  }
+}
+```
+
+Diferentemente de `while`, a estrutura `repeat` não possui uma condição de entrada. Por isso, é importante definir uma condição de parada dentro do bloco.
+
+### Exemplo: acumular abundâncias
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+i <- 1
+
+repeat {
+  total <- total + abundancias[i]
+  i <- i + 1
+
+  if (total >= 30 || i > length(abundancias)) {
+    break
+  }
+}
+
+total
+```
+
+Nesse exemplo, o programa acumula os valores até atingir pelo menos 30 indivíduos ou até percorrer todo o vetor.
+
+O resultado será 45.
+
+O comando `break` interrompe imediatamente a repetição quando a condição de parada é satisfeita.
+
+## Fluxograma de uma estrutura de repetição
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir total = 0 e i = 1]
+    B --> C{i menor ou igual ao número de elementos?}
+    C -->|Sim| D[Adicionar o elemento ao total]
+    D --> E[Incrementar i]
+    E --> C
+    C -->|Não| F[/Exibir o total/]
+    F --> G([Fim])
+```
+
+# Comparação entre as estruturas
+
+| Estrutura | Objetivo | Quando utilizar |
+|:--|:--|:--|
+| Sequencial | Executar instruções em uma ordem definida | Quando todas as operações devem ser executadas em sequência |
+| `if` | Execut
+
+
+# Slides da aula
 
 Aqui você encontra os slides apresentados em sala de aula sobre esse tópico
 
 [Tela cheia 📺](slides.qmd)
 
 <!-- ```{=html} -->
+
 <!-- <iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe> -->
+
 <!-- ``` -->

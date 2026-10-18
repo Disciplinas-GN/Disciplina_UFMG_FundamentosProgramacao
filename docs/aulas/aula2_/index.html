@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Gabriel Nakamura">
 
-<title>Aula 2 – Fundamentos de programação para Ciências Biológicas</title>
+<title>Aula 2 - estruturas primitivas de programação – Fundamentos de programação para Ciências Biológicas</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -106,6 +107,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Search"
   }
 }</script>
+<script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
 </head>
@@ -281,7 +285,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_/index.html">Aula 2</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_/index.html">Aula 2 - Estruturas de programação</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -364,7 +368,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/aula2_/index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Aula 2</span></a>
+ <span class="menu-text">Aula 2 - Estruturas de programação</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -431,7 +435,51 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#slides-da-aula" id="toc-slides-da-aula" class="nav-link active" data-scroll-target="#slides-da-aula">Slides da aula</a></li>
+  <li><a href="#estruturas-sequenciais" id="toc-estruturas-sequenciais" class="nav-link active" data-scroll-target="#estruturas-sequenciais"><span class="header-section-number">1</span> Estruturas sequenciais</a>
+  <ul class="collapse">
+  <li><a href="#exemplo-1-calcular-a-densidade-populacional" id="toc-exemplo-1-calcular-a-densidade-populacional" class="nav-link" data-scroll-target="#exemplo-1-calcular-a-densidade-populacional"><span class="header-section-number">1.1</span> Exemplo 1: calcular a densidade populacional</a></li>
+  <li><a href="#exemplo-2-calcular-a-média-de-abundância" id="toc-exemplo-2-calcular-a-média-de-abundância" class="nav-link" data-scroll-target="#exemplo-2-calcular-a-média-de-abundância"><span class="header-section-number">1.2</span> Exemplo 2: calcular a média de abundância</a></li>
+  <li><a href="#fluxograma-de-uma-estrutura-sequencial" id="toc-fluxograma-de-uma-estrutura-sequencial" class="nav-link" data-scroll-target="#fluxograma-de-uma-estrutura-sequencial"><span class="header-section-number">1.3</span> Fluxograma de uma estrutura sequencial</a></li>
+  </ul></li>
+  <li><a href="#estruturas-de-decisão" id="toc-estruturas-de-decisão" class="nav-link" data-scroll-target="#estruturas-de-decisão"><span class="header-section-number">2</span> Estruturas de decisão</a>
+  <ul class="collapse">
+  <li><a href="#estrutura-if" id="toc-estrutura-if" class="nav-link" data-scroll-target="#estrutura-if"><span class="header-section-number">2.1</span> Estrutura <code>if</code></a>
+  <ul class="collapse">
+  <li><a href="#exemplo-verificar-uma-abundância" id="toc-exemplo-verificar-uma-abundância" class="nav-link" data-scroll-target="#exemplo-verificar-uma-abundância"><span class="header-section-number">2.1.1</span> Exemplo: verificar uma abundância</a></li>
+  </ul></li>
+  <li><a href="#estrutura-if...else" id="toc-estrutura-if...else" class="nav-link" data-scroll-target="#estrutura-if...else"><span class="header-section-number">2.2</span> 2.2. Estrutura <code>if...else</code></a>
+  <ul class="collapse">
+  <li><a href="#exemplo-classificar-uma-espécie" id="toc-exemplo-classificar-uma-espécie" class="nav-link" data-scroll-target="#exemplo-classificar-uma-espécie"><span class="header-section-number">2.2.1</span> Exemplo: classificar uma espécie</a></li>
+  </ul></li>
+  <li><a href="#estrutura-if...else-if...else" id="toc-estrutura-if...else-if...else" class="nav-link" data-scroll-target="#estrutura-if...else-if...else"><span class="header-section-number">2.3</span> Estrutura <code>if...else if...else</code></a>
+  <ul class="collapse">
+  <li><a href="#exemplo-classificar-a-riqueza-de-espécies" id="toc-exemplo-classificar-a-riqueza-de-espécies" class="nav-link" data-scroll-target="#exemplo-classificar-a-riqueza-de-espécies"><span class="header-section-number">2.3.1</span> Exemplo: classificar a riqueza de espécies</a></li>
+  </ul></li>
+  <li><a href="#fluxograma-de-uma-estrutura-de-decisão" id="toc-fluxograma-de-uma-estrutura-de-decisão" class="nav-link" data-scroll-target="#fluxograma-de-uma-estrutura-de-decisão"><span class="header-section-number">2.4</span> Fluxograma de uma estrutura de decisão</a></li>
+  <li><a href="#operadores-utilizados-nas-condições" id="toc-operadores-utilizados-nas-condições" class="nav-link" data-scroll-target="#operadores-utilizados-nas-condições"><span class="header-section-number">2.5</span> Operadores utilizados nas condições</a>
+  <ul class="collapse">
+  <li><a href="#exemplo-combinar-condições" id="toc-exemplo-combinar-condições" class="nav-link" data-scroll-target="#exemplo-combinar-condições"><span class="header-section-number">2.5.1</span> Exemplo: combinar condições</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#estruturas-de-repetição" id="toc-estruturas-de-repetição" class="nav-link" data-scroll-target="#estruturas-de-repetição"><span class="header-section-number">3</span> Estruturas de repetição</a>
+  <ul class="collapse">
+  <li><a href="#estrutura-for" id="toc-estrutura-for" class="nav-link" data-scroll-target="#estrutura-for"><span class="header-section-number">3.1</span> 3.1. Estrutura <code>for</code></a>
+  <ul class="collapse">
+  <li><a href="#exemplo-1-contar-indivíduos-em-parcelas" id="toc-exemplo-1-contar-indivíduos-em-parcelas" class="nav-link" data-scroll-target="#exemplo-1-contar-indivíduos-em-parcelas"><span class="header-section-number">3.1.1</span> Exemplo 1: contar indivíduos em parcelas</a></li>
+  <li><a href="#exemplo-2-calcular-o-total-de-indivíduos" id="toc-exemplo-2-calcular-o-total-de-indivíduos" class="nav-link" data-scroll-target="#exemplo-2-calcular-o-total-de-indivíduos"><span class="header-section-number">3.1.2</span> Exemplo 2: calcular o total de indivíduos</a></li>
+  </ul></li>
+  <li><a href="#estrutura-while" id="toc-estrutura-while" class="nav-link" data-scroll-target="#estrutura-while"><span class="header-section-number">3.2</span> 3.2. Estrutura <code>while</code></a>
+  <ul class="collapse">
+  <li><a href="#exemplo-acumular-abundâncias-até-atingir-um-limite" id="toc-exemplo-acumular-abundâncias-até-atingir-um-limite" class="nav-link" data-scroll-target="#exemplo-acumular-abundâncias-até-atingir-um-limite"><span class="header-section-number">3.2.1</span> Exemplo: acumular abundâncias até atingir um limite</a></li>
+  </ul></li>
+  <li><a href="#estrutura-repeat" id="toc-estrutura-repeat" class="nav-link" data-scroll-target="#estrutura-repeat"><span class="header-section-number">3.3</span> 3.3. Estrutura <code>repeat</code></a>
+  <ul class="collapse">
+  <li><a href="#exemplo-acumular-abundâncias" id="toc-exemplo-acumular-abundâncias" class="nav-link" data-scroll-target="#exemplo-acumular-abundâncias"><span class="header-section-number">3.3.1</span> Exemplo: acumular abundâncias</a></li>
+  </ul></li>
+  <li><a href="#fluxograma-de-uma-estrutura-de-repetição" id="toc-fluxograma-de-uma-estrutura-de-repetição" class="nav-link" data-scroll-target="#fluxograma-de-uma-estrutura-de-repetição"><span class="header-section-number">3.4</span> Fluxograma de uma estrutura de repetição</a></li>
+  </ul></li>
+  <li><a href="#comparação-entre-as-estruturas" id="toc-comparação-entre-as-estruturas" class="nav-link" data-scroll-target="#comparação-entre-as-estruturas"><span class="header-section-number">4</span> Comparação entre as estruturas</a></li>
+  <li><a href="#slides-da-aula" id="toc-slides-da-aula" class="nav-link" data-scroll-target="#slides-da-aula"><span class="header-section-number">5</span> Slides da aula</a></li>
   </ul>
 </nav>
     </div>
@@ -439,15 +487,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_/index.html">Aula 2</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_/index.html">Aula 2 - Estruturas de programação</a></li></ol></nav>
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">Aula 2</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<div class="quarto-title-block"><div><h1 class="title">Aula 2 - estruturas primitivas de programação</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel Nakamura </p>
+          </div>
+  </div>
     
   
     
@@ -458,21 +512,471 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<p>Nesta seção você encontrará uma breve explicação para aquilo que chamamos de <strong>estruturas de programação</strong>. Segundo Bohm e Jacopini (1996) essas estruturas permitem a criação de qualquer algoritmo possível de ser implementado em um computador. Portanto, essa seção tem grande importância para todos os conteúdos que veremos posteriormente, bem como para a criação dos algoritmos que iremos criar daqui em diante. A partir daqui começaremos a utilizar o R como a linguagem para expressar os comandos desejados.</p>
+<section id="estruturas-sequenciais" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Estruturas sequenciais</h1>
+<p>As <strong>estruturas sequenciais</strong> são aquelas em que as instruções são executadas uma após a outra, na ordem em que aparecem no algoritmo, de maneira imperativa (sem nenhum desvio). Cada instrução é executada antes de a próxima começar.</p>
+<p>Esse tipo de estrutura é utilizado quando um problema pode ser resolvido por uma sequência definida de operações, sem a necessidade de tomar decisões ou repetir instruções.</p>
+<section id="exemplo-1-calcular-a-densidade-populacional" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="exemplo-1-calcular-a-densidade-populacional"><span class="header-section-number">1.1</span> Exemplo 1: calcular a densidade populacional</h2>
+<p>Imagine que queremos calcular a densidade de uma população de animais em uma determinada área.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Número de indivíduos observados</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>individuos <span class="ot">&lt;-</span> <span class="dv">150</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Área amostrada em hectares</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>area <span class="ot">&lt;-</span> <span class="dv">30</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Calcular a densidade populacional</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>densidade <span class="ot">&lt;-</span> individuos <span class="sc">/</span> area</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Exibir o resultado</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>densidade</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 5</code></pre>
 </div>
-<div class="callout-title-container flex-fill">
-Note
+</div>
+<p>Nesse exemplo, as instruções são executadas na seguinte ordem:</p>
+<ol type="1">
+<li>Armazenar o número de indivíduos.</li>
+<li>Armazenar a área amostrada.</li>
+<li>Dividir o número de indivíduos pela área.</li>
+<li>Exibir o resultado.</li>
+</ol>
+<p>A densidade populacional calculada é de 5 indivíduos por hectare.</p>
+</section>
+<section id="exemplo-2-calcular-a-média-de-abundância" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="exemplo-2-calcular-a-média-de-abundância"><span class="header-section-number">1.2</span> Exemplo 2: calcular a média de abundância</h2>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Abundância de indivíduos em três parcelas</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>parcela_1 <span class="ot">&lt;-</span> <span class="dv">12</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>parcela_2 <span class="ot">&lt;-</span> <span class="dv">18</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>parcela_3 <span class="ot">&lt;-</span> <span class="dv">15</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Calcular a média</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>media <span class="ot">&lt;-</span> (parcela_1 <span class="sc">+</span> parcela_2 <span class="sc">+</span> parcela_3) <span class="sc">/</span> <span class="dv">3</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Exibir o resultado</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>media</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 15</code></pre>
 </div>
 </div>
-<div class="callout-body-container callout-body">
-<p>Em construção…</p>
+<p>As operações são realizadas sequencialmente, sem que o programa precise escolher entre alternativas.</p>
+</section>
+<section id="fluxograma-de-uma-estrutura-sequencial" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="fluxograma-de-uma-estrutura-sequencial"><span class="header-section-number">1.3</span> Fluxograma de uma estrutura sequencial</h2>
+<p>Uma estrutura sequincial pode ser representada pelo seguinte fluxograma geral:</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+    A([Início]) --&gt; B[/Ler os dados/]
+    B --&gt; C[Realizar os cálculos]
+    C --&gt; D[/Exibir o resultado/]
+    D --&gt; E([Fim])
+</pre>
+</div>
+<p></p></figure><p></p>
 </div>
 </div>
-<section id="slides-da-aula" class="level2">
-<h2 class="anchored" data-anchor-id="slides-da-aula">Slides da aula</h2>
+</div>
+</section>
+</section>
+<section id="estruturas-de-decisão" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Estruturas de decisão</h1>
+<p>As <strong>estruturas de decisão</strong> permitem que um algoritmo escolha quais instruções executar de acordo com uma <strong>condição</strong>. Em R, as principais estruturas de decisão são <code>if</code>, <code>if...else</code> e <code>if...else if...else</code>.</p>
+<p>As condições normalmente utilizam operadores relacionais e lógicos, que produzem resultados <code>TRUE</code> ou <code>FALSE</code>. Caso não se lembre do que são e quais são os principais operadores relacionais e lógicos em R volte para <a href="https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula1_/#operadores-relacionais">esta seção</a>.</p>
+<section id="estrutura-if" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="estrutura-if"><span class="header-section-number">2.1</span> Estrutura <code>if</code></h2>
+<p>A estrutura <code>if</code> executa um bloco de código somente quando determinada condição é verdadeira.</p>
+<p>Sintaxe:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (condicao) {</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções executadas se a condição for TRUE</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<section id="exemplo-verificar-uma-abundância" class="level3" data-number="2.1.1">
+<h3 data-number="2.1.1" class="anchored" data-anchor-id="exemplo-verificar-uma-abundância"><span class="header-section-number">2.1.1</span> Exemplo: verificar uma abundância</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>abundancia <span class="ot">&lt;-</span> <span class="dv">25</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (abundancia <span class="sc">&gt;</span> <span class="dv">20</span>) {</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Abundância elevada"</span>)</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "Abundância elevada"</code></pre>
+</div>
+</div>
+<p>Como a abundância é maior que 20 (TRUE), a mensagem será exibida. Caso contrário (FALSE), <strong>nenhuma instrução dentro do bloco será executada</strong>.</p>
+</section>
+</section>
+<section id="estrutura-if...else" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="estrutura-if...else"><span class="header-section-number">2.2</span> 2.2. Estrutura <code>if...else</code></h2>
+<p>A estrutura <code>if...else</code> permite escolher entre dois caminhos: um quando a condição é verdadeira e outro quando ela é falsa.</p>
+<p>Sintaxe:</p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (condicao) {</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções se TRUE</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções se FALSE</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<section id="exemplo-classificar-uma-espécie" class="level3" data-number="2.2.1">
+<h3 data-number="2.2.1" class="anchored" data-anchor-id="exemplo-classificar-uma-espécie"><span class="header-section-number">2.2.1</span> Exemplo: classificar uma espécie</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>individuos <span class="ot">&lt;-</span> <span class="dv">8</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (individuos <span class="sc">&gt;=</span> <span class="dv">10</span>) {</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Espécie abundante"</span>)</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Espécie pouco abundante"</span>)</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "Espécie pouco abundante"</code></pre>
+</div>
+</div>
+<p>Como o número de indivíduos é menor que 10, o programa exibirá <code>"Espécie pouco abundante"</code>.</p>
+</section>
+</section>
+<section id="estrutura-if...else-if...else" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="estrutura-if...else-if...else"><span class="header-section-number">2.3</span> Estrutura <code>if...else if...else</code></h2>
+<p>Quando existem mais de duas possibilidades, podemos utilizar <code>else if</code> para avaliar condições adicionais.</p>
+<section id="exemplo-classificar-a-riqueza-de-espécies" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="exemplo-classificar-a-riqueza-de-espécies"><span class="header-section-number">2.3.1</span> Exemplo: classificar a riqueza de espécies</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>riqueza <span class="ot">&lt;-</span> <span class="dv">12</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (riqueza <span class="sc">&lt;</span> <span class="dv">5</span>) {</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Riqueza baixa"</span>)</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> <span class="cf">if</span> (riqueza <span class="sc">&lt;</span> <span class="dv">15</span>) {</span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Riqueza intermediária"</span>)</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Riqueza elevada"</span>)</span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "Riqueza intermediária"</code></pre>
+</div>
+</div>
+<p>Nesse exemplo:</p>
+<ul>
+<li>Riqueza menor que 5: baixa.</li>
+<li>Riqueza maior ou igual a 5 e menor que 15: intermediária.</li>
+<li>Riqueza maior ou igual a 15: elevada.</li>
+</ul>
+<p>O programa verifica as condições na ordem em que foram escritas e executa somente o primeiro bloco cuja condição seja verdadeira.</p>
+</section>
+</section>
+<section id="fluxograma-de-uma-estrutura-de-decisão" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="fluxograma-de-uma-estrutura-de-decisão"><span class="header-section-number">2.4</span> Fluxograma de uma estrutura de decisão</h2>
+<p>As estruturas de decisão podem ser representadas da seguinte forma, em um fluxograma. Lembre-se que para resolver a <a href="https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/lista0/">lista 1</a> de exercícios vocês já utilizaram esse tipo de estrutura.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+    A([Início]) --&gt; B[/Ler a abundância/]
+    B --&gt; C{Abundância maior que 20?}
+    C --&gt;|Sim| D[/Exibir "Elevada"/]
+    C --&gt;|Não| E[/Exibir "Baixa ou igual a 20"/]
+    D --&gt; F([Fim])
+    E --&gt; F
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="operadores-utilizados-nas-condições" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="operadores-utilizados-nas-condições"><span class="header-section-number">2.5</span> Operadores utilizados nas condições</h2>
+<p>Os operadores relacionais e lógicos permitem construir condições mais elaboradas.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Operador em R</th>
+<th style="text-align: left;">Significado</th>
+<th style="text-align: left;">Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>&gt;</code></td>
+<td style="text-align: left;">Maior que</td>
+<td style="text-align: left;"><code>x &gt; 10</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>&lt;</code></td>
+<td style="text-align: left;">Menor que</td>
+<td style="text-align: left;"><code>x &lt; 10</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>&gt;=</code></td>
+<td style="text-align: left;">Maior ou igual a</td>
+<td style="text-align: left;"><code>x &gt;= 10</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>&lt;=</code></td>
+<td style="text-align: left;">Menor ou igual a</td>
+<td style="text-align: left;"><code>x &lt;= 10</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>==</code></td>
+<td style="text-align: left;">Igual a</td>
+<td style="text-align: left;"><code>x == 10</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>!=</code></td>
+<td style="text-align: left;">Diferente de</td>
+<td style="text-align: left;"><code>x != 10</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>&amp;</code></td>
+<td style="text-align: left;">E lógico, elemento a elemento</td>
+<td style="text-align: left;"><code>x &gt; 5 &amp; x &lt; 20</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>|</code></td>
+<td style="text-align: left;">OU lógico, elemento a elemento</td>
+<td style="text-align: left;"><code>x &lt; 5 | x &gt; 20</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>!</code></td>
+<td style="text-align: left;">Negação lógica</td>
+<td style="text-align: left;"><code>!(x &gt; 10)</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>&amp;&amp;</code></td>
+<td style="text-align: left;">E lógico, considerando o primeiro elemento</td>
+<td style="text-align: left;"><code>x &gt; 5 &amp;&amp; y &lt; 20</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>||</code></td>
+<td style="text-align: left;">OU lógico, considerando o primeiro elemento</td>
+<td style="text-align: left;"><code>x &lt; 5 || y &gt; 20</code></td>
+</tr>
+</tbody>
+</table>
+<section id="exemplo-combinar-condições" class="level3" data-number="2.5.1">
+<h3 data-number="2.5.1" class="anchored" data-anchor-id="exemplo-combinar-condições"><span class="header-section-number">2.5.1</span> Exemplo: combinar condições</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>temperatura <span class="ot">&lt;-</span> <span class="dv">25</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>umidade <span class="ot">&lt;-</span> <span class="dv">70</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (temperatura <span class="sc">&gt;</span> <span class="dv">20</span> <span class="sc">&amp;&amp;</span> umidade <span class="sc">&gt;</span> <span class="dv">60</span>) {</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Condições favoráveis"</span>)</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Condições não atendem aos critérios"</span>)</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "Condições favoráveis"</code></pre>
+</div>
+</div>
+<p>O programa exibirá <code>"Condições favoráveis"</code> somente se as duas condições forem verdadeiras.</p>
+<p><strong>Atenção:</strong> em R, <code>&amp;</code> e <code>|</code> são usados frequentemente para avaliar vetores elemento a elemento. Já <code>&amp;&amp;</code> e <code>||</code> são apropriados para condições de decisão que precisam avaliar apenas o primeiro elemento lógico.</p>
+</section>
+</section>
+</section>
+<section id="estruturas-de-repetição" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Estruturas de repetição</h1>
+<p>As <strong>estruturas de repetição</strong> permitem executar um conjunto de instruções várias vezes, evitando a necessidade de escrever o mesmo código repetidamente.</p>
+<p>Em R, as principais estruturas de repetição são <code>for</code>, <code>while</code> e <code>repeat</code>.</p>
+<section id="estrutura-for" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="estrutura-for"><span class="header-section-number">3.1</span> 3.1. Estrutura <code>for</code></h2>
+<p>A estrutura <code>for</code> é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.</p>
+<p>Sintaxe:</p>
+<div class="sourceCode" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (variavel <span class="cf">in</span> sequencia) {</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções que serão repetidas</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>A cada repetição, a <strong>variável</strong> assume o próximo valor da <strong>sequência</strong>.</p>
+<section id="exemplo-1-contar-indivíduos-em-parcelas" class="level3" data-number="3.1.1">
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="exemplo-1-contar-indivíduos-em-parcelas"><span class="header-section-number">3.1.1</span> Exemplo 1: contar indivíduos em parcelas</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(abundancias)) {</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(abundancias[i])</span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 12
+[1] 8
+[1] 25
+[1] 17
+[1] 10</code></pre>
+</div>
+</div>
+<p>O programa exibirá a abundância de cada parcela, uma de cada vez.</p>
+<p>Nesse exemplo:</p>
+<ul>
+<li><code>abundancias</code> é um vetor com os dados.</li>
+<li><code>i</code> indica a posição do elemento que será acessado.</li>
+<li><code>abundancias[i]</code> retorna o valor armazenado naquela posição.</li>
+</ul>
+<p>Esse mesmo código pode ser escrito da seguinte maneira:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> abundancias) {</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(i)</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 12
+[1] 8
+[1] 25
+[1] 17
+[1] 10</code></pre>
+</div>
+</div>
+<p>Nesse caso o índice i assume cada valor contido no vetor abundância. Diferentemente do exemplo anterior, aqui ele indica diretamente o valor, e não a posição.</p>
+</section>
+<section id="exemplo-2-calcular-o-total-de-indivíduos" class="level3" data-number="3.1.2">
+<h3 data-number="3.1.2" class="anchored" data-anchor-id="exemplo-2-calcular-o-total-de-indivíduos"><span class="header-section-number">3.1.2</span> Exemplo 2: calcular o total de indivíduos</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>total <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(abundancias)) {</span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>  total <span class="ot">&lt;-</span> total <span class="sc">+</span> abundancias[i]</span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>total</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 72</code></pre>
+</div>
+</div>
+<p>A cada repetição, o programa acrescenta a abundância da parcela atual ao total acumulado.</p>
+<p>O resultado final é 72 indivíduos.</p>
+</section>
+</section>
+<section id="estrutura-while" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="estrutura-while"><span class="header-section-number">3.2</span> 3.2. Estrutura <code>while</code></h2>
+<p>A estrutura <code>while</code> repete um bloco de instruções <strong>enquanto uma condição for verdadeira</strong>.</p>
+<p>Sintaxe:</p>
+<div class="sourceCode" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> (condicao) {</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções repetidas</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Antes de cada repetição, o programa verifica a condição. Se ela for falsa desde o início, nenhuma repetição será realizada.</p>
+<section id="exemplo-acumular-abundâncias-até-atingir-um-limite" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="exemplo-acumular-abundâncias-até-atingir-um-limite"><span class="header-section-number">3.2.1</span> Exemplo: acumular abundâncias até atingir um limite</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>total <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>i <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> (total <span class="sc">&lt;</span> <span class="dv">30</span> <span class="sc">&amp;&amp;</span> i <span class="sc">&lt;=</span> <span class="fu">length</span>(abundancias)) {</span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>  total <span class="ot">&lt;-</span> total <span class="sc">+</span> abundancias[i]</span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>  i <span class="ot">&lt;-</span> i <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(total)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 45</code></pre>
+</div>
+</div>
+<p>O programa soma as abundâncias na ordem do vetor até que o total alcance ou ultrapasse 30, ou até que todos os elementos tenham sido utilizados.</p>
+<p>Nesse exemplo, o resultado será 45, pois a soma passa de 30 ao incluir o terceiro elemento.</p>
+<p>Observe que a variável <code>i</code> é incrementada a cada repetição. Sem essa atualização, o programa poderia continuar indefinidamente se a condição permanecesse verdadeira.</p>
+</section>
+</section>
+<section id="estrutura-repeat" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="estrutura-repeat"><span class="header-section-number">3.3</span> 3.3. Estrutura <code>repeat</code></h2>
+<p>A estrutura <code>repeat</code> executa um bloco de instruções repetidamente até que um comando <code>break</code> interrompa o processo.</p>
+<p>Sintaxe:</p>
+<div class="sourceCode" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="cf">repeat</span> {</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções repetidas</span></span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (condicao_de_parada) {</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">break</span></span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Diferentemente de <code>while</code>, a estrutura <code>repeat</code> não possui uma condição de entrada. Por isso, é importante definir uma condição de parada dentro do bloco.</p>
+<section id="exemplo-acumular-abundâncias" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="exemplo-acumular-abundâncias"><span class="header-section-number">3.3.1</span> Exemplo: acumular abundâncias</h3>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>total <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>i <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a><span class="cf">repeat</span> {</span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>  total <span class="ot">&lt;-</span> total <span class="sc">+</span> abundancias[i]</span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>  i <span class="ot">&lt;-</span> i <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (total <span class="sc">&gt;=</span> <span class="dv">30</span> <span class="sc">||</span> i <span class="sc">&gt;</span> <span class="fu">length</span>(abundancias)) {</span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">break</span></span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb26-13"><a href="#cb26-13" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb26-14"><a href="#cb26-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-15"><a href="#cb26-15" aria-hidden="true" tabindex="-1"></a>total</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 45</code></pre>
+</div>
+</div>
+<p>Nesse exemplo, o programa acumula os valores até atingir pelo menos 30 indivíduos ou até percorrer todo o vetor.</p>
+<p>O resultado será 45.</p>
+<p>O comando <code>break</code> interrompe imediatamente a repetição quando a condição de parada é satisfeita.</p>
+</section>
+</section>
+<section id="fluxograma-de-uma-estrutura-de-repetição" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="fluxograma-de-uma-estrutura-de-repetição"><span class="header-section-number">3.4</span> Fluxograma de uma estrutura de repetição</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+    A([Início]) --&gt; B[Definir total = 0 e i = 1]
+    B --&gt; C{i menor ou igual ao número de elementos?}
+    C --&gt;|Sim| D[Adicionar o elemento ao total]
+    D --&gt; E[Incrementar i]
+    E --&gt; C
+    C --&gt;|Não| F[/Exibir o total/]
+    F --&gt; G([Fim])
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="comparação-entre-as-estruturas" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Comparação entre as estruturas</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Estrutura</th>
+<th style="text-align: left;">Objetivo</th>
+<th style="text-align: left;">Quando utilizar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Sequencial</td>
+<td style="text-align: left;">Executar instruções em uma ordem definida</td>
+<td style="text-align: left;">Quando todas as operações devem ser executadas em sequência</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>if</code></td>
+<td style="text-align: left;">Execut</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="slides-da-aula" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Slides da aula</h1>
 <p>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</p>
 <p><a href="../../aulas/aula2_/slides.html">Tela cheia 📺</a></p>
 <!-- ```{=html} -->
@@ -948,31 +1452,398 @@ Note
     }
   });
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Aula 2"</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    code-copy: true</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    code-tools:</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">      source: true</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">      toggle: true </span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="an">filters:</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">  - shinylive</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>Em construção...</span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="fu">## Slides da aula</span></span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Tela cheia 📺</span><span class="co">](slides.qmd)</span></span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ```{=html} --&gt;</span></span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- &lt;iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"&gt;&lt;/iframe&gt; --&gt;</span></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ``` --&gt;</span></span></code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb28" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Aula 2 - estruturas primitivas de programação"</span></span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> Gabriel Nakamura</span></span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a><span class="co">    code-copy: true</span></span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a><span class="co">    code-tools:</span></span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a><span class="co">      source: true</span></span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a><span class="co">      toggle: true </span></span>
+<span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a><span class="an">filters:</span></span>
+<span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a><span class="co">  - shinylive</span></span>
+<span id="cb28-12"><a href="#cb28-12" aria-hidden="true" tabindex="-1"></a><span class="an">number-sections:</span><span class="co"> true</span></span>
+<span id="cb28-13"><a href="#cb28-13" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb28-14"><a href="#cb28-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-15"><a href="#cb28-15" aria-hidden="true" tabindex="-1"></a>Nesta seção você encontrará uma breve explicação para aquilo que chamamos de **estruturas de programação**. Segundo Bohm e Jacopini (1996) essas estruturas permitem a criação de qualquer algoritmo possível de ser implementado em um computador. Portanto, essa seção tem grande importância para todos os conteúdos que veremos posteriormente, bem como para a criação dos algoritmos que iremos criar daqui em diante. A partir daqui começaremos a utilizar o R como a linguagem para expressar os comandos desejados.</span>
+<span id="cb28-16"><a href="#cb28-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-17"><a href="#cb28-17" aria-hidden="true" tabindex="-1"></a><span class="fu"># Estruturas sequenciais</span></span>
+<span id="cb28-18"><a href="#cb28-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-19"><a href="#cb28-19" aria-hidden="true" tabindex="-1"></a>As **estruturas sequenciais** são aquelas em que as instruções são executadas uma após a outra, na ordem em que aparecem no algoritmo, de maneira imperativa (sem nenhum desvio). Cada instrução é executada antes de a próxima começar.</span>
+<span id="cb28-20"><a href="#cb28-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-21"><a href="#cb28-21" aria-hidden="true" tabindex="-1"></a>Esse tipo de estrutura é utilizado quando um problema pode ser resolvido por uma sequência definida de operações, sem a necessidade de tomar decisões ou repetir instruções.</span>
+<span id="cb28-22"><a href="#cb28-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-23"><a href="#cb28-23" aria-hidden="true" tabindex="-1"></a><span class="fu">## Exemplo 1: calcular a densidade populacional</span></span>
+<span id="cb28-24"><a href="#cb28-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-25"><a href="#cb28-25" aria-hidden="true" tabindex="-1"></a>Imagine que queremos calcular a densidade de uma população de animais em uma determinada área.</span>
+<span id="cb28-26"><a href="#cb28-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-29"><a href="#cb28-29" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-30"><a href="#cb28-30" aria-hidden="true" tabindex="-1"></a><span class="co"># Número de indivíduos observados</span></span>
+<span id="cb28-31"><a href="#cb28-31" aria-hidden="true" tabindex="-1"></a>individuos <span class="ot">&lt;-</span> <span class="dv">150</span></span>
+<span id="cb28-32"><a href="#cb28-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-33"><a href="#cb28-33" aria-hidden="true" tabindex="-1"></a><span class="co"># Área amostrada em hectares</span></span>
+<span id="cb28-34"><a href="#cb28-34" aria-hidden="true" tabindex="-1"></a>area <span class="ot">&lt;-</span> <span class="dv">30</span></span>
+<span id="cb28-35"><a href="#cb28-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-36"><a href="#cb28-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Calcular a densidade populacional</span></span>
+<span id="cb28-37"><a href="#cb28-37" aria-hidden="true" tabindex="-1"></a>densidade <span class="ot">&lt;-</span> individuos <span class="sc">/</span> area</span>
+<span id="cb28-38"><a href="#cb28-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-39"><a href="#cb28-39" aria-hidden="true" tabindex="-1"></a><span class="co"># Exibir o resultado</span></span>
+<span id="cb28-40"><a href="#cb28-40" aria-hidden="true" tabindex="-1"></a>densidade</span>
+<span id="cb28-41"><a href="#cb28-41" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-42"><a href="#cb28-42" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-43"><a href="#cb28-43" aria-hidden="true" tabindex="-1"></a>Nesse exemplo, as instruções são executadas na seguinte ordem:</span>
+<span id="cb28-44"><a href="#cb28-44" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-45"><a href="#cb28-45" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Armazenar o número de indivíduos.</span>
+<span id="cb28-46"><a href="#cb28-46" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>Armazenar a área amostrada.</span>
+<span id="cb28-47"><a href="#cb28-47" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>Dividir o número de indivíduos pela área.</span>
+<span id="cb28-48"><a href="#cb28-48" aria-hidden="true" tabindex="-1"></a><span class="ss">4. </span>Exibir o resultado.</span>
+<span id="cb28-49"><a href="#cb28-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-50"><a href="#cb28-50" aria-hidden="true" tabindex="-1"></a>A densidade populacional calculada é de 5 indivíduos por hectare.</span>
+<span id="cb28-51"><a href="#cb28-51" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-52"><a href="#cb28-52" aria-hidden="true" tabindex="-1"></a><span class="fu">## Exemplo 2: calcular a média de abundância</span></span>
+<span id="cb28-53"><a href="#cb28-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-56"><a href="#cb28-56" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-57"><a href="#cb28-57" aria-hidden="true" tabindex="-1"></a><span class="co"># Abundância de indivíduos em três parcelas</span></span>
+<span id="cb28-58"><a href="#cb28-58" aria-hidden="true" tabindex="-1"></a>parcela_1 <span class="ot">&lt;-</span> <span class="dv">12</span></span>
+<span id="cb28-59"><a href="#cb28-59" aria-hidden="true" tabindex="-1"></a>parcela_2 <span class="ot">&lt;-</span> <span class="dv">18</span></span>
+<span id="cb28-60"><a href="#cb28-60" aria-hidden="true" tabindex="-1"></a>parcela_3 <span class="ot">&lt;-</span> <span class="dv">15</span></span>
+<span id="cb28-61"><a href="#cb28-61" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-62"><a href="#cb28-62" aria-hidden="true" tabindex="-1"></a><span class="co"># Calcular a média</span></span>
+<span id="cb28-63"><a href="#cb28-63" aria-hidden="true" tabindex="-1"></a>media <span class="ot">&lt;-</span> (parcela_1 <span class="sc">+</span> parcela_2 <span class="sc">+</span> parcela_3) <span class="sc">/</span> <span class="dv">3</span></span>
+<span id="cb28-64"><a href="#cb28-64" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-65"><a href="#cb28-65" aria-hidden="true" tabindex="-1"></a><span class="co"># Exibir o resultado</span></span>
+<span id="cb28-66"><a href="#cb28-66" aria-hidden="true" tabindex="-1"></a>media</span>
+<span id="cb28-67"><a href="#cb28-67" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-68"><a href="#cb28-68" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-69"><a href="#cb28-69" aria-hidden="true" tabindex="-1"></a>As operações são realizadas sequencialmente, sem que o programa precise escolher entre alternativas.</span>
+<span id="cb28-70"><a href="#cb28-70" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-71"><a href="#cb28-71" aria-hidden="true" tabindex="-1"></a><span class="fu">## Fluxograma de uma estrutura sequencial</span></span>
+<span id="cb28-72"><a href="#cb28-72" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-73"><a href="#cb28-73" aria-hidden="true" tabindex="-1"></a>Uma estrutura sequincial pode ser representada pelo seguinte fluxograma geral:</span>
+<span id="cb28-74"><a href="#cb28-74" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-77"><a href="#cb28-77" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
+<span id="cb28-78"><a href="#cb28-78" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb28-79"><a href="#cb28-79" aria-hidden="true" tabindex="-1"></a>    A([Início]) --&gt; B[<span class="ot">/Ler os dados/</span>]</span>
+<span id="cb28-80"><a href="#cb28-80" aria-hidden="true" tabindex="-1"></a>    B --&gt; C[Realizar os cálculos]</span>
+<span id="cb28-81"><a href="#cb28-81" aria-hidden="true" tabindex="-1"></a>    C --&gt; D[<span class="ot">/Exibir o resultado/</span>]</span>
+<span id="cb28-82"><a href="#cb28-82" aria-hidden="true" tabindex="-1"></a>    D --&gt; E([Fim])</span>
+<span id="cb28-83"><a href="#cb28-83" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-84"><a href="#cb28-84" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-85"><a href="#cb28-85" aria-hidden="true" tabindex="-1"></a><span class="fu"># Estruturas de decisão</span></span>
+<span id="cb28-86"><a href="#cb28-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-87"><a href="#cb28-87" aria-hidden="true" tabindex="-1"></a>As **estruturas de decisão** permitem que um algoritmo escolha quais instruções executar de acordo com uma **condição**. Em R, as principais estruturas de decisão são <span class="in">`if`</span>, <span class="in">`if...else`</span> e <span class="in">`if...else if...else`</span>. </span>
+<span id="cb28-88"><a href="#cb28-88" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-89"><a href="#cb28-89" aria-hidden="true" tabindex="-1"></a>As condições normalmente utilizam operadores relacionais e lógicos, que produzem resultados <span class="in">`TRUE`</span> ou <span class="in">`FALSE`</span>. Caso não se lembre do que são e quais são os principais operadores relacionais e lógicos em R volte para <span class="co">[</span><span class="ot">esta seção</span><span class="co">](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula1_/#operadores-relacionais)</span>.</span>
+<span id="cb28-90"><a href="#cb28-90" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-91"><a href="#cb28-91" aria-hidden="true" tabindex="-1"></a><span class="fu">## Estrutura `if`</span></span>
+<span id="cb28-92"><a href="#cb28-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-93"><a href="#cb28-93" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`if`</span> executa um bloco de código somente quando determinada condição é verdadeira.</span>
+<span id="cb28-94"><a href="#cb28-94" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-95"><a href="#cb28-95" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
+<span id="cb28-96"><a href="#cb28-96" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-97"><a href="#cb28-97" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-98"><a href="#cb28-98" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (condicao) {</span>
+<span id="cb28-99"><a href="#cb28-99" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções executadas se a condição for TRUE</span></span>
+<span id="cb28-100"><a href="#cb28-100" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-101"><a href="#cb28-101" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-102"><a href="#cb28-102" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-103"><a href="#cb28-103" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: verificar uma abundância</span></span>
+<span id="cb28-104"><a href="#cb28-104" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-107"><a href="#cb28-107" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-108"><a href="#cb28-108" aria-hidden="true" tabindex="-1"></a>abundancia <span class="ot">&lt;-</span> <span class="dv">25</span></span>
+<span id="cb28-109"><a href="#cb28-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-110"><a href="#cb28-110" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (abundancia <span class="sc">&gt;</span> <span class="dv">20</span>) {</span>
+<span id="cb28-111"><a href="#cb28-111" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Abundância elevada"</span>)</span>
+<span id="cb28-112"><a href="#cb28-112" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-113"><a href="#cb28-113" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-114"><a href="#cb28-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-115"><a href="#cb28-115" aria-hidden="true" tabindex="-1"></a>Como a abundância é maior que 20 (TRUE), a mensagem será exibida. Caso contrário (FALSE), **nenhuma instrução dentro do bloco será executada**.</span>
+<span id="cb28-116"><a href="#cb28-116" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-117"><a href="#cb28-117" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2.2. Estrutura `if...else`</span></span>
+<span id="cb28-118"><a href="#cb28-118" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-119"><a href="#cb28-119" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`if...else`</span> permite escolher entre dois caminhos: um quando a condição é verdadeira e outro quando ela é falsa.</span>
+<span id="cb28-120"><a href="#cb28-120" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-121"><a href="#cb28-121" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
+<span id="cb28-122"><a href="#cb28-122" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-123"><a href="#cb28-123" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-124"><a href="#cb28-124" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (condicao) {</span>
+<span id="cb28-125"><a href="#cb28-125" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções se TRUE</span></span>
+<span id="cb28-126"><a href="#cb28-126" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb28-127"><a href="#cb28-127" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções se FALSE</span></span>
+<span id="cb28-128"><a href="#cb28-128" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-129"><a href="#cb28-129" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-130"><a href="#cb28-130" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-131"><a href="#cb28-131" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: classificar uma espécie</span></span>
+<span id="cb28-132"><a href="#cb28-132" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-135"><a href="#cb28-135" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-136"><a href="#cb28-136" aria-hidden="true" tabindex="-1"></a>individuos <span class="ot">&lt;-</span> <span class="dv">8</span></span>
+<span id="cb28-137"><a href="#cb28-137" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-138"><a href="#cb28-138" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (individuos <span class="sc">&gt;=</span> <span class="dv">10</span>) {</span>
+<span id="cb28-139"><a href="#cb28-139" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Espécie abundante"</span>)</span>
+<span id="cb28-140"><a href="#cb28-140" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb28-141"><a href="#cb28-141" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Espécie pouco abundante"</span>)</span>
+<span id="cb28-142"><a href="#cb28-142" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-143"><a href="#cb28-143" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-144"><a href="#cb28-144" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-145"><a href="#cb28-145" aria-hidden="true" tabindex="-1"></a>Como o número de indivíduos é menor que 10, o programa exibirá <span class="in">`"Espécie pouco abundante"`</span>.</span>
+<span id="cb28-146"><a href="#cb28-146" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-147"><a href="#cb28-147" aria-hidden="true" tabindex="-1"></a><span class="fu">## Estrutura `if...else if...else`</span></span>
+<span id="cb28-148"><a href="#cb28-148" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-149"><a href="#cb28-149" aria-hidden="true" tabindex="-1"></a>Quando existem mais de duas possibilidades, podemos utilizar <span class="in">`else if`</span> para avaliar condições adicionais.</span>
+<span id="cb28-150"><a href="#cb28-150" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-151"><a href="#cb28-151" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: classificar a riqueza de espécies</span></span>
+<span id="cb28-152"><a href="#cb28-152" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-155"><a href="#cb28-155" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-156"><a href="#cb28-156" aria-hidden="true" tabindex="-1"></a>riqueza <span class="ot">&lt;-</span> <span class="dv">12</span></span>
+<span id="cb28-157"><a href="#cb28-157" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-158"><a href="#cb28-158" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (riqueza <span class="sc">&lt;</span> <span class="dv">5</span>) {</span>
+<span id="cb28-159"><a href="#cb28-159" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Riqueza baixa"</span>)</span>
+<span id="cb28-160"><a href="#cb28-160" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> <span class="cf">if</span> (riqueza <span class="sc">&lt;</span> <span class="dv">15</span>) {</span>
+<span id="cb28-161"><a href="#cb28-161" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Riqueza intermediária"</span>)</span>
+<span id="cb28-162"><a href="#cb28-162" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb28-163"><a href="#cb28-163" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Riqueza elevada"</span>)</span>
+<span id="cb28-164"><a href="#cb28-164" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-165"><a href="#cb28-165" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-166"><a href="#cb28-166" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-167"><a href="#cb28-167" aria-hidden="true" tabindex="-1"></a>Nesse exemplo:</span>
+<span id="cb28-168"><a href="#cb28-168" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-169"><a href="#cb28-169" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Riqueza menor que 5: baixa.</span>
+<span id="cb28-170"><a href="#cb28-170" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Riqueza maior ou igual a 5 e menor que 15: intermediária.</span>
+<span id="cb28-171"><a href="#cb28-171" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Riqueza maior ou igual a 15: elevada.</span>
+<span id="cb28-172"><a href="#cb28-172" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-173"><a href="#cb28-173" aria-hidden="true" tabindex="-1"></a>O programa verifica as condições na ordem em que foram escritas e executa somente o primeiro bloco cuja condição seja verdadeira.</span>
+<span id="cb28-174"><a href="#cb28-174" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-175"><a href="#cb28-175" aria-hidden="true" tabindex="-1"></a><span class="fu">## Fluxograma de uma estrutura de decisão</span></span>
+<span id="cb28-176"><a href="#cb28-176" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-177"><a href="#cb28-177" aria-hidden="true" tabindex="-1"></a>As estruturas de decisão podem ser representadas da seguinte forma, em um fluxograma. Lembre-se que para resolver a <span class="co">[</span><span class="ot">lista 1</span><span class="co">](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/lista0/)</span> de exercícios vocês já utilizaram esse tipo de estrutura.</span>
+<span id="cb28-178"><a href="#cb28-178" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-181"><a href="#cb28-181" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
+<span id="cb28-182"><a href="#cb28-182" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb28-183"><a href="#cb28-183" aria-hidden="true" tabindex="-1"></a>    A([Início]) --&gt; B[<span class="ot">/Ler a abundância/</span>]</span>
+<span id="cb28-184"><a href="#cb28-184" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{Abundância maior que <span class="dv">20</span>?}</span>
+<span id="cb28-185"><a href="#cb28-185" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[<span class="ot">/Exibir "Elevada"/</span>]</span>
+<span id="cb28-186"><a href="#cb28-186" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Não| E[<span class="ot">/Exibir "Baixa ou igual a 20"/</span>]</span>
+<span id="cb28-187"><a href="#cb28-187" aria-hidden="true" tabindex="-1"></a>    D --&gt; F([Fim])</span>
+<span id="cb28-188"><a href="#cb28-188" aria-hidden="true" tabindex="-1"></a>    E --&gt; F</span>
+<span id="cb28-189"><a href="#cb28-189" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-190"><a href="#cb28-190" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-191"><a href="#cb28-191" aria-hidden="true" tabindex="-1"></a><span class="fu">## Operadores utilizados nas condições</span></span>
+<span id="cb28-192"><a href="#cb28-192" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-193"><a href="#cb28-193" aria-hidden="true" tabindex="-1"></a>Os operadores relacionais e lógicos permitem construir condições mais elaboradas.</span>
+<span id="cb28-194"><a href="#cb28-194" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-195"><a href="#cb28-195" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Operador em R <span class="pp">|</span> Significado <span class="pp">|</span> Exemplo <span class="pp">|</span></span>
+<span id="cb28-196"><a href="#cb28-196" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span></span>
+<span id="cb28-197"><a href="#cb28-197" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&gt;`</span> <span class="pp">|</span> Maior que <span class="pp">|</span> <span class="in">`x &gt; 10`</span> <span class="pp">|</span></span>
+<span id="cb28-198"><a href="#cb28-198" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&lt;`</span> <span class="pp">|</span> Menor que <span class="pp">|</span> <span class="in">`x &lt; 10`</span> <span class="pp">|</span></span>
+<span id="cb28-199"><a href="#cb28-199" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&gt;=`</span> <span class="pp">|</span> Maior ou igual a <span class="pp">|</span> <span class="in">`x &gt;= 10`</span> <span class="pp">|</span></span>
+<span id="cb28-200"><a href="#cb28-200" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&lt;=`</span> <span class="pp">|</span> Menor ou igual a <span class="pp">|</span> <span class="in">`x &lt;= 10`</span> <span class="pp">|</span></span>
+<span id="cb28-201"><a href="#cb28-201" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`==`</span> <span class="pp">|</span> Igual a <span class="pp">|</span> <span class="in">`x == 10`</span> <span class="pp">|</span></span>
+<span id="cb28-202"><a href="#cb28-202" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`!=`</span> <span class="pp">|</span> Diferente de <span class="pp">|</span> <span class="in">`x != 10`</span> <span class="pp">|</span></span>
+<span id="cb28-203"><a href="#cb28-203" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&amp;`</span> <span class="pp">|</span> E lógico, elemento a elemento <span class="pp">|</span> <span class="in">`x &gt; 5 &amp; x &lt; 20`</span> <span class="pp">|</span></span>
+<span id="cb28-204"><a href="#cb28-204" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`|`</span> <span class="pp">|</span> OU lógico, elemento a elemento <span class="pp">|</span> <span class="in">`x &lt; 5 | x &gt; 20`</span> <span class="pp">|</span></span>
+<span id="cb28-205"><a href="#cb28-205" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`!`</span> <span class="pp">|</span> Negação lógica <span class="pp">|</span> <span class="in">`!(x &gt; 10)`</span> <span class="pp">|</span></span>
+<span id="cb28-206"><a href="#cb28-206" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&amp;&amp;`</span> <span class="pp">|</span> E lógico, considerando o primeiro elemento <span class="pp">|</span> <span class="in">`x &gt; 5 &amp;&amp; y &lt; 20`</span> <span class="pp">|</span></span>
+<span id="cb28-207"><a href="#cb28-207" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`||`</span> <span class="pp">|</span> OU lógico, considerando o primeiro elemento <span class="pp">|</span> <span class="in">`x &lt; 5 || y &gt; 20`</span> <span class="pp">|</span></span>
+<span id="cb28-208"><a href="#cb28-208" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-209"><a href="#cb28-209" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: combinar condições</span></span>
+<span id="cb28-210"><a href="#cb28-210" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-213"><a href="#cb28-213" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-214"><a href="#cb28-214" aria-hidden="true" tabindex="-1"></a>temperatura <span class="ot">&lt;-</span> <span class="dv">25</span></span>
+<span id="cb28-215"><a href="#cb28-215" aria-hidden="true" tabindex="-1"></a>umidade <span class="ot">&lt;-</span> <span class="dv">70</span></span>
+<span id="cb28-216"><a href="#cb28-216" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-217"><a href="#cb28-217" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (temperatura <span class="sc">&gt;</span> <span class="dv">20</span> <span class="sc">&amp;&amp;</span> umidade <span class="sc">&gt;</span> <span class="dv">60</span>) {</span>
+<span id="cb28-218"><a href="#cb28-218" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Condições favoráveis"</span>)</span>
+<span id="cb28-219"><a href="#cb28-219" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb28-220"><a href="#cb28-220" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="st">"Condições não atendem aos critérios"</span>)</span>
+<span id="cb28-221"><a href="#cb28-221" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-222"><a href="#cb28-222" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-223"><a href="#cb28-223" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-224"><a href="#cb28-224" aria-hidden="true" tabindex="-1"></a>O programa exibirá <span class="in">`"Condições favoráveis"`</span> somente se as duas condições forem verdadeiras.</span>
+<span id="cb28-225"><a href="#cb28-225" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-226"><a href="#cb28-226" aria-hidden="true" tabindex="-1"></a>**Atenção:** em R, <span class="in">`&amp;`</span> e <span class="in">`|`</span> são usados frequentemente para avaliar vetores elemento a elemento. Já <span class="in">`&amp;&amp;`</span> e <span class="in">`||`</span> são apropriados para condições de decisão que precisam avaliar apenas o primeiro elemento lógico.</span>
+<span id="cb28-227"><a href="#cb28-227" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-228"><a href="#cb28-228" aria-hidden="true" tabindex="-1"></a><span class="fu"># Estruturas de repetição</span></span>
+<span id="cb28-229"><a href="#cb28-229" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-230"><a href="#cb28-230" aria-hidden="true" tabindex="-1"></a>As **estruturas de repetição** permitem executar um conjunto de instruções várias vezes, evitando a necessidade de escrever o mesmo código repetidamente.</span>
+<span id="cb28-231"><a href="#cb28-231" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-232"><a href="#cb28-232" aria-hidden="true" tabindex="-1"></a>Em R, as principais estruturas de repetição são <span class="in">`for`</span>, <span class="in">`while`</span> e <span class="in">`repeat`</span>.</span>
+<span id="cb28-233"><a href="#cb28-233" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-234"><a href="#cb28-234" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3.1. Estrutura `for`</span></span>
+<span id="cb28-235"><a href="#cb28-235" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-236"><a href="#cb28-236" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`for`</span> é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.</span>
+<span id="cb28-237"><a href="#cb28-237" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-238"><a href="#cb28-238" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
+<span id="cb28-239"><a href="#cb28-239" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-240"><a href="#cb28-240" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-241"><a href="#cb28-241" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (variavel <span class="cf">in</span> sequencia) {</span>
+<span id="cb28-242"><a href="#cb28-242" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções que serão repetidas</span></span>
+<span id="cb28-243"><a href="#cb28-243" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-244"><a href="#cb28-244" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-245"><a href="#cb28-245" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-246"><a href="#cb28-246" aria-hidden="true" tabindex="-1"></a>A cada repetição, a **variável** assume o próximo valor da **sequência**.</span>
+<span id="cb28-247"><a href="#cb28-247" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-248"><a href="#cb28-248" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo 1: contar indivíduos em parcelas</span></span>
+<span id="cb28-249"><a href="#cb28-249" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-252"><a href="#cb28-252" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-253"><a href="#cb28-253" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb28-254"><a href="#cb28-254" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-255"><a href="#cb28-255" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(abundancias)) {</span>
+<span id="cb28-256"><a href="#cb28-256" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(abundancias[i])</span>
+<span id="cb28-257"><a href="#cb28-257" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-258"><a href="#cb28-258" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-259"><a href="#cb28-259" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-260"><a href="#cb28-260" aria-hidden="true" tabindex="-1"></a>O programa exibirá a abundância de cada parcela, uma de cada vez.</span>
+<span id="cb28-261"><a href="#cb28-261" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-262"><a href="#cb28-262" aria-hidden="true" tabindex="-1"></a>Nesse exemplo:</span>
+<span id="cb28-263"><a href="#cb28-263" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-264"><a href="#cb28-264" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="in">`abundancias`</span> é um vetor com os dados.</span>
+<span id="cb28-265"><a href="#cb28-265" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="in">`i`</span> indica a posição do elemento que será acessado.</span>
+<span id="cb28-266"><a href="#cb28-266" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="in">`abundancias[i]`</span> retorna o valor armazenado naquela posição.</span>
+<span id="cb28-267"><a href="#cb28-267" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-268"><a href="#cb28-268" aria-hidden="true" tabindex="-1"></a>Esse mesmo código pode ser escrito da seguinte maneira:</span>
+<span id="cb28-269"><a href="#cb28-269" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-272"><a href="#cb28-272" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-273"><a href="#cb28-273" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb28-274"><a href="#cb28-274" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-275"><a href="#cb28-275" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> abundancias) {</span>
+<span id="cb28-276"><a href="#cb28-276" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(i)</span>
+<span id="cb28-277"><a href="#cb28-277" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-278"><a href="#cb28-278" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-279"><a href="#cb28-279" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-280"><a href="#cb28-280" aria-hidden="true" tabindex="-1"></a>Nesse caso o índice i assume cada valor contido no vetor abundância. Diferentemente do exemplo anterior, aqui ele indica diretamente o valor, e não a posição.</span>
+<span id="cb28-281"><a href="#cb28-281" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-282"><a href="#cb28-282" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo 2: calcular o total de indivíduos</span></span>
+<span id="cb28-283"><a href="#cb28-283" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-286"><a href="#cb28-286" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-287"><a href="#cb28-287" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb28-288"><a href="#cb28-288" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-289"><a href="#cb28-289" aria-hidden="true" tabindex="-1"></a>total <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb28-290"><a href="#cb28-290" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-291"><a href="#cb28-291" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(abundancias)) {</span>
+<span id="cb28-292"><a href="#cb28-292" aria-hidden="true" tabindex="-1"></a>  total <span class="ot">&lt;-</span> total <span class="sc">+</span> abundancias[i]</span>
+<span id="cb28-293"><a href="#cb28-293" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-294"><a href="#cb28-294" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-295"><a href="#cb28-295" aria-hidden="true" tabindex="-1"></a>total</span>
+<span id="cb28-296"><a href="#cb28-296" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-297"><a href="#cb28-297" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-298"><a href="#cb28-298" aria-hidden="true" tabindex="-1"></a>A cada repetição, o programa acrescenta a abundância da parcela atual ao total acumulado.</span>
+<span id="cb28-299"><a href="#cb28-299" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-300"><a href="#cb28-300" aria-hidden="true" tabindex="-1"></a>O resultado final é 72 indivíduos.</span>
+<span id="cb28-301"><a href="#cb28-301" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-302"><a href="#cb28-302" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3.2. Estrutura `while`</span></span>
+<span id="cb28-303"><a href="#cb28-303" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-304"><a href="#cb28-304" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`while`</span> repete um bloco de instruções **enquanto uma condição for verdadeira**.</span>
+<span id="cb28-305"><a href="#cb28-305" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-306"><a href="#cb28-306" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
+<span id="cb28-307"><a href="#cb28-307" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-308"><a href="#cb28-308" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-309"><a href="#cb28-309" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> (condicao) {</span>
+<span id="cb28-310"><a href="#cb28-310" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções repetidas</span></span>
+<span id="cb28-311"><a href="#cb28-311" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-312"><a href="#cb28-312" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-313"><a href="#cb28-313" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-314"><a href="#cb28-314" aria-hidden="true" tabindex="-1"></a>Antes de cada repetição, o programa verifica a condição. Se ela for falsa desde o início, nenhuma repetição será realizada.</span>
+<span id="cb28-315"><a href="#cb28-315" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-316"><a href="#cb28-316" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: acumular abundâncias até atingir um limite</span></span>
+<span id="cb28-317"><a href="#cb28-317" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-320"><a href="#cb28-320" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-321"><a href="#cb28-321" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb28-322"><a href="#cb28-322" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-323"><a href="#cb28-323" aria-hidden="true" tabindex="-1"></a>total <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb28-324"><a href="#cb28-324" aria-hidden="true" tabindex="-1"></a>i <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb28-325"><a href="#cb28-325" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-326"><a href="#cb28-326" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> (total <span class="sc">&lt;</span> <span class="dv">30</span> <span class="sc">&amp;&amp;</span> i <span class="sc">&lt;=</span> <span class="fu">length</span>(abundancias)) {</span>
+<span id="cb28-327"><a href="#cb28-327" aria-hidden="true" tabindex="-1"></a>  total <span class="ot">&lt;-</span> total <span class="sc">+</span> abundancias[i]</span>
+<span id="cb28-328"><a href="#cb28-328" aria-hidden="true" tabindex="-1"></a>  i <span class="ot">&lt;-</span> i <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb28-329"><a href="#cb28-329" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-330"><a href="#cb28-330" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-331"><a href="#cb28-331" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(total)</span>
+<span id="cb28-332"><a href="#cb28-332" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-333"><a href="#cb28-333" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-334"><a href="#cb28-334" aria-hidden="true" tabindex="-1"></a>O programa soma as abundâncias na ordem do vetor até que o total alcance ou ultrapasse 30, ou até que todos os elementos tenham sido utilizados.</span>
+<span id="cb28-335"><a href="#cb28-335" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-336"><a href="#cb28-336" aria-hidden="true" tabindex="-1"></a>Nesse exemplo, o resultado será 45, pois a soma passa de 30 ao incluir o terceiro elemento.</span>
+<span id="cb28-337"><a href="#cb28-337" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-338"><a href="#cb28-338" aria-hidden="true" tabindex="-1"></a>Observe que a variável <span class="in">`i`</span> é incrementada a cada repetição. Sem essa atualização, o programa poderia continuar indefinidamente se a condição permanecesse verdadeira.</span>
+<span id="cb28-339"><a href="#cb28-339" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-340"><a href="#cb28-340" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3.3. Estrutura `repeat`</span></span>
+<span id="cb28-341"><a href="#cb28-341" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-342"><a href="#cb28-342" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`repeat`</span> executa um bloco de instruções repetidamente até que um comando <span class="in">`break`</span> interrompa o processo.</span>
+<span id="cb28-343"><a href="#cb28-343" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-344"><a href="#cb28-344" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
+<span id="cb28-345"><a href="#cb28-345" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-346"><a href="#cb28-346" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-347"><a href="#cb28-347" aria-hidden="true" tabindex="-1"></a><span class="cf">repeat</span> {</span>
+<span id="cb28-348"><a href="#cb28-348" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções repetidas</span></span>
+<span id="cb28-349"><a href="#cb28-349" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-350"><a href="#cb28-350" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (condicao_de_parada) {</span>
+<span id="cb28-351"><a href="#cb28-351" aria-hidden="true" tabindex="-1"></a>    <span class="cf">break</span></span>
+<span id="cb28-352"><a href="#cb28-352" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb28-353"><a href="#cb28-353" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-354"><a href="#cb28-354" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-355"><a href="#cb28-355" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-356"><a href="#cb28-356" aria-hidden="true" tabindex="-1"></a>Diferentemente de <span class="in">`while`</span>, a estrutura <span class="in">`repeat`</span> não possui uma condição de entrada. Por isso, é importante definir uma condição de parada dentro do bloco.</span>
+<span id="cb28-357"><a href="#cb28-357" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-358"><a href="#cb28-358" aria-hidden="true" tabindex="-1"></a><span class="fu">### Exemplo: acumular abundâncias</span></span>
+<span id="cb28-359"><a href="#cb28-359" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-362"><a href="#cb28-362" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb28-363"><a href="#cb28-363" aria-hidden="true" tabindex="-1"></a>abundancias <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">8</span>, <span class="dv">25</span>, <span class="dv">17</span>, <span class="dv">10</span>)</span>
+<span id="cb28-364"><a href="#cb28-364" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-365"><a href="#cb28-365" aria-hidden="true" tabindex="-1"></a>total <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb28-366"><a href="#cb28-366" aria-hidden="true" tabindex="-1"></a>i <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb28-367"><a href="#cb28-367" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-368"><a href="#cb28-368" aria-hidden="true" tabindex="-1"></a><span class="cf">repeat</span> {</span>
+<span id="cb28-369"><a href="#cb28-369" aria-hidden="true" tabindex="-1"></a>  total <span class="ot">&lt;-</span> total <span class="sc">+</span> abundancias[i]</span>
+<span id="cb28-370"><a href="#cb28-370" aria-hidden="true" tabindex="-1"></a>  i <span class="ot">&lt;-</span> i <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb28-371"><a href="#cb28-371" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-372"><a href="#cb28-372" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (total <span class="sc">&gt;=</span> <span class="dv">30</span> <span class="sc">||</span> i <span class="sc">&gt;</span> <span class="fu">length</span>(abundancias)) {</span>
+<span id="cb28-373"><a href="#cb28-373" aria-hidden="true" tabindex="-1"></a>    <span class="cf">break</span></span>
+<span id="cb28-374"><a href="#cb28-374" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb28-375"><a href="#cb28-375" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb28-376"><a href="#cb28-376" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-377"><a href="#cb28-377" aria-hidden="true" tabindex="-1"></a>total</span>
+<span id="cb28-378"><a href="#cb28-378" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-379"><a href="#cb28-379" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-380"><a href="#cb28-380" aria-hidden="true" tabindex="-1"></a>Nesse exemplo, o programa acumula os valores até atingir pelo menos 30 indivíduos ou até percorrer todo o vetor.</span>
+<span id="cb28-381"><a href="#cb28-381" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-382"><a href="#cb28-382" aria-hidden="true" tabindex="-1"></a>O resultado será 45.</span>
+<span id="cb28-383"><a href="#cb28-383" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-384"><a href="#cb28-384" aria-hidden="true" tabindex="-1"></a>O comando <span class="in">`break`</span> interrompe imediatamente a repetição quando a condição de parada é satisfeita.</span>
+<span id="cb28-385"><a href="#cb28-385" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-386"><a href="#cb28-386" aria-hidden="true" tabindex="-1"></a><span class="fu">## Fluxograma de uma estrutura de repetição</span></span>
+<span id="cb28-387"><a href="#cb28-387" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-390"><a href="#cb28-390" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
+<span id="cb28-391"><a href="#cb28-391" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb28-392"><a href="#cb28-392" aria-hidden="true" tabindex="-1"></a>    A([Início]) --&gt; B[Definir total = <span class="dv">0</span> e i = <span class="dv">1</span>]</span>
+<span id="cb28-393"><a href="#cb28-393" aria-hidden="true" tabindex="-1"></a>    B --&gt; C{i menor ou igual ao número de elementos?}</span>
+<span id="cb28-394"><a href="#cb28-394" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Sim| D[Adicionar o elemento ao total]</span>
+<span id="cb28-395"><a href="#cb28-395" aria-hidden="true" tabindex="-1"></a>    D --&gt; E[Incrementar i]</span>
+<span id="cb28-396"><a href="#cb28-396" aria-hidden="true" tabindex="-1"></a>    E --&gt; C</span>
+<span id="cb28-397"><a href="#cb28-397" aria-hidden="true" tabindex="-1"></a>    C --&gt;|Não| F[<span class="ot">/Exibir o total/</span>]</span>
+<span id="cb28-398"><a href="#cb28-398" aria-hidden="true" tabindex="-1"></a>    F --&gt; G([Fim])</span>
+<span id="cb28-399"><a href="#cb28-399" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb28-400"><a href="#cb28-400" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-401"><a href="#cb28-401" aria-hidden="true" tabindex="-1"></a><span class="fu"># Comparação entre as estruturas</span></span>
+<span id="cb28-402"><a href="#cb28-402" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-403"><a href="#cb28-403" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Estrutura <span class="pp">|</span> Objetivo <span class="pp">|</span> Quando utilizar <span class="pp">|</span></span>
+<span id="cb28-404"><a href="#cb28-404" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span></span>
+<span id="cb28-405"><a href="#cb28-405" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Sequencial <span class="pp">|</span> Executar instruções em uma ordem definida <span class="pp">|</span> Quando todas as operações devem ser executadas em sequência <span class="pp">|</span></span>
+<span id="cb28-406"><a href="#cb28-406" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`if`</span> <span class="pp">|</span> Execut</span>
+<span id="cb28-407"><a href="#cb28-407" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-408"><a href="#cb28-408" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-409"><a href="#cb28-409" aria-hidden="true" tabindex="-1"></a><span class="fu"># Slides da aula</span></span>
+<span id="cb28-410"><a href="#cb28-410" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-411"><a href="#cb28-411" aria-hidden="true" tabindex="-1"></a>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</span>
+<span id="cb28-412"><a href="#cb28-412" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-413"><a href="#cb28-413" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Tela cheia 📺</span><span class="co">](slides.qmd)</span></span>
+<span id="cb28-414"><a href="#cb28-414" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-415"><a href="#cb28-415" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ```{=html} --&gt;</span></span>
+<span id="cb28-416"><a href="#cb28-416" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-417"><a href="#cb28-417" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- &lt;iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"&gt;&lt;/iframe&gt; --&gt;</span></span>
+<span id="cb28-418"><a href="#cb28-418" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-419"><a href="#cb28-419" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ``` --&gt;</span></span>
+</code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">
