@@ -27,7 +27,7 @@ Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e 
 </div>
 ```
 
-::: {.callout-note icon=false}
+::: {.callout-note icon="false"}
 ## ⚠️ **Importante:**
 
 Você precisa estar conectado à sua conta do GitHub para aceitar a atividade. Após o aceite, o GitHub Classroom criará seu repositório individual.

@@ -633,7 +633,7 @@
     "href": "aulas/lista_estruturas_program/index.html",
     "title": "Lista de exercícios — estruturas de programação",
     "section": "",
-    "text": "O objetivo desta atividade é praticar a implementação de algoritmos em R, utilizando estruturas sequenciais e estruturas de repetição.\nA partir da lista anterior de exercícios resolvidos com fluxogramas, você deverá selecionar e resolver pelo menos seis exercícios, distribuídos entre as duas categorias:\nAs soluções deverão ser implementadas em R e acompanhadas de uma breve explicação da lógica utilizada."
+    "text": "Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e abrir um repositório no github para salvar as suas resoluções para os problemas desta lista.\nO objetivo desta atividade é praticar a implementação de algoritmos em R, utilizando estruturas sequenciais e estruturas de repetição.\nA partir da lista anterior de exercícios resolvidos com fluxogramas, você deverá selecionar e resolver pelo menos seis exercícios, distribuídos entre as duas categorias:\nAs soluções deverão ser implementadas em R e acompanhadas de uma breve explicação da lógica utilizada."
   },
   {
     "objectID": "aulas/lista_estruturas_program/index.html#parte-i-estruturas-sequenciais",
