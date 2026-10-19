@@ -1,0 +1,520 @@
+---
+title: "Resolução de exercícios — estruturas de programação"
+author: "Gabriel Nakamura"
+lang: pt-BR
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-copy: true
+---
+
+# Estruturas sequenciais
+
+As estruturas sequenciais executam instruções em uma ordem definida, sem decisões ou repetições. São utilizadas para ler dados, realizar cálculos e apresentar resultados.
+
+## Temperatura da água: leitura e cálculo
+
+```{r}
+temperatura <- 27
+
+# Exibir a temperatura registrada
+temperatura
+
+# Converter Celsius para Fahrenheit
+fahrenheit <- temperatura * 9 / 5 + 32
+
+fahrenheit
+```
+
+## 1.2. Contagem de indivíduos: cálculo do total
+
+```{r}
+# Número de peixes observados em cada parcela
+parcela_1 <- 12
+parcela_2 <- 15
+parcela_3 <- 8
+
+# Calcular o total
+total <- parcela_1 + parcela_2 + parcela_3
+
+print(total)
+```
+
+## 1.3. Identificação de uma espécie: calcular uma razão
+
+```{r}
+comprimento <- 12
+massa <- 35
+
+# Calcular a razão entre massa e comprimento
+razao <- massa / comprimento
+
+print(razao)
+```
+
+## 1.4. Número 3025: separar os algarismos
+
+Um número de quatro algarismos pode ser dividido em duas partes utilizando divisão inteira (`%/%`) e resto da divisão (`%%`).
+
+```{r}
+n <- 3025
+
+# Separar os dois primeiros e os dois últimos algarismos
+parte_esquerda <- n %/% 100
+parte_direita <- n %% 100
+
+# Calcular a soma das partes e seu quadrado
+soma <- parte_esquerda + parte_direita
+quadrado <- soma^2
+
+print(parte_esquerda)
+print(parte_direita)
+print(quadrado)
+```
+
+Resultado esperado: 30, 25 e 3025.
+
+# 2. Estruturas de decisão: `if` e `if...else`
+
+As estruturas de decisão permitem executar diferentes instruções de acordo com o resultado de uma condição.
+
+## 2.1. Temperatura da água
+
+Se a temperatura for maior que 25 °C, exibir um alerta. Caso contrário, informar que a temperatura está dentro do limite definido pelo exercício.
+
+```{r}
+temperatura <- 27
+
+if (temperatura > 25) {
+  print("Temperatura elevada")
+} else {
+  print("Temperatura dentro do limite")
+}
+```
+
+## 2.2. Contagem de indivíduos
+
+A meta é atingir pelo menos 20 peixes.
+
+```{r}
+peixes <- 22
+
+if (peixes >= 20) {
+  print("Meta atingida")
+} else {
+  print("Meta não atingida")
+}
+```
+
+## 2.3. Verificação de uma faixa de valores
+
+A temperatura deve estar entre 18 °C e 30 °C, incluindo os limites.
+
+```{r}
+temperatura <- 24
+
+if (temperatura >= 18 && temperatura <= 30) {
+  print("Dentro da faixa")
+} else {
+  print("Fora da faixa")
+}
+```
+
+O operador `&&` exige que as duas condições sejam verdadeiras.
+
+## 2.4. Identificação de uma espécie por características
+
+A amostra atende aos critérios quando o comprimento é maior que 10 e a massa é menor que 50.
+
+```{r}
+comprimento <- 12
+massa <- 35
+
+if (comprimento > 10 && massa < 50) {
+  print("Atende aos critérios")
+} else {
+  print("Não atende aos critérios")
+}
+```
+
+## 2.5. Alerta ambiental
+
+Um alerta será emitido quando a temperatura superar 30 °C ou o oxigênio dissolvido estiver abaixo de 3.
+
+```{r}
+temperatura <- 32
+oxigenio <- 5
+
+if (temperatura > 30 || oxigenio < 3) {
+  print("Alerta ambiental")
+} else {
+  print("Condições sem alerta")
+}
+```
+
+O operador `||` exige que pelo menos uma das condições seja verdadeira.
+
+## 2.6. Classificação de um ambiente
+
+A lagoa será considerada prioritária quando a temperatura superar 28 °C e, além disso, o oxigênio estiver abaixo de 4 ou o pH estiver abaixo de 5,5.
+
+```{r}
+temperatura <- 29
+oxigenio <- 5
+pH <- 5
+
+if (temperatura > 28 && (oxigenio < 4 || pH < 5.5)) {
+  print("Lagoa prioritária")
+} else {
+  print("Lagoa não prioritária")
+}
+```
+
+Os parênteses garantem que a condição do oxigênio ou do pH seja avaliada em conjunto, antes de ser combinada com a temperatura.
+
+## 2.7. Triagem de amostras biológicas
+
+Encaminhar para análise adicional quando a concentração for maior que 50 ou quando a concentração for maior que 30 e a pureza for pelo menos 1,8.
+
+```{r}
+concentracao <- 40
+pureza <- 1.9
+
+if (concentracao > 50) {
+  print("Encaminhar para análise adicional")
+} else if (concentracao > 30 && pureza >= 1.8) {
+  print("Encaminhar para análise adicional")
+} else {
+  print("Não encaminhar para análise adicional")
+}
+```
+
+A estrutura `else if` permite avaliar uma segunda condição quando a primeira não é satisfeita.
+
+## 2.8. Verificação de ausência de dados
+
+Em R, dados numéricos ausentes são representados por `NA`. Para verificar se um valor está ausente, utilizamos `is.na()`.
+
+```{r}
+temperatura_registrada <- NA_real_
+
+if (is.na(temperatura_registrada)) {
+  print("Registro incompleto")
+} else {
+  print("Registro completo")
+}
+```
+
+**Importante:** em R, não se deve usar `!temperatura_registrada` para verificar a ausência de um valor numérico. O operador `!` nega valores lógicos; `is.na()` é a função apropriada para identificar dados ausentes.
+
+## 2.9. Identificação de parcelas fora dos critérios
+
+Uma parcela é adequada quando sua área é de pelo menos 100 unidades e contém pelo menos 10 espécies.
+
+```{r}
+area <- 120
+especies <- 12
+
+if (area >= 100 && especies >= 10) {
+  print("Parcela adequada")
+} else {
+  print("Parcela inadequada")
+}
+```
+
+## 2.10. Classificação de registros
+
+Um registro será válido quando apresentar abundância positiva, coordenadas disponíveis e identificação não duvidosa.
+
+```{r}
+abundancia <- 15
+coordenadas_disponiveis <- TRUE
+identificacao_duvidosa <- FALSE
+
+if (abundancia > 0 &&
+    coordenadas_disponiveis &&
+    !identificacao_duvidosa) {
+  print("Válido")
+} else {
+  print("Inválido")
+}
+```
+
+## 2.11. Número 3025: verificar uma propriedade
+
+Um número de quatro algarismos possui a propriedade considerada quando o quadrado da soma de suas duas partes é igual ao próprio número.
+
+```{r}
+n <- 3025
+
+parte_esquerda <- n %/% 100
+parte_direita <- n %% 100
+
+soma <- parte_esquerda + parte_direita
+
+if (soma^2 == n) {
+  print("Possui a propriedade")
+} else {
+  print("Não possui a propriedade")
+}
+```
+
+# 3. Estruturas de repetição: `for`
+
+A estrutura `for` repete um conjunto de instruções para cada elemento de uma sequência.
+
+## 3.1. Contagem de indivíduos em várias parcelas
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+for (i in 1:length(abundancias)) {
+  print(abundancias[i])
+}
+```
+
+## 3.2. Soma das abundâncias
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+
+for (i in 1:length(abundancias)) {
+  total <- total + abundancias[i]
+}
+
+print(total)
+```
+
+A variável `total` acumula os valores a cada repetição.
+
+## 3.3. Números primos
+
+Um número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo.
+
+Neste exemplo, o `for` testa os possíveis divisores do número.
+
+```{r}
+n <- 17
+primo <- TRUE
+
+if (n <= 1) {
+  primo <- FALSE
+} else {
+  for (divisor in 2:(n - 1)) {
+    if (n %% divisor == 0) {
+      primo <- FALSE
+      break
+    }
+  }
+}
+
+if (primo) {
+  print("É primo")
+} else {
+  print("Não é primo")
+}
+```
+
+O operador `%%` calcula o resto da divisão. Quando `n %% divisor == 0`, a divisão é exata e encontramos um divisor diferente de 1 e do próprio número.
+
+O comando `break` encerra o `for` assim que encontramos um divisor.
+
+## 3.4. Série de Leibniz para calcular uma aproximação de pi
+
+A série de Leibniz é:
+
+\[
+\pi = 4\sum_{k=0}^{\infty}
+\frac{(-1)^k}{2k+1}
+\]
+
+Seus primeiros termos são:
+
+\[
+\pi \approx 4-\frac{4}{3}+\frac{4}{5}-\frac{4}{7}+\cdots
+\]
+
+Podemos calcular uma aproximação somando os primeiros 1.000 termos.
+
+```{r}
+soma <- 0
+
+for (k in 0:999) {
+  termo <- 4 * (-1)^k / (2 * k + 1)
+  soma <- soma + termo
+}
+
+print(soma)
+```
+
+A aproximação obtida será próxima de 3,14, mas ainda apresentará erro. A série converge lentamente.
+
+## 3.5. Mais séries: soma dos 50 primeiros termos
+
+Considere a série definida por:
+
+\[
+a_k = \frac{2(2k+1)}{X+(2k+1)}
+\]
+
+Queremos somar os 50 primeiros termos, para \(k=1,\ldots,50\).
+
+```{r}
+X <- 10
+soma <- 0
+
+for (k in 1:50) {
+  termo <- 2 * (2 * k + 1) / (X + 2 * k + 1)
+  soma <- soma + termo
+}
+
+print(soma)
+```
+
+O valor de `X` deve garantir que nenhum denominador seja igual a zero.
+
+# 4. Estruturas de repetição: `while`
+
+A estrutura `while` repete instruções enquanto uma condição for verdadeira. É especialmente útil quando não sabemos antecipadamente quantas repetições serão necessárias.
+
+## 4.1. Acumular abundâncias até atingir um limite
+
+```{r}
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+i <- 1
+
+while (total < 30 && i <= length(abundancias)) {
+  total <- total + abundancias[i]
+  i <- i + 1
+}
+
+print(total)
+```
+
+A repetição termina quando o total atinge pelo menos 30 ou quando todos os elementos são utilizados.
+
+## 4.2. Números primos
+
+Podemos resolver o mesmo problema usando `while`.
+
+```{r}
+n <- 17
+divisor <- 2
+primo <- TRUE
+
+if (n <= 1) {
+  primo <- FALSE
+} else {
+  while (divisor < n && primo) {
+    if (n %% divisor == 0) {
+      primo <- FALSE
+    } else {
+      divisor <- divisor + 1
+    }
+  }
+}
+
+if (primo) {
+  print("É primo")
+} else {
+  print("Não é primo")
+}
+```
+
+A variável `divisor` aumenta a cada repetição. A busca termina quando encontramos um divisor ou quando todos os divisores menores que `n` foram testados.
+
+## 4.3. Série de Leibniz com condição de parada
+
+Podemos utilizar `while` para continuar calculando a série até que a diferença entre duas aproximações consecutivas seja menor que uma tolerância.
+
+```{r}
+soma <- 0
+k <- 0
+pi_anterior <- 0
+tolerancia <- 0.00001
+diferenca <- Inf
+max_iteracoes <- 1000000
+
+while (diferenca > tolerancia && k < max_iteracoes) {
+
+  termo <- 4 * (-1)^k / (2 * k + 1)
+  soma <- soma + termo
+
+  pi_atual <- soma
+
+  if (k > 0) {
+    diferenca <- abs(pi_atual - pi_anterior)
+  }
+
+  pi_anterior <- pi_atual
+  k <- k + 1
+}
+
+print(soma)
+print(diferenca)
+print(k)
+```
+
+A variável `diferenca` representa a diferença absoluta entre duas aproximações consecutivas. O algoritmo para quando essa diferença fica abaixo da tolerância ou quando atinge o limite de iterações.
+
+**Atenção:** essa diferença mede a mudança entre aproximações consecutivas, não diretamente o erro em relação ao valor verdadeiro de pi. Como a série de Leibniz converge muito lentamente, tolerâncias extremamente pequenas podem exigir um número impraticável de iterações. A tolerância de `0.00001` é utilizada aqui para fins didáticos.
+
+## 4.4. Séries numéricas com condição de parada
+
+O exercício original não especifica uma fórmula diferente para esta série. Podemos utilizar novamente a série de Leibniz, agora interrompendo o cálculo quando a diferença entre duas aproximações consecutivas ficar abaixo de uma tolerância.
+
+```{r}
+soma <- 0
+k <- 0
+valor_anterior <- 0
+tolerancia <- 0.0001
+diferenca <- Inf
+
+while (diferenca > tolerancia) {
+
+  termo <- 4 * (-1)^k / (2 * k + 1)
+  soma <- soma + termo
+
+  valor_atual <- soma
+
+  if (k > 0) {
+    diferenca <- abs(valor_atual - valor_anterior)
+  }
+
+  valor_anterior <- valor_atual
+  k <- k + 1
+}
+
+print(valor_atual)
+print(k)
+```
+
+Se o enunciado original se referir a outra série, será necessário substituir a fórmula do termo pela expressão correspondente.
+
+# 5. Comparação entre as estruturas
+
+| Estrutura | Aplicação nos exercícios |
+|:--|:--|
+| Sequencial | Calcular a soma das partes de 3025 e obter resultados intermediários |
+| `if` | Verificar uma condição isolada |
+| `if...else` | Classificar temperaturas, parcelas e registros |
+| `else if` | Avaliar condições alternativas, como na triagem de DNA |
+| `for` | Percorrer parcelas, testar divisores e calcular termos de uma série |
+| `while` | Acumular valores até um limite e calcular séries até atingir uma tolerância |
+
+# 6. Considerações finais
+
+Um mesmo problema pode exigir mais de uma estrutura de programação. Por exemplo, o algoritmo que verifica se um número é primo utiliza uma estrutura de decisão para tratar números menores ou iguais a 1, uma repetição para testar divisores e outra decisão para verificar se cada divisão é exata.
+
+A escolha da estrutura depende da lógica do problema:
+
+- Use estruturas sequenciais quando as instruções devem ser executadas em uma ordem fixa.
+- Use estruturas de decisão quando o algoritmo precisa escolher entre alternativas.
+- Use `for` quando for conveniente percorrer uma sequência de valores.
+- Use `while` quando a repetição depender de uma condição que pode mudar durante a execução.

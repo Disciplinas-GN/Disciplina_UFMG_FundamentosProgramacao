@@ -314,6 +314,181 @@
     "text": "1 Aceitar o assignment no GitHub Classroom\nNo início de todas as listas de exercícios você verá um botão verde como o ilustrado abaixo:\n\n  \n    Aceitar assignment no GitHub Classroom\n  \n\nClique nesse botão para aceitar a tarefa. Esse passo é feito para que um repositório específico seja criado no seu github e assim as tarefas podem ser salvas. Esse repositório funciona como uma pasta particular, que não ocupa espaço no seu computador e que apenas o professor responsável pela disciplina tem acesso.\nLembrem-se que para que tudo isso funcione você precisa ter feito o tutorial inicial de configuração que está disponível aqui.\n\n\n2 Salvar fluxogramas no github\nPara salvar os fluxogramas no drawio você primeiro precisa aceitar o tarefa, como mostrado acima. Após isso abra o site drawio. Comece seu fluxograma e para salvar clique em Arquivo e salvar como, como mostrado na figura abaixo.\n\n\n\n\n\nSalvando trabalhos do drawio no Github\n\n\n\n\nIsso abrirá uma janelinha e você deve escolher a opção Github - nome do seu repositório. O nome do seu repositório deve ser algo como “Classroom_UFMG_Fundamentos_Programacao-seuUserName”.\n\n\n\n\n\nSalvando trabalhos do drawio no Github\n\n\n\n\nNa primeira vez que salvar um trabalho, você precisará autorizar o draw.io a acessar seu repositório no GitHub. Para isso, clique em Aceitar ou Permitir. Você será redirecionado para o GitHub, onde deverá conceder a autorização solicitada.\nApós concluir essa etapa, sempre que quiser salvar um trabalho, basta selecionar seu repositório do GitHub como local de destino."
   },
   {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "",
+    "text": "As estruturas sequenciais executam instruções em uma ordem definida, sem decisões ou repetições. São utilizadas para ler dados, realizar cálculos e apresentar resultados.\n\n\n\ntemperatura &lt;- 27\n\n# Exibir a temperatura registrada\ntemperatura\n\n[1] 27\n\n# Converter Celsius para Fahrenheit\nfahrenheit &lt;- temperatura * 9 / 5 + 32\n\nfahrenheit\n\n[1] 80.6\n\n\n\n\n\n\n# Número de peixes observados em cada parcela\nparcela_1 &lt;- 12\nparcela_2 &lt;- 15\nparcela_3 &lt;- 8\n\n# Calcular o total\ntotal &lt;- parcela_1 + parcela_2 + parcela_3\n\nprint(total)\n\n[1] 35\n\n\n\n\n\n\ncomprimento &lt;- 12\nmassa &lt;- 35\n\n# Calcular a razão entre massa e comprimento\nrazao &lt;- massa / comprimento\n\nprint(razao)\n\n[1] 2.916667\n\n\n\n\n\nUm número de quatro algarismos pode ser dividido em duas partes utilizando divisão inteira (%/%) e resto da divisão (%%).\n\nn &lt;- 3025\n\n# Separar os dois primeiros e os dois últimos algarismos\nparte_esquerda &lt;- n %/% 100\nparte_direita &lt;- n %% 100\n\n# Calcular a soma das partes e seu quadrado\nsoma &lt;- parte_esquerda + parte_direita\nquadrado &lt;- soma^2\n\nprint(parte_esquerda)\n\n[1] 30\n\nprint(parte_direita)\n\n[1] 25\n\nprint(quadrado)\n\n[1] 3025\n\n\nResultado esperado: 30, 25 e 3025."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#temperatura-da-água-leitura-e-cálculo",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#temperatura-da-água-leitura-e-cálculo",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "",
+    "text": "temperatura &lt;- 27\n\n# Exibir a temperatura registrada\ntemperatura\n\n[1] 27\n\n# Converter Celsius para Fahrenheit\nfahrenheit &lt;- temperatura * 9 / 5 + 32\n\nfahrenheit\n\n[1] 80.6"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#contagem-de-indivíduos-cálculo-do-total",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#contagem-de-indivíduos-cálculo-do-total",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "",
+    "text": "# Número de peixes observados em cada parcela\nparcela_1 &lt;- 12\nparcela_2 &lt;- 15\nparcela_3 &lt;- 8\n\n# Calcular o total\ntotal &lt;- parcela_1 + parcela_2 + parcela_3\n\nprint(total)\n\n[1] 35"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#identificação-de-uma-espécie-calcular-uma-razão",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#identificação-de-uma-espécie-calcular-uma-razão",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "",
+    "text": "comprimento &lt;- 12\nmassa &lt;- 35\n\n# Calcular a razão entre massa e comprimento\nrazao &lt;- massa / comprimento\n\nprint(razao)\n\n[1] 2.916667"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#número-3025-separar-os-algarismos",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#número-3025-separar-os-algarismos",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "",
+    "text": "Um número de quatro algarismos pode ser dividido em duas partes utilizando divisão inteira (%/%) e resto da divisão (%%).\n\nn &lt;- 3025\n\n# Separar os dois primeiros e os dois últimos algarismos\nparte_esquerda &lt;- n %/% 100\nparte_direita &lt;- n %% 100\n\n# Calcular a soma das partes e seu quadrado\nsoma &lt;- parte_esquerda + parte_direita\nquadrado &lt;- soma^2\n\nprint(parte_esquerda)\n\n[1] 30\n\nprint(parte_direita)\n\n[1] 25\n\nprint(quadrado)\n\n[1] 3025\n\n\nResultado esperado: 30, 25 e 3025."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#temperatura-da-água",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#temperatura-da-água",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.1 2.1. Temperatura da água",
+    "text": "2.1 2.1. Temperatura da água\nSe a temperatura for maior que 25 °C, exibir um alerta. Caso contrário, informar que a temperatura está dentro do limite definido pelo exercício.\n\ntemperatura &lt;- 27\n\nif (temperatura &gt; 25) {\n  print(\"Temperatura elevada\")\n} else {\n  print(\"Temperatura dentro do limite\")\n}\n\n[1] \"Temperatura elevada\""
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#contagem-de-indivíduos",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#contagem-de-indivíduos",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.2 2.2. Contagem de indivíduos",
+    "text": "2.2 2.2. Contagem de indivíduos\nA meta é atingir pelo menos 20 peixes.\n\npeixes &lt;- 22\n\nif (peixes &gt;= 20) {\n  print(\"Meta atingida\")\n} else {\n  print(\"Meta não atingida\")\n}\n\n[1] \"Meta atingida\""
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#verificação-de-uma-faixa-de-valores",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#verificação-de-uma-faixa-de-valores",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.3 2.3. Verificação de uma faixa de valores",
+    "text": "2.3 2.3. Verificação de uma faixa de valores\nA temperatura deve estar entre 18 °C e 30 °C, incluindo os limites.\n\ntemperatura &lt;- 24\n\nif (temperatura &gt;= 18 && temperatura &lt;= 30) {\n  print(\"Dentro da faixa\")\n} else {\n  print(\"Fora da faixa\")\n}\n\n[1] \"Dentro da faixa\"\n\n\nO operador && exige que as duas condições sejam verdadeiras."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#identificação-de-uma-espécie-por-características",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#identificação-de-uma-espécie-por-características",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.4 2.4. Identificação de uma espécie por características",
+    "text": "2.4 2.4. Identificação de uma espécie por características\nA amostra atende aos critérios quando o comprimento é maior que 10 e a massa é menor que 50.\n\ncomprimento &lt;- 12\nmassa &lt;- 35\n\nif (comprimento &gt; 10 && massa &lt; 50) {\n  print(\"Atende aos critérios\")\n} else {\n  print(\"Não atende aos critérios\")\n}\n\n[1] \"Atende aos critérios\""
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#alerta-ambiental",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#alerta-ambiental",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.5 2.5. Alerta ambiental",
+    "text": "2.5 2.5. Alerta ambiental\nUm alerta será emitido quando a temperatura superar 30 °C ou o oxigênio dissolvido estiver abaixo de 3.\n\ntemperatura &lt;- 32\noxigenio &lt;- 5\n\nif (temperatura &gt; 30 || oxigenio &lt; 3) {\n  print(\"Alerta ambiental\")\n} else {\n  print(\"Condições sem alerta\")\n}\n\n[1] \"Alerta ambiental\"\n\n\nO operador || exige que pelo menos uma das condições seja verdadeira."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#classificação-de-um-ambiente",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#classificação-de-um-ambiente",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.6 2.6. Classificação de um ambiente",
+    "text": "2.6 2.6. Classificação de um ambiente\nA lagoa será considerada prioritária quando a temperatura superar 28 °C e, além disso, o oxigênio estiver abaixo de 4 ou o pH estiver abaixo de 5,5.\n\ntemperatura &lt;- 29\noxigenio &lt;- 5\npH &lt;- 5\n\nif (temperatura &gt; 28 && (oxigenio &lt; 4 || pH &lt; 5.5)) {\n  print(\"Lagoa prioritária\")\n} else {\n  print(\"Lagoa não prioritária\")\n}\n\n[1] \"Lagoa prioritária\"\n\n\nOs parênteses garantem que a condição do oxigênio ou do pH seja avaliada em conjunto, antes de ser combinada com a temperatura."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#triagem-de-amostras-biológicas",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#triagem-de-amostras-biológicas",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.7 2.7. Triagem de amostras biológicas",
+    "text": "2.7 2.7. Triagem de amostras biológicas\nEncaminhar para análise adicional quando a concentração for maior que 50 ou quando a concentração for maior que 30 e a pureza for pelo menos 1,8.\n\nconcentracao &lt;- 40\npureza &lt;- 1.9\n\nif (concentracao &gt; 50) {\n  print(\"Encaminhar para análise adicional\")\n} else if (concentracao &gt; 30 && pureza &gt;= 1.8) {\n  print(\"Encaminhar para análise adicional\")\n} else {\n  print(\"Não encaminhar para análise adicional\")\n}\n\n[1] \"Encaminhar para análise adicional\"\n\n\nA estrutura else if permite avaliar uma segunda condição quando a primeira não é satisfeita."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#verificação-de-ausência-de-dados",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#verificação-de-ausência-de-dados",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.8 2.8. Verificação de ausência de dados",
+    "text": "2.8 2.8. Verificação de ausência de dados\nEm R, dados numéricos ausentes são representados por NA. Para verificar se um valor está ausente, utilizamos is.na().\n\ntemperatura_registrada &lt;- NA_real_\n\nif (is.na(temperatura_registrada)) {\n  print(\"Registro incompleto\")\n} else {\n  print(\"Registro completo\")\n}\n\n[1] \"Registro incompleto\"\n\n\nImportante: em R, não se deve usar !temperatura_registrada para verificar a ausência de um valor numérico. O operador ! nega valores lógicos; is.na() é a função apropriada para identificar dados ausentes."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#identificação-de-parcelas-fora-dos-critérios",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#identificação-de-parcelas-fora-dos-critérios",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.9 2.9. Identificação de parcelas fora dos critérios",
+    "text": "2.9 2.9. Identificação de parcelas fora dos critérios\nUma parcela é adequada quando sua área é de pelo menos 100 unidades e contém pelo menos 10 espécies.\n\narea &lt;- 120\nespecies &lt;- 12\n\nif (area &gt;= 100 && especies &gt;= 10) {\n  print(\"Parcela adequada\")\n} else {\n  print(\"Parcela inadequada\")\n}\n\n[1] \"Parcela adequada\""
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#classificação-de-registros",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#classificação-de-registros",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.10 2.10. Classificação de registros",
+    "text": "2.10 2.10. Classificação de registros\nUm registro será válido quando apresentar abundância positiva, coordenadas disponíveis e identificação não duvidosa.\n\nabundancia &lt;- 15\ncoordenadas_disponiveis &lt;- TRUE\nidentificacao_duvidosa &lt;- FALSE\n\nif (abundancia &gt; 0 &&\n    coordenadas_disponiveis &&\n    !identificacao_duvidosa) {\n  print(\"Válido\")\n} else {\n  print(\"Inválido\")\n}\n\n[1] \"Válido\""
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#número-3025-verificar-uma-propriedade",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#número-3025-verificar-uma-propriedade",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "2.11 2.11. Número 3025: verificar uma propriedade",
+    "text": "2.11 2.11. Número 3025: verificar uma propriedade\nUm número de quatro algarismos possui a propriedade considerada quando o quadrado da soma de suas duas partes é igual ao próprio número.\n\nn &lt;- 3025\n\nparte_esquerda &lt;- n %/% 100\nparte_direita &lt;- n %% 100\n\nsoma &lt;- parte_esquerda + parte_direita\n\nif (soma^2 == n) {\n  print(\"Possui a propriedade\")\n} else {\n  print(\"Não possui a propriedade\")\n}\n\n[1] \"Possui a propriedade\""
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#contagem-de-indivíduos-em-várias-parcelas",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#contagem-de-indivíduos-em-várias-parcelas",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "3.1 3.1. Contagem de indivíduos em várias parcelas",
+    "text": "3.1 3.1. Contagem de indivíduos em várias parcelas\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\nfor (i in 1:length(abundancias)) {\n  print(abundancias[i])\n}\n\n[1] 12\n[1] 8\n[1] 25\n[1] 17\n[1] 10"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#soma-das-abundâncias",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#soma-das-abundâncias",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "3.2 3.2. Soma das abundâncias",
+    "text": "3.2 3.2. Soma das abundâncias\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\n\nfor (i in 1:length(abundancias)) {\n  total &lt;- total + abundancias[i]\n}\n\nprint(total)\n\n[1] 72\n\n\nA variável total acumula os valores a cada repetição."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#números-primos",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#números-primos",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "3.3 3.3. Números primos",
+    "text": "3.3 3.3. Números primos\nUm número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo.\nNeste exemplo, o for testa os possíveis divisores do número.\n\nn &lt;- 17\nprimo &lt;- TRUE\n\nif (n &lt;= 1) {\n  primo &lt;- FALSE\n} else {\n  for (divisor in 2:(n - 1)) {\n    if (n %% divisor == 0) {\n      primo &lt;- FALSE\n      break\n    }\n  }\n}\n\nif (primo) {\n  print(\"É primo\")\n} else {\n  print(\"Não é primo\")\n}\n\n[1] \"É primo\"\n\n\nO operador %% calcula o resto da divisão. Quando n %% divisor == 0, a divisão é exata e encontramos um divisor diferente de 1 e do próprio número.\nO comando break encerra o for assim que encontramos um divisor."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#série-de-leibniz-para-calcular-uma-aproximação-de-pi",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#série-de-leibniz-para-calcular-uma-aproximação-de-pi",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "3.4 3.4. Série de Leibniz para calcular uma aproximação de pi",
+    "text": "3.4 3.4. Série de Leibniz para calcular uma aproximação de pi\nA série de Leibniz é:\n[ = 4_{k=0}^{} ]\nSeus primeiros termos são:\n[ -+-+ ]\nPodemos calcular uma aproximação somando os primeiros 1.000 termos.\n\nsoma &lt;- 0\n\nfor (k in 0:999) {\n  termo &lt;- 4 * (-1)^k / (2 * k + 1)\n  soma &lt;- soma + termo\n}\n\nprint(soma)\n\n[1] 3.140593\n\n\nA aproximação obtida será próxima de 3,14, mas ainda apresentará erro. A série converge lentamente."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#mais-séries-soma-dos-50-primeiros-termos",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#mais-séries-soma-dos-50-primeiros-termos",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "3.5 3.5. Mais séries: soma dos 50 primeiros termos",
+    "text": "3.5 3.5. Mais séries: soma dos 50 primeiros termos\nConsidere a série definida por:\n[ a_k = ]\nQueremos somar os 50 primeiros termos, para (k=1,,50).\n\nX &lt;- 10\nsoma &lt;- 0\n\nfor (k in 1:50) {\n  termo &lt;- 2 * (2 * k + 1) / (X + 2 * k + 1)\n  soma &lt;- soma + termo\n}\n\nprint(soma)\n\n[1] 77.67546\n\n\nO valor de X deve garantir que nenhum denominador seja igual a zero."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#acumular-abundâncias-até-atingir-um-limite",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#acumular-abundâncias-até-atingir-um-limite",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "4.1 4.1. Acumular abundâncias até atingir um limite",
+    "text": "4.1 4.1. Acumular abundâncias até atingir um limite\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nwhile (total &lt; 30 && i &lt;= length(abundancias)) {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n}\n\nprint(total)\n\n[1] 45\n\n\nA repetição termina quando o total atinge pelo menos 30 ou quando todos os elementos são utilizados."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#números-primos-1",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#números-primos-1",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "4.2 4.2. Números primos",
+    "text": "4.2 4.2. Números primos\nPodemos resolver o mesmo problema usando while.\n\nn &lt;- 17\ndivisor &lt;- 2\nprimo &lt;- TRUE\n\nif (n &lt;= 1) {\n  primo &lt;- FALSE\n} else {\n  while (divisor &lt; n && primo) {\n    if (n %% divisor == 0) {\n      primo &lt;- FALSE\n    } else {\n      divisor &lt;- divisor + 1\n    }\n  }\n}\n\nif (primo) {\n  print(\"É primo\")\n} else {\n  print(\"Não é primo\")\n}\n\n[1] \"É primo\"\n\n\nA variável divisor aumenta a cada repetição. A busca termina quando encontramos um divisor ou quando todos os divisores menores que n foram testados."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#série-de-leibniz-com-condição-de-parada",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#série-de-leibniz-com-condição-de-parada",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "4.3 4.3. Série de Leibniz com condição de parada",
+    "text": "4.3 4.3. Série de Leibniz com condição de parada\nPodemos utilizar while para continuar calculando a série até que a diferença entre duas aproximações consecutivas seja menor que uma tolerância.\n\nsoma &lt;- 0\nk &lt;- 0\npi_anterior &lt;- 0\ntolerancia &lt;- 0.00001\ndiferenca &lt;- Inf\nmax_iteracoes &lt;- 1000000\n\nwhile (diferenca &gt; tolerancia && k &lt; max_iteracoes) {\n\n  termo &lt;- 4 * (-1)^k / (2 * k + 1)\n  soma &lt;- soma + termo\n\n  pi_atual &lt;- soma\n\n  if (k &gt; 0) {\n    diferenca &lt;- abs(pi_atual - pi_anterior)\n  }\n\n  pi_anterior &lt;- pi_atual\n  k &lt;- k + 1\n}\n\nprint(soma)\n\n[1] 3.141598\n\nprint(diferenca)\n\n[1] 9.999975e-06\n\nprint(k)\n\n[1] 200001\n\n\nA variável diferenca representa a diferença absoluta entre duas aproximações consecutivas. O algoritmo para quando essa diferença fica abaixo da tolerância ou quando atinge o limite de iterações.\nAtenção: essa diferença mede a mudança entre aproximações consecutivas, não diretamente o erro em relação ao valor verdadeiro de pi. Como a série de Leibniz converge muito lentamente, tolerâncias extremamente pequenas podem exigir um número impraticável de iterações. A tolerância de 0.00001 é utilizada aqui para fins didáticos."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#séries-numéricas-com-condição-de-parada",
+    "href": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html#séries-numéricas-com-condição-de-parada",
+    "title": "Resolução de exercícios — estruturas de programação",
+    "section": "4.4 4.4. Séries numéricas com condição de parada",
+    "text": "4.4 4.4. Séries numéricas com condição de parada\nO exercício original não especifica uma fórmula diferente para esta série. Podemos utilizar novamente a série de Leibniz, agora interrompendo o cálculo quando a diferença entre duas aproximações consecutivas ficar abaixo de uma tolerância.\n\nsoma &lt;- 0\nk &lt;- 0\nvalor_anterior &lt;- 0\ntolerancia &lt;- 0.0001\ndiferenca &lt;- Inf\n\nwhile (diferenca &gt; tolerancia) {\n\n  termo &lt;- 4 * (-1)^k / (2 * k + 1)\n  soma &lt;- soma + termo\n\n  valor_atual &lt;- soma\n\n  if (k &gt; 0) {\n    diferenca &lt;- abs(valor_atual - valor_anterior)\n  }\n\n  valor_anterior &lt;- valor_atual\n  k &lt;- k + 1\n}\n\nprint(valor_atual)\n\n[1] 3.141643\n\nprint(k)\n\n[1] 20001\n\n\nSe o enunciado original se referir a outra série, será necessário substituir a fórmula do termo pela expressão correspondente."
+  },
+  {
     "objectID": "aulas/lista0/resolucoes_fluxogramas_mermaid.html",
     "href": "aulas/lista0/resolucoes_fluxogramas_mermaid.html",
     "title": "Resolução dos exercícios com fluxogramas",
@@ -452,6 +627,27 @@
     "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
     "section": "",
     "text": "Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e abrir um repositório no github para salvar as suas resoluções para os problemas desta lista.\n\n  \n    Aceitar assignment no GitHub Classroom\n  \n\n\n\n\n\n\n\n⚠️ Importante:\n\n\n\nVocê precisa estar conectado à sua conta do GitHub para aceitar a atividade. Após o aceite, o GitHub Classroom criará seu repositório individual.\n\n\nResolva os exercícios utilizando fluxogramas e os símbolos convencionais:\n\nElipse: início e fim do algoritmo.\nParalelogramo: entrada e saída de dados.\nRetângulo: processamento ou atribuição de valores.\nLosango: decisão ou condição lógica.\nSetas: direção do fluxo de execução.\n\nLembre-se que nos losangos é necessário escrever as condições utilizando operadores relacionais e lógicos, conforme necessário.\nOs operadores relacionais permitem comparar valores, produzindo um resultado verdadeiro ou falso. Os principais são:\n\n\n\nOperador\nSignificado\nExemplo\n\n\n\n\n&gt;\nMaior que\nidade &gt; 5\n\n\n&lt;\nMenor que\ntemperatura &lt; 30\n\n\n&gt;=\nMaior ou igual a\nabundancia &gt;= 10\n\n\n&lt;=\nMenor ou igual a\nidade &lt;= 20\n\n\n==\nIgual a\nespecie == 1\n\n\n!=\nDiferente de\nregiao != 2\n\n\n\nOs operadores lógicos permitem combinar ou inverter condições, possibilitando representar decisões mais complexas nos fluxogramas.\n\n\n\n\n\n\n\n\nOperador\nSignificado\nExemplo\n\n\n\n\nE (AND)\nAs duas condições devem ser verdadeiras\nidade &gt; 5 & idade &lt; 10\n\n\nOU (OR)\nPelo menos uma condição deve ser verdadeira\ntemperatura &lt; 10 | temperatura &gt; 35\n\n\n\nPor exemplo, para verificar se uma espécie apresenta abundância entre 10 e 50 indivíduos, a condição no losango pode ser escrita como:\nabundancia &gt;= 10 & abundancia &lt;= 50\nNesse caso, a resposta será Sim somente quando as duas condições forem verdadeiras. Já o operador OU permite que a decisão seja verdadeira quando pelo menos uma das condições for satisfeita.\nConsidere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados em cada exercício.\n\n\n\n\n\n\nNota\n\n\n\nVeja esse tutorial para aprender como salvar as tarefas no seu repositório do Github\n\n\n\n\n\n\n\n\n💡 Dica\n\n\n\nNão é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.\n\n\n\n\n\n\n\n\n💡 Dica\n\n\n\nVocê pode criar os fluxogramas utilizando o site draw.io e salvar os arquivos diretamente no seu repositório do GitHub. Outra opção é utilizar o Mermaid diretamente em um script Quarto (.qmd) e salvar o código no seu repositório. Nesse início prefira o drawio.\n\n\n\n1 Temperatura da água\nUm pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.\nTarefa: construa um fluxograma que leia a temperatura e exiba a mensagem \"Temperatura elevada\" quando a temperatura for maior que 25 °C. Caso contrário, exiba \"Temperatura dentro do limite\".\nUtilize o operador relacional &gt;.\n\n\n2 Contagem de indivíduos\nDurante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.\nTarefa: construa um fluxograma que leia o número de peixes e informe \"Meta atingida\" se foram capturados pelo menos 20 indivíduos. Caso contrário, informe \"Meta não atingida\".\nUtilize o operador &gt;=.\n\n\n3 Verificação de uma faixa de valores\nUma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.\nTarefa: construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.\nUtilize os operadores &gt;= e &lt;=. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.\n\n\n4 Identificação de uma espécie por características\nPara simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:\n\ncomprimento corporal maior que 10 cm;\nmassa corporal menor que 50 g.\n\nTarefa: construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.\nUtilize &gt; e &lt;, combinados pelo operador E.\n\n\n5 Alerta ambiental\nUma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.\nTarefa: construa um fluxograma que leia as duas variáveis e emita \"Alerta ambiental\" quando pelo menos uma das condições for verdadeira. Caso contrário, exiba \"Condições sem alerta\".\nUtilize o operador lógico OU.\n\n\n6 Classificação de um ambiente\nUma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:\n\noxigênio dissolvido inferior a 4 mg/L;\npH inferior a 5,5.\n\nTarefa: construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.\nA condição deve combinar os operadores E e OU. Utilize parênteses para deixar explícita a ordem lógica:\n(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))\n\n\n7 Triagem de amostras biológicas\nUma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:\n\nconcentração de DNA superior a 50 unidades;\nconcentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.\n\nTarefa: construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.\nA condição lógica é:\n(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))\n\n\n8 Verificação de ausência de dados\nUma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável temperatura_registrada pode assumir apenas os valores verdadeiro ou falso.\nTarefa: construa um fluxograma que leia essa variável e informe \"Registro incompleto\" quando não houver registro de temperatura. Caso contrário, informe \"Registro completo\".\nUtilize o operador NÃO.\n\n\n9 Identificação de parcelas fora dos critérios\nUma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:\n\nárea amostrada igual ou superior a 100 m²;\nnúmero de espécies igual ou superior a 10.\n\nTarefa: construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.\nUtilize o operador NÃO para negar a condição de adequação.\nConsidere a condição:\nNÃO ((área &gt;= 100) E (espécies &gt;= 10))\n\n\n10 Classificação de registros\nUma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:\n\na abundância for maior que zero;\nas coordenadas estiverem disponíveis;\na identificação taxonômica não estiver marcada como duvidosa.\n\nConsidere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.\nTarefa: construa um fluxograma que leia as três informações e classifique o registro como \"Válido\" ou \"Inválido\".\nUtilize operadores relacionais e lógicos, incluindo E e NÃO.\n\n\n11 Números primos\nElabore um fluxograma que leia um valor n inteiro e verifique se este é ou não é um número primo\n\n\n\n\n\n\nDica\n\n\n\nUm número primo é um número inteiro divisível somente por um e por ele mesmo\n\n\n\n\n12 O tal do \\(\\pi\\)\nO número \\(\\pi\\) pode ser calculado por meio da série infinita:\n\\[\n\\pi = 4 \\left(\n1 - \\frac{1}{3} + \\frac{1}{5}\n- \\frac{1}{7} + \\frac{1}{9} - \\cdots\n\\right)\n\\]\nElabore um fluxograma que calcule e exiba o valor do número \\(\\pi\\) utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005\n\n\n\n\n\n\n💡 Dica\n\n\n\nA série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:\n\\[\n4\\frac{(-1)^k}{2k+1}\n\\] Portanto, o \\(k\\) passa a ser o índice que, quando substituído, gera a série apresentada\n\n\n\n\n13 Séries numéricas\nElabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.\n\n\n14 3025\nO número 3025 possui uma característica interessante: \\(30 + 25 = 55\\) e \\(55^2\\) = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.\n\n\n\n\n\n\n💡 Dica\n\n\n\nUm número de quatro dígitos dividido por 100 resulta numa parte inteira correspondente aos dois primeiros dígitos. Por outro lado, a sobra da divisão por 100 corresponde aos dois dígitos da direita. - A parte inteira de uma divisão entre dois números pode ser obtida com %/% - O resto de uma divisão entre dois números pode ser obtido com %%\n\n\n\n\n15 Mais séries\nO Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:\n\\[\n\\frac{2 \\times 3}{X+3}\n+ \\frac{2 \\times 5}{X+5}\n+ \\frac{2 \\times 7}{X+7}\n+ \\frac{2 \\times 9}{X+9}\n\\]"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/index.html",
+    "href": "aulas/lista_estruturas_program/index.html",
+    "title": "Lista de exercícios — estruturas de programação",
+    "section": "",
+    "text": "O objetivo desta atividade é praticar a implementação de algoritmos em R, utilizando estruturas sequenciais e estruturas de repetição.\nA partir da lista anterior de exercícios resolvidos com fluxogramas, você deverá selecionar e resolver pelo menos seis exercícios, distribuídos entre as duas categorias:\nAs soluções deverão ser implementadas em R e acompanhadas de uma breve explicação da lógica utilizada."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/index.html#parte-i-estruturas-sequenciais",
+    "href": "aulas/lista_estruturas_program/index.html#parte-i-estruturas-sequenciais",
+    "title": "Lista de exercícios — estruturas de programação",
+    "section": "3.1 Parte I — Estruturas sequenciais",
+    "text": "3.1 Parte I — Estruturas sequenciais\n\n3.1.1 Exercício 1\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do primeiro exercício\n\nResultado e interpretação:\n\n\n3.1.2 Exercício 2\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do segundo exercício\n\nResultado e interpretação:\n\n\n3.1.3 Exercício 3\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do terceiro exercício\n\nResultado e interpretação:"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/index.html#parte-ii-estruturas-de-repetição",
+    "href": "aulas/lista_estruturas_program/index.html#parte-ii-estruturas-de-repetição",
+    "title": "Lista de exercícios — estruturas de programação",
+    "section": "3.2 Parte II — Estruturas de repetição",
+    "text": "3.2 Parte II — Estruturas de repetição\n\n3.2.1 Exercício 4\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do quarto exercício\n\nResultado e interpretação:\n\n\n3.2.2 Exercício 5\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do quinto exercício\n\nResultado e interpretação:\n\n\n3.2.3 Exercício 6\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do sexto exercício\n\nResultado e interpretação:"
   },
   {
     "objectID": "aulas/aula3_/slides.html#classificação-de-métricas-de-diversidade",

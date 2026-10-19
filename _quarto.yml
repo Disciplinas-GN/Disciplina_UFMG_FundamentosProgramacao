@@ -45,6 +45,8 @@ website:
         contents:
           - text: "Lista de exercícios - algoritmos e lógica"
             href: aulas/lista0/
+          - text: "Lista de exercícios - Estruturas de programação em R"
+            href: aulas/lista_estruturas_program/
           - text: "Lista de exercícios - ordenação e sequências"
             href: aulas/lista1/
           - text: "Lista de exercícios - funções"

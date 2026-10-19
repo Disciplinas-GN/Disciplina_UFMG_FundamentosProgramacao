@@ -1,0 +1,149 @@
+---
+title: "Lista de exercícios — estruturas de programação"
+author: "Gabriel Nakamura"
+lang: pt-BR
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-copy: true
+---
+
+O objetivo desta atividade é praticar a implementação de algoritmos em R, utilizando estruturas sequenciais e estruturas de repetição.
+
+A partir da lista anterior de exercícios resolvidos com fluxogramas, você deverá selecionar e resolver pelo menos **seis exercícios**, distribuídos entre as duas categorias:
+
+- **Estruturas sequenciais:** pelo menos três exercícios.
+- **Estruturas de repetição:** pelo menos três exercícios.
+- **Estruturas de decisão:** pelo menos três exercícios.
+
+As soluções deverão ser implementadas em R e acompanhadas de uma breve explicação da lógica utilizada.
+
+
+# Estruturas sequenciais
+
+Selecione pelo menos três exercícios da lista anterior que possam ser resolvidos por meio de uma sequência de operações, sem a necessidade de estruturas de repetição.
+
+Sugestões de exercícios:
+
+- Cálculo de valores a partir de dados de entrada.
+- Cálculo da soma de duas partes de um número.
+- Cálculo de uma razão entre variáveis biológicas.
+
+Você também pode adaptar outros exercícios da lista, desde que a solução escolhida seja predominantemente sequencial.
+
+# Estruturas de repetição
+
+Selecione pelo menos três exercícios da lista anterior que utilizem estruturas de repetição.
+
+Sugestões de exercícios:
+
+- Contagem e soma de indivíduos em várias parcelas.
+- Identificação de números primos.
+- Cálculo de uma aproximação de pi pela série de Leibniz.
+- Cálculo da soma dos 50 primeiros termos de uma série.
+- Acumulação de valores até atingir um limite.
+
+Nas soluções, utilize principalmente as estruturas `for` e `while`, de acordo com a lógica de cada problema.
+
+Para cada exercício escolhido, apresente:
+
+1. **Nome do exercício:** identifique o problema selecionado.
+2. **Descrição da lógica:** explique brevemente como o algoritmo resolve o problema.
+3. **Código em R:** implemente a solução utilizando as estruturas adequadas.
+4. **Teste:** execute o código com valores de entrada definidos por você.
+5. **Resultado:** apresente o resultado obtido e explique se ele corresponde ao esperado.
+
+O código deve estar organizado, conter comentários quando necessário e utilizar nomes de variáveis que facilitem a compreensão.
+
+# 3. Organização da entrega
+
+Organize o documento com as seguintes seções:
+
+## Parte I — Estruturas sequenciais
+
+### Exercício 1
+
+**Nome do exercício:**
+
+**Lógica utilizada:**
+
+```{r}
+# Escreva aqui a solução do primeiro exercício
+```
+
+**Resultado e interpretação:**
+
+### Exercício 2
+
+**Nome do exercício:**
+
+**Lógica utilizada:**
+
+```{r}
+# Escreva aqui a solução do segundo exercício
+```
+
+**Resultado e interpretação:**
+
+### Exercício 3
+
+**Nome do exercício:**
+
+**Lógica utilizada:**
+
+```{r}
+# Escreva aqui a solução do terceiro exercício
+```
+
+**Resultado e interpretação:**
+
+## Parte II — Estruturas de repetição
+
+### Exercício 4
+
+**Nome do exercício:**
+
+**Lógica utilizada:**
+
+```{r}
+# Escreva aqui a solução do quarto exercício
+```
+
+**Resultado e interpretação:**
+
+### Exercício 5
+
+**Nome do exercício:**
+
+**Lógica utilizada:**
+
+```{r}
+# Escreva aqui a solução do quinto exercício
+```
+
+**Resultado e interpretação:**
+
+### Exercício 6
+
+**Nome do exercício:**
+
+**Lógica utilizada:**
+
+```{r}
+# Escreva aqui a solução do sexto exercício
+```
+
+**Resultado e interpretação:**
+
+# 4. Requisitos
+
+- Resolva pelo menos três exercícios de cada categoria.
+- Utilize R para implementar todos os algoritmos.
+- Execute e teste todos os códigos antes de entregar.
+- Não se limite a copiar os resultados: explique a lógica utilizada em cada solução.
+- Nos exercícios de repetição, identifique claramente a variável de controle, quando houver, e a condição que determina o término da repetição.
+- Quando aplicável, teste o algoritmo com diferentes valores de entrada para verificar seu comportamento.
+- Não utilize funções prontas que resolvam integralmente o problema proposto quando o objetivo for implementar o algoritmo. Por exemplo, no exercício de números primos, implemente o teste dos divisores em vez de utilizar uma função pronta de verificação de primalidade.
+
