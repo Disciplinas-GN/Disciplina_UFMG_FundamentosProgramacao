@@ -1,0 +1,79 @@
+---
+title: "Salvando seus scripts no seu repositório do Github"
+author: "Gabriel Nakamura"
+lang: pt-BR
+number-sections: true
+---
+
+Nesse tutorial você irá encontrar instruções sobre como salvar as respostas das listas de exercícios no seu repositório do github. 
+
+# Iniciando o codespaces
+
+Lembrem-se que sempre inicie o exercício a partir do repositório que você aceitou o convite da tarefa, abrindo o seu codespaces:
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Abrindo seu codespaces"}
+knitr::include_graphics("imagens/github_sync_1.png")
+```
+
+# Iniciando o R 
+
+Uma vez carregado o seu codespaces, inicie o R. Para fazer isso basta clicar no botão `+` destacado na figura abaixo e procurar `R terminal`. Clique nessa opção e o R será inciado.
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Iniciando o R no seu codespace"}
+knitr::include_graphics("imagens/github_sync_2.png")
+```
+
+# Abrindo scripts
+
+Para resolver os exercícios você precisa abrir um novo script ou buscar por um script modelo no repositório. Por exemplo, para resolução dos exercícios sobre [estruturas de programação](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula2_/) basta clicar no arquivo indicado na barra lateral esquerda do seu codespaces (`script_resolucoes_estruturas.R`).
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Abrindo scripts para resolver as listas"}
+knitr::include_graphics("imagens/github_sync_3.png")
+```
+
+Você pode editar seus scripts normalmente, lembrando que, para rodar cada linha do script você deve estar com o cursor em cima da linha que deseja rodar ou selecionar as linhas e pressionar `Ctrl + R` (para computadores Mac `Cmd + R`)
+
+O salvamento dos arquivos é automático, porém, a atualização do arquivo no repositório do github não é realizada automaticamente. Confira abaixo como fazer isso.
+
+# Sincronizando seu trabalho no repositório do github
+
+Para que eu vizualize suas respostas você precisa sincronizar os arquivos feitos no codespaces com o seu repositório do github. Para fazer isso siga os passos abaixo:
+
+## Acesse as modificações 
+
+Conforme destacado na imagem abaixo, acesse os arquivos que foram modificados, no ícone destacado pelo círculo vermelho.
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Acessando arquivos modificados"}
+knitr::include_graphics("imagens/github_sync_4.png")
+```
+
+## Inclua as modificações
+
+Conforme mostrado na imagem abaixo, clique no símbolo de `+` indicado pela seta vermelha em todos os arquivos que estão na lista. 
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Adicionando arquivos modificados"}
+knitr::include_graphics("imagens/github_sync_5.png")
+```
+
+## Escreva uma mensagem
+
+Após o passo anterior você deve adicionar uma mensagem que descreve brevemente as modificações que foram feitas, como demonstrado na figura abaixo. Após escrever a mensagem, clique no botão ver `commit changes`.
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Adicionando arquivos modificados"}
+knitr::include_graphics("imagens/github_sync_6.png")
+```
+
+## Envie as modificações
+
+Para finalizar, as modificações devem ser enviadas para o repositório do github. Isso é feito clicando no botão em destaque na imagem abaixo:
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Adicionando arquivos modificados"}
+knitr::include_graphics("imagens/github_sync_7.png")
+```
+
+Se tudo deu certo você irá ver a mensagem que escreveu, como destacado na figura abaixo.
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Adicionando arquivos modificados"}
+knitr::include_graphics("imagens/github_sync_8.png")
+```
+

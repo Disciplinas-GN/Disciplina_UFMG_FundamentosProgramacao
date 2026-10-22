@@ -53,8 +53,10 @@ website:
             href: aulas/lista2/
       - section: "Tutoriais"
         contents:
-          - text: "Como salvar sua lista usando o github"
+          - text: "Como salvar seu fluxograma drawio usando o github"
             href: aulas/tutoriais/listas_no_github/
+          - text: "Como salvar seu script de exercícios no github"
+            href: aulas/tutoriais/github_sync/
 format:
   html:
     theme:
