@@ -1,0 +1,452 @@
+---
+title: "Estruturas de programação: estruturas de controle"
+subtitle: "Fluxogramas e implementação em R"
+author: "Gabriel Nakamura"
+lang: pt-BR
+format:
+  revealjs:
+    slide-number: true
+    incremental: false
+    code-copy: true
+    theme: default
+    transition: fade
+    width: 1280
+    height: 720
+---
+
+## Estruturas de programação
+
+As estruturas de controle definem **a ordem em que as instruções são executadas**. Em R, vamos trabalhar com:
+
+- **Sequência:** executar instruções na ordem em que aparecem.
+- **Decisão:** escolher caminhos de acordo com uma condição.
+- **Repetição:** executar instruções várias vezes.
+
+Em cada exemplo, acompanhe o fluxograma à esquerda e o código correspondente à direita.
+
+## 1. Estrutura sequencial: densidade populacional
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir individuos = 150]
+    B --> C[Definir area = 30]
+    C --> D[ densidade = individuos / area ]
+    D --> E[/Exibir densidade/]
+    E --> F([Fim])
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+# Número de indivíduos observados
+individuos <- 150
+
+# Área amostrada em hectares
+area <- 30
+
+# Calcular a densidade
+densidade <- individuos / area
+
+# Exibir o resultado
+densidade
+```
+
+Resultado: `5` indivíduos por hectare.
+:::
+:::
+
+## 2. Estrutura sequencial: média de abundância
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir parcela_1 = 12]
+    B --> C[Definir parcela_2 = 18]
+    C --> D[Definir parcela_3 = 15]
+    D --> E[Calcular a média]
+    E --> F[/Exibir media/]
+    F --> G([Fim])
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+parcela_1 <- 12
+parcela_2 <- 18
+parcela_3 <- 15
+
+media <- (
+  parcela_1 +
+  parcela_2 +
+  parcela_3
+) / 3
+
+media
+```
+
+As instruções são executadas em sequência, sem desvios ou repetições.
+:::
+:::
+
+## 3. Decisão com `if`
+
+O bloco dentro de `if` só é executado quando a condição é verdadeira (`TRUE`).
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir abundancia = 25]
+    B --> C{abundancia > 20?}
+    C -->|Sim| D[/Exibir "Abundância elevada"/]
+    C -->|Não| E[Seguir sem exibir mensagem]
+    D --> F([Fim])
+    E --> F
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+abundancia <- 25
+
+if (abundancia > 20) {
+  print("Abundância elevada")
+}
+```
+
+Como `25 > 20` é verdadeiro, a mensagem é exibida. Se a condição fosse falsa, o bloco seria ignorado.
+:::
+:::
+
+## 4. Decisão com `if...else`
+
+Use `if...else` quando o algoritmo deve escolher entre dois caminhos.
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir individuos = 8]
+    B --> C{individuos >= 10?}
+    C -->|Sim| D[/Exibir "Espécie abundante"/]
+    C -->|Não| E[/Exibir "Espécie pouco abundante"/]
+    D --> F([Fim])
+    E --> F
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+individuos <- 8
+
+if (individuos >= 10) {
+  print("Espécie abundante")
+} else {
+  print("Espécie pouco abundante")
+}
+```
+
+Como `8 >= 10` é falso, o programa exibe `"Espécie pouco abundante"`.
+:::
+:::
+
+## 5. Decisão com `if...else if...else`
+
+Quando há mais de duas possibilidades, podemos testar condições em sequência. O primeiro bloco cuja condição seja verdadeira será executado.
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir riqueza = 12]
+    B --> C{riqueza < 5?}
+    C -->|Sim| D[/Exibir "Riqueza baixa"/]
+    C -->|Não| E{riqueza < 15?}
+    E -->|Sim| F[/Exibir "Riqueza intermediária"/]
+    E -->|Não| G[/Exibir "Riqueza elevada"/]
+    D --> H([Fim])
+    F --> H
+    G --> H
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+riqueza <- 12
+
+if (riqueza < 5) {
+  print("Riqueza baixa")
+} else if (riqueza < 15) {
+  print("Riqueza intermediária")
+} else {
+  print("Riqueza elevada")
+}
+```
+
+Como `12 < 5` é falso e `12 < 15` é verdadeiro, a classificação será intermediária.
+:::
+:::
+
+## 6. Decisão com operadores lógicos
+
+O operador `&&` exige que as duas condições sejam verdadeiras. Se uma delas for falsa, o resultado conjunto será falso.
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir temperatura = 25 e umidade = 70]
+    B --> C{temperatura > 20 E umidade > 60?}
+    C -->|Sim| D[/Exibir "Condições favoráveis"/]
+    C -->|Não| E[/Exibir "Condições não atendem aos critérios"/]
+    D --> F([Fim])
+    E --> F
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+temperatura <- 25
+umidade <- 70
+
+if (temperatura > 20 &&
+    umidade > 60) {
+  print("Condições favoráveis")
+} else {
+  print("Condições não atendem aos critérios")
+}
+```
+
+Em R, `&&` e `||` são úteis em decisões que avaliam uma única condição lógica. `&` e `|` permitem avaliações elemento a elemento em vetores.
+:::
+:::
+
+## 7. Repetição com `for`: percorrer posições
+
+O `for` é útil quando sabemos qual sequência ou conjunto de valores será percorrido.
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir abundancias = 12, 8, 25, 17, 10]
+    B --> C[Definir i como cada posição]
+    C --> D{Há uma próxima posição?}
+    D -->|Sim| E["Exibir o valor da posição atual"]
+    E --> C
+    D -->|Não| F([Fim])
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+abundancias <- c(12, 8, 25, 17, 10)
+
+for (i in 1:length(abundancias)) {
+  print(abundancias[i])
+}
+```
+
+`i` representa a posição no vetor; `abundancias[i]` acessa o valor nessa posição.
+:::
+:::
+
+## 8. Repetição com `for`: somar abundâncias
+
+Uma variável acumuladora guarda o resultado parcial e é atualizada a cada repetição.
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir abundancias]
+    B --> C[Definir total = 0]
+    C --> D[Percorrer cada posição i]
+    D --> E{Há uma próxima posição?}
+    E -->|Sim| F["Somar abundancias[i] ao total"]
+    F --> D
+    E -->|Não| G[/Exibir total/]
+    G --> H([Fim])
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+
+for (i in 1:length(abundancias)) {
+  total <- total + abundancias[i]
+}
+
+total
+```
+
+Resultado: `72`. A cada volta, o valor da parcela atual é adicionado ao total acumulado.
+:::
+:::
+
+## 9. Repetição com `while`
+
+O `while` testa a condição **antes** de executar o bloco. Neste exemplo, a soma continua enquanto o total for menor que 30 e ainda houver elementos no vetor.
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B["Definir total igual a zero e i igual a um"]
+    B --> C{"Total menor que 30 e ainda há elementos no vetor?"}
+    C -->|Sim| D["Adicionar o elemento da posição i ao total"]
+    D --> E["Incrementar i em uma unidade"]
+    E --> C
+    C -->|Não| F[/Exibir total/]
+    F --> G([Fim])
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+i <- 1
+
+while (total < 30 &&
+       i <= length(abundancias)) {
+  total <- total + abundancias[i]
+  i <- i + 1
+}
+
+print(total)
+```
+
+Resultado: `45`. A soma ultrapassa 30 quando o terceiro valor é adicionado. Atualizar `i` evita repetir indefinidamente a mesma posição.
+:::
+:::
+
+## 10. Repetição com `repeat` e `break`
+
+O `repeat` não testa uma condição de entrada. O bloco começa a executar e precisa conter uma condição de parada, que pode usar `break`.
+
+::: {.columns}
+::: {.column width="50%"}
+**Fluxograma**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Definir total = 0 e i = 1]
+    B --> C[Somar abundancias[i] ao total]
+    C --> D[Incrementar i]
+    D --> E{total >= 30 OU i > número de elementos?}
+    E -->|Sim| F[Interromper com break]
+    E -->|Não| C
+    F --> G[/Exibir total/]
+    G --> H([Fim])
+```
+:::
+::: {.column width="50%"}
+**Código em R**
+
+```r
+abundancias <- c(12, 8, 25, 17, 10)
+
+total <- 0
+i <- 1
+
+repeat {
+  total <- total + abundancias[i]
+  i <- i + 1
+
+  if (total >= 30 ||
+      i > length(abundancias)) {
+    break
+  }
+}
+
+total
+```
+
+Resultado: `45`. O `break` interrompe a repetição assim que uma das condições de parada é satisfeita.
+:::
+:::
+
+## 11. Comparação das estruturas de controle
+
+::: {.columns}
+::: {.column width="30%"}
+**Fluxograma geral**
+
+```{mermaid}
+flowchart TD
+    A([Início]) --> B[Executar instruções]
+    B --> C{É necessária uma decisão?}
+    C -->|Sim| D[Escolher caminho com if]
+    C -->|Não| E{É necessário repetir?}
+    E -->|Sim| F[Usar for, while ou repeat]
+    E -->|Não| G[Seguir para a próxima instrução]
+    D --> H([Continuar o algoritmo])
+    F --> H
+    G --> H
+```
+:::
+::: {.column width="50%"}
+**Referência em R**
+
+```r
+# Sequência
+x <- 10
+y <- x * 2
+
+# Decisão
+if (y > 10) {
+  print("Maior que 10")
+} else {
+  print("10 ou menos")
+}
+
+# Repetição
+for (i in 1:3) {
+  print(i)
+}
+```
+
+| Estrutura | Quando usar |
+|---|---|
+| Sequencial | Executar passos em ordem |
+| `if` / `if...else` | Escolher um caminho |
+| `for` | Percorrer uma sequência |
+| `while` | Repetir enquanto a condição for verdadeira |
+| `repeat` | Repetir até executar `break` |
+:::
+:::

@@ -36,9 +36,9 @@ website:
           - text: "Aula 0 - Preparação para início da disciplina"
             href: aulas/aula0_preparacao_computadores/index.qmd
           - text: "Aula 1 - Algoritmos e lógica de programação"
-            href: aulas/aula1_/index.qmd
+            href: aulas/aula1_algoritmos_logica/index.qmd
           - text: "Aula 2 - Estruturas de programação"
-            href: aulas/aula2_/index.qmd
+            href: aulas/aula2_estruturas_programacao/index.qmd
           - text: "Aula 3"
             href: aulas/aula3_/index.qmd
       - section: "Listas de exercícios"
@@ -51,6 +51,10 @@ website:
             href: aulas/lista1/
           - text: "Lista de exercícios - funções"
             href: aulas/lista2/
+      - section: "Resoluções das listas"
+        contents:
+          - text: "Resoluções - algoritmos e lógica"
+            href: aulas/resolucoes_lista0/index.qmd
       - section: "Tutoriais"
         contents:
           - text: "Como salvar seu fluxograma drawio usando o github"

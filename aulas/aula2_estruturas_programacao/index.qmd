@@ -1,5 +1,5 @@
 ---
-title: "Aula 2 - estruturas primitivas de programação"
+title: "Aula 2 - estruturas de programação (Controle)"
 author: Gabriel Nakamura
 format:
   html:
@@ -40,10 +40,10 @@ densidade
 
 Nesse exemplo, as instruções são executadas na seguinte ordem:
 
-1. Armazenar o número de indivíduos.
-2. Armazenar a área amostrada.
-3. Dividir o número de indivíduos pela área.
-4. Exibir o resultado.
+1.  Armazenar o número de indivíduos.
+2.  Armazenar a área amostrada.
+3.  Dividir o número de indivíduos pela área.
+4.  Exibir o resultado.
 
 A densidade populacional calculada é de 5 indivíduos por hectare.
 
@@ -78,7 +78,7 @@ flowchart TD
 
 # Estruturas de decisão
 
-As **estruturas de decisão** permitem que um algoritmo escolha quais instruções executar de acordo com uma **condição**. Em R, as principais estruturas de decisão são `if`, `if...else` e `if...else if...else`. 
+As **estruturas de decisão** permitem que um algoritmo escolha quais instruções executar de acordo com uma **condição**. Em R, as principais estruturas de decisão são `if`, `if...else` e `if...else if...else`.
 
 As condições normalmente utilizam operadores relacionais e lógicos, que produzem resultados `TRUE` ou `FALSE`. Caso não se lembre do que são e quais são os principais operadores relacionais e lógicos em R volte para [esta seção](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula1_/#operadores-relacionais).
 
@@ -88,7 +88,7 @@ A estrutura `if` executa um bloco de código somente quando determinada condiç�
 
 Sintaxe:
 
-```r
+``` r
 if (condicao) {
   # Instruções executadas se a condição for TRUE
 }
@@ -112,7 +112,7 @@ A estrutura `if...else` permite escolher entre dois caminhos: um quando a condi�
 
 Sintaxe:
 
-```r
+``` r
 if (condicao) {
   # Instruções se TRUE
 } else {
@@ -154,9 +154,9 @@ if (riqueza < 5) {
 
 Nesse exemplo:
 
-- Riqueza menor que 5: baixa.
-- Riqueza maior ou igual a 5 e menor que 15: intermediária.
-- Riqueza maior ou igual a 15: elevada.
+-   Riqueza menor que 5: baixa.
+-   Riqueza maior ou igual a 5 e menor que 15: intermediária.
+-   Riqueza maior ou igual a 15: elevada.
 
 O programa verifica as condições na ordem em que foram escritas e executa somente o primeiro bloco cuja condição seja verdadeira.
 
@@ -179,7 +179,7 @@ flowchart TD
 Os operadores relacionais e lógicos permitem construir condições mais elaboradas.
 
 | Operador em R | Significado | Exemplo |
-|:--|:--|:--|
+|:-----------------------|:-----------------------|:-----------------------|
 | `>` | Maior que | `x > 10` |
 | `<` | Menor que | `x < 10` |
 | `>=` | Maior ou igual a | `x >= 10` |
@@ -215,13 +215,13 @@ As **estruturas de repetição** permitem executar um conjunto de instruções v
 
 Em R, as principais estruturas de repetição são `for`, `while` e `repeat`.
 
-## 3.1. Estrutura `for`
+## Estrutura `for`
 
 A estrutura `for` é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.
 
 Sintaxe:
 
-```r
+``` r
 for (variavel in sequencia) {
   # Instruções que serão repetidas
 }
@@ -243,9 +243,9 @@ O programa exibirá a abundância de cada parcela, uma de cada vez.
 
 Nesse exemplo:
 
-- `abundancias` é um vetor com os dados.
-- `i` indica a posição do elemento que será acessado.
-- `abundancias[i]` retorna o valor armazenado naquela posição.
+-   `abundancias` é um vetor com os dados.
+-   `i` indica a posição do elemento que será acessado.
+-   `abundancias[i]` retorna o valor armazenado naquela posição.
 
 Esse mesmo código pode ser escrito da seguinte maneira:
 
@@ -277,13 +277,13 @@ A cada repetição, o programa acrescenta a abundância da parcela atual ao tota
 
 O resultado final é 72 indivíduos.
 
-## 3.2. Estrutura `while`
+## Estrutura `while`
 
 A estrutura `while` repete um bloco de instruções **enquanto uma condição for verdadeira**.
 
 Sintaxe:
 
-```r
+``` r
 while (condicao) {
   # Instruções repetidas
 }
@@ -313,13 +313,13 @@ Nesse exemplo, o resultado será 45, pois a soma passa de 30 ao incluir o tercei
 
 Observe que a variável `i` é incrementada a cada repetição. Sem essa atualização, o programa poderia continuar indefinidamente se a condição permanecesse verdadeira.
 
-## 3.3. Estrutura `repeat`
+## Estrutura `repeat`
 
 A estrutura `repeat` executa um bloco de instruções repetidamente até que um comando `break` interrompa o processo.
 
 Sintaxe:
 
-```r
+``` r
 repeat {
   # Instruções repetidas
 
@@ -373,10 +373,9 @@ flowchart TD
 # Comparação entre as estruturas
 
 | Estrutura | Objetivo | Quando utilizar |
-|:--|:--|:--|
+|:-----------------------|:-----------------------|:-----------------------|
 | Sequencial | Executar instruções em uma ordem definida | Quando todas as operações devem ser executadas em sequência |
-| `if` | Execut
-
+| `if` | Execut |  |
 
 # Slides da aula
 

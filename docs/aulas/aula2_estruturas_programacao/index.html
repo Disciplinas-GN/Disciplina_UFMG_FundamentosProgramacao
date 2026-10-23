@@ -8,7 +8,7 @@
 
 <meta name="author" content="Gabriel Nakamura">
 
-<title>Aula 2 - estruturas primitivas de programação – Fundamentos de programação para Ciências Biológicas</title>
+<title>Aula 2 - estruturas de programação (Controle) – Fundamentos de programação para Ciências Biológicas</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -285,7 +285,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_/index.html">Aula 2 - Estruturas de programação</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_estruturas_programacao/index.html">Aula 2 - Estruturas de programação</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -361,13 +361,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../aulas/aula1_/index.html" class="sidebar-item-text sidebar-link">
+  <a href="../../aulas/aula1_algoritmos_logica/index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Aula 1 - Algoritmos e lógica de programação</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../aulas/aula2_/index.html" class="sidebar-item-text sidebar-link active">
+  <a href="../../aulas/aula2_estruturas_programacao/index.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Aula 2 - Estruturas de programação</span></a>
   </div>
 </li>
@@ -417,12 +417,29 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Tutoriais</span></a>
+ <span class="menu-text">Resoluções das listas</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
       <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../aulas/resolucoes_lista0/index.qmd" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Resoluções - algoritmos e lógica</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Tutoriais</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../aulas/tutoriais/listas_no_github/" class="sidebar-item-text sidebar-link">
@@ -475,16 +492,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul></li>
   <li><a href="#estruturas-de-repetição" id="toc-estruturas-de-repetição" class="nav-link" data-scroll-target="#estruturas-de-repetição"><span class="header-section-number">3</span> Estruturas de repetição</a>
   <ul class="collapse">
-  <li><a href="#estrutura-for" id="toc-estrutura-for" class="nav-link" data-scroll-target="#estrutura-for"><span class="header-section-number">3.1</span> 3.1. Estrutura <code>for</code></a>
+  <li><a href="#estrutura-for" id="toc-estrutura-for" class="nav-link" data-scroll-target="#estrutura-for"><span class="header-section-number">3.1</span> Estrutura <code>for</code></a>
   <ul class="collapse">
   <li><a href="#exemplo-1-contar-indivíduos-em-parcelas" id="toc-exemplo-1-contar-indivíduos-em-parcelas" class="nav-link" data-scroll-target="#exemplo-1-contar-indivíduos-em-parcelas"><span class="header-section-number">3.1.1</span> Exemplo 1: contar indivíduos em parcelas</a></li>
   <li><a href="#exemplo-2-calcular-o-total-de-indivíduos" id="toc-exemplo-2-calcular-o-total-de-indivíduos" class="nav-link" data-scroll-target="#exemplo-2-calcular-o-total-de-indivíduos"><span class="header-section-number">3.1.2</span> Exemplo 2: calcular o total de indivíduos</a></li>
   </ul></li>
-  <li><a href="#estrutura-while" id="toc-estrutura-while" class="nav-link" data-scroll-target="#estrutura-while"><span class="header-section-number">3.2</span> 3.2. Estrutura <code>while</code></a>
+  <li><a href="#estrutura-while" id="toc-estrutura-while" class="nav-link" data-scroll-target="#estrutura-while"><span class="header-section-number">3.2</span> Estrutura <code>while</code></a>
   <ul class="collapse">
   <li><a href="#exemplo-acumular-abundâncias-até-atingir-um-limite" id="toc-exemplo-acumular-abundâncias-até-atingir-um-limite" class="nav-link" data-scroll-target="#exemplo-acumular-abundâncias-até-atingir-um-limite"><span class="header-section-number">3.2.1</span> Exemplo: acumular abundâncias até atingir um limite</a></li>
   </ul></li>
-  <li><a href="#estrutura-repeat" id="toc-estrutura-repeat" class="nav-link" data-scroll-target="#estrutura-repeat"><span class="header-section-number">3.3</span> 3.3. Estrutura <code>repeat</code></a>
+  <li><a href="#estrutura-repeat" id="toc-estrutura-repeat" class="nav-link" data-scroll-target="#estrutura-repeat"><span class="header-section-number">3.3</span> Estrutura <code>repeat</code></a>
   <ul class="collapse">
   <li><a href="#exemplo-acumular-abundâncias" id="toc-exemplo-acumular-abundâncias" class="nav-link" data-scroll-target="#exemplo-acumular-abundâncias"><span class="header-section-number">3.3.1</span> Exemplo: acumular abundâncias</a></li>
   </ul></li>
@@ -499,9 +516,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_/index.html">Aula 2 - Estruturas de programação</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula2_estruturas_programacao/index.html">Aula 2 - Estruturas de programação</a></li></ol></nav>
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">Aula 2 - estruturas primitivas de programação</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<div class="quarto-title-block"><div><h1 class="title">Aula 2 - estruturas de programação (Controle)</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
 </div>
 
 
@@ -798,7 +815,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>As <strong>estruturas de repetição</strong> permitem executar um conjunto de instruções várias vezes, evitando a necessidade de escrever o mesmo código repetidamente.</p>
 <p>Em R, as principais estruturas de repetição são <code>for</code>, <code>while</code> e <code>repeat</code>.</p>
 <section id="estrutura-for" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="estrutura-for"><span class="header-section-number">3.1</span> 3.1. Estrutura <code>for</code></h2>
+<h2 data-number="3.1" class="anchored" data-anchor-id="estrutura-for"><span class="header-section-number">3.1</span> Estrutura <code>for</code></h2>
 <p>A estrutura <code>for</code> é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.</p>
 <p>Sintaxe:</p>
 <div class="sourceCode" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (variavel <span class="cf">in</span> sequencia) {</span>
@@ -866,7 +883,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 </section>
 <section id="estrutura-while" class="level2" data-number="3.2">
-<h2 data-number="3.2" class="anchored" data-anchor-id="estrutura-while"><span class="header-section-number">3.2</span> 3.2. Estrutura <code>while</code></h2>
+<h2 data-number="3.2" class="anchored" data-anchor-id="estrutura-while"><span class="header-section-number">3.2</span> Estrutura <code>while</code></h2>
 <p>A estrutura <code>while</code> repete um bloco de instruções <strong>enquanto uma condição for verdadeira</strong>.</p>
 <p>Sintaxe:</p>
 <div class="sourceCode" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> (condicao) {</span>
@@ -897,7 +914,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 </section>
 <section id="estrutura-repeat" class="level2" data-number="3.3">
-<h2 data-number="3.3" class="anchored" data-anchor-id="estrutura-repeat"><span class="header-section-number">3.3</span> 3.3. Estrutura <code>repeat</code></h2>
+<h2 data-number="3.3" class="anchored" data-anchor-id="estrutura-repeat"><span class="header-section-number">3.3</span> Estrutura <code>repeat</code></h2>
 <p>A estrutura <code>repeat</code> executa um bloco de instruções repetidamente até que um comando <code>break</code> interrompa o processo.</p>
 <p>Sintaxe:</p>
 <div class="sourceCode" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="cf">repeat</span> {</span>
@@ -990,7 +1007,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="slides-da-aula" class="level1" data-number="5">
 <h1 data-number="5"><span class="header-section-number">5</span> Slides da aula</h1>
 <p>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</p>
-<p><a href="../../aulas/aula2_/slides.html">Tela cheia 📺</a></p>
+<p><a href="../../aulas/aula2_estruturas_programacao/slides.html">Tela cheia 📺</a></p>
 <!-- ```{=html} -->
 <!-- <iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe> -->
 <!-- ``` -->
@@ -1465,7 +1482,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   });
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="sourceCode" id="cb28" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Aula 2 - estruturas primitivas de programação"</span></span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Aula 2 - estruturas de programação (Controle)"</span></span>
 <span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> Gabriel Nakamura</span></span>
 <span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
 <span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
@@ -1506,10 +1523,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-42"><a href="#cb28-42" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-43"><a href="#cb28-43" aria-hidden="true" tabindex="-1"></a>Nesse exemplo, as instruções são executadas na seguinte ordem:</span>
 <span id="cb28-44"><a href="#cb28-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-45"><a href="#cb28-45" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Armazenar o número de indivíduos.</span>
-<span id="cb28-46"><a href="#cb28-46" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>Armazenar a área amostrada.</span>
-<span id="cb28-47"><a href="#cb28-47" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>Dividir o número de indivíduos pela área.</span>
-<span id="cb28-48"><a href="#cb28-48" aria-hidden="true" tabindex="-1"></a><span class="ss">4. </span>Exibir o resultado.</span>
+<span id="cb28-45"><a href="#cb28-45" aria-hidden="true" tabindex="-1"></a><span class="ss">1.  </span>Armazenar o número de indivíduos.</span>
+<span id="cb28-46"><a href="#cb28-46" aria-hidden="true" tabindex="-1"></a><span class="ss">2.  </span>Armazenar a área amostrada.</span>
+<span id="cb28-47"><a href="#cb28-47" aria-hidden="true" tabindex="-1"></a><span class="ss">3.  </span>Dividir o número de indivíduos pela área.</span>
+<span id="cb28-48"><a href="#cb28-48" aria-hidden="true" tabindex="-1"></a><span class="ss">4.  </span>Exibir o resultado.</span>
 <span id="cb28-49"><a href="#cb28-49" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-50"><a href="#cb28-50" aria-hidden="true" tabindex="-1"></a>A densidade populacional calculada é de 5 indivíduos por hectare.</span>
 <span id="cb28-51"><a href="#cb28-51" aria-hidden="true" tabindex="-1"></a></span>
@@ -1544,7 +1561,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-84"><a href="#cb28-84" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-85"><a href="#cb28-85" aria-hidden="true" tabindex="-1"></a><span class="fu"># Estruturas de decisão</span></span>
 <span id="cb28-86"><a href="#cb28-86" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-87"><a href="#cb28-87" aria-hidden="true" tabindex="-1"></a>As **estruturas de decisão** permitem que um algoritmo escolha quais instruções executar de acordo com uma **condição**. Em R, as principais estruturas de decisão são <span class="in">`if`</span>, <span class="in">`if...else`</span> e <span class="in">`if...else if...else`</span>. </span>
+<span id="cb28-87"><a href="#cb28-87" aria-hidden="true" tabindex="-1"></a>As **estruturas de decisão** permitem que um algoritmo escolha quais instruções executar de acordo com uma **condição**. Em R, as principais estruturas de decisão são <span class="in">`if`</span>, <span class="in">`if...else`</span> e <span class="in">`if...else if...else`</span>.</span>
 <span id="cb28-88"><a href="#cb28-88" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-89"><a href="#cb28-89" aria-hidden="true" tabindex="-1"></a>As condições normalmente utilizam operadores relacionais e lógicos, que produzem resultados <span class="in">`TRUE`</span> ou <span class="in">`FALSE`</span>. Caso não se lembre do que são e quais são os principais operadores relacionais e lógicos em R volte para <span class="co">[</span><span class="ot">esta seção</span><span class="co">](https://gabrielnakamura.github.io/Disciplina_UFMG_FundamentosProgramacao/aulas/aula1_/#operadores-relacionais)</span>.</span>
 <span id="cb28-90"><a href="#cb28-90" aria-hidden="true" tabindex="-1"></a></span>
@@ -1554,7 +1571,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-94"><a href="#cb28-94" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-95"><a href="#cb28-95" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
 <span id="cb28-96"><a href="#cb28-96" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-97"><a href="#cb28-97" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-97"><a href="#cb28-97" aria-hidden="true" tabindex="-1"></a><span class="in">``` r</span></span>
 <span id="cb28-98"><a href="#cb28-98" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (condicao) {</span>
 <span id="cb28-99"><a href="#cb28-99" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções executadas se a condição for TRUE</span></span>
 <span id="cb28-100"><a href="#cb28-100" aria-hidden="true" tabindex="-1"></a>}</span>
@@ -1578,7 +1595,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-120"><a href="#cb28-120" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-121"><a href="#cb28-121" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
 <span id="cb28-122"><a href="#cb28-122" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-123"><a href="#cb28-123" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-123"><a href="#cb28-123" aria-hidden="true" tabindex="-1"></a><span class="in">``` r</span></span>
 <span id="cb28-124"><a href="#cb28-124" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (condicao) {</span>
 <span id="cb28-125"><a href="#cb28-125" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções se TRUE</span></span>
 <span id="cb28-126"><a href="#cb28-126" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
@@ -1620,9 +1637,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-166"><a href="#cb28-166" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-167"><a href="#cb28-167" aria-hidden="true" tabindex="-1"></a>Nesse exemplo:</span>
 <span id="cb28-168"><a href="#cb28-168" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-169"><a href="#cb28-169" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Riqueza menor que 5: baixa.</span>
-<span id="cb28-170"><a href="#cb28-170" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Riqueza maior ou igual a 5 e menor que 15: intermediária.</span>
-<span id="cb28-171"><a href="#cb28-171" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Riqueza maior ou igual a 15: elevada.</span>
+<span id="cb28-169"><a href="#cb28-169" aria-hidden="true" tabindex="-1"></a><span class="ss">-   </span>Riqueza menor que 5: baixa.</span>
+<span id="cb28-170"><a href="#cb28-170" aria-hidden="true" tabindex="-1"></a><span class="ss">-   </span>Riqueza maior ou igual a 5 e menor que 15: intermediária.</span>
+<span id="cb28-171"><a href="#cb28-171" aria-hidden="true" tabindex="-1"></a><span class="ss">-   </span>Riqueza maior ou igual a 15: elevada.</span>
 <span id="cb28-172"><a href="#cb28-172" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-173"><a href="#cb28-173" aria-hidden="true" tabindex="-1"></a>O programa verifica as condições na ordem em que foram escritas e executa somente o primeiro bloco cuja condição seja verdadeira.</span>
 <span id="cb28-174"><a href="#cb28-174" aria-hidden="true" tabindex="-1"></a></span>
@@ -1645,7 +1662,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-193"><a href="#cb28-193" aria-hidden="true" tabindex="-1"></a>Os operadores relacionais e lógicos permitem construir condições mais elaboradas.</span>
 <span id="cb28-194"><a href="#cb28-194" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-195"><a href="#cb28-195" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Operador em R <span class="pp">|</span> Significado <span class="pp">|</span> Exemplo <span class="pp">|</span></span>
-<span id="cb28-196"><a href="#cb28-196" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span></span>
+<span id="cb28-196"><a href="#cb28-196" aria-hidden="true" tabindex="-1"></a><span class="pp">|:-----------------------|:-----------------------|:-----------------------|</span></span>
 <span id="cb28-197"><a href="#cb28-197" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&gt;`</span> <span class="pp">|</span> Maior que <span class="pp">|</span> <span class="in">`x &gt; 10`</span> <span class="pp">|</span></span>
 <span id="cb28-198"><a href="#cb28-198" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&lt;`</span> <span class="pp">|</span> Menor que <span class="pp">|</span> <span class="in">`x &lt; 10`</span> <span class="pp">|</span></span>
 <span id="cb28-199"><a href="#cb28-199" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`&gt;=`</span> <span class="pp">|</span> Maior ou igual a <span class="pp">|</span> <span class="in">`x &gt;= 10`</span> <span class="pp">|</span></span>
@@ -1681,13 +1698,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-231"><a href="#cb28-231" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-232"><a href="#cb28-232" aria-hidden="true" tabindex="-1"></a>Em R, as principais estruturas de repetição são <span class="in">`for`</span>, <span class="in">`while`</span> e <span class="in">`repeat`</span>.</span>
 <span id="cb28-233"><a href="#cb28-233" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-234"><a href="#cb28-234" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3.1. Estrutura `for`</span></span>
+<span id="cb28-234"><a href="#cb28-234" aria-hidden="true" tabindex="-1"></a><span class="fu">## Estrutura `for`</span></span>
 <span id="cb28-235"><a href="#cb28-235" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-236"><a href="#cb28-236" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`for`</span> é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.</span>
 <span id="cb28-237"><a href="#cb28-237" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-238"><a href="#cb28-238" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
 <span id="cb28-239"><a href="#cb28-239" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-240"><a href="#cb28-240" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-240"><a href="#cb28-240" aria-hidden="true" tabindex="-1"></a><span class="in">``` r</span></span>
 <span id="cb28-241"><a href="#cb28-241" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (variavel <span class="cf">in</span> sequencia) {</span>
 <span id="cb28-242"><a href="#cb28-242" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções que serão repetidas</span></span>
 <span id="cb28-243"><a href="#cb28-243" aria-hidden="true" tabindex="-1"></a>}</span>
@@ -1709,9 +1726,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-261"><a href="#cb28-261" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-262"><a href="#cb28-262" aria-hidden="true" tabindex="-1"></a>Nesse exemplo:</span>
 <span id="cb28-263"><a href="#cb28-263" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-264"><a href="#cb28-264" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="in">`abundancias`</span> é um vetor com os dados.</span>
-<span id="cb28-265"><a href="#cb28-265" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="in">`i`</span> indica a posição do elemento que será acessado.</span>
-<span id="cb28-266"><a href="#cb28-266" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="in">`abundancias[i]`</span> retorna o valor armazenado naquela posição.</span>
+<span id="cb28-264"><a href="#cb28-264" aria-hidden="true" tabindex="-1"></a><span class="ss">-   </span><span class="in">`abundancias`</span> é um vetor com os dados.</span>
+<span id="cb28-265"><a href="#cb28-265" aria-hidden="true" tabindex="-1"></a><span class="ss">-   </span><span class="in">`i`</span> indica a posição do elemento que será acessado.</span>
+<span id="cb28-266"><a href="#cb28-266" aria-hidden="true" tabindex="-1"></a><span class="ss">-   </span><span class="in">`abundancias[i]`</span> retorna o valor armazenado naquela posição.</span>
 <span id="cb28-267"><a href="#cb28-267" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-268"><a href="#cb28-268" aria-hidden="true" tabindex="-1"></a>Esse mesmo código pode ser escrito da seguinte maneira:</span>
 <span id="cb28-269"><a href="#cb28-269" aria-hidden="true" tabindex="-1"></a></span>
@@ -1743,13 +1760,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-299"><a href="#cb28-299" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-300"><a href="#cb28-300" aria-hidden="true" tabindex="-1"></a>O resultado final é 72 indivíduos.</span>
 <span id="cb28-301"><a href="#cb28-301" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-302"><a href="#cb28-302" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3.2. Estrutura `while`</span></span>
+<span id="cb28-302"><a href="#cb28-302" aria-hidden="true" tabindex="-1"></a><span class="fu">## Estrutura `while`</span></span>
 <span id="cb28-303"><a href="#cb28-303" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-304"><a href="#cb28-304" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`while`</span> repete um bloco de instruções **enquanto uma condição for verdadeira**.</span>
 <span id="cb28-305"><a href="#cb28-305" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-306"><a href="#cb28-306" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
 <span id="cb28-307"><a href="#cb28-307" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-308"><a href="#cb28-308" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-308"><a href="#cb28-308" aria-hidden="true" tabindex="-1"></a><span class="in">``` r</span></span>
 <span id="cb28-309"><a href="#cb28-309" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> (condicao) {</span>
 <span id="cb28-310"><a href="#cb28-310" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções repetidas</span></span>
 <span id="cb28-311"><a href="#cb28-311" aria-hidden="true" tabindex="-1"></a>}</span>
@@ -1779,13 +1796,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-337"><a href="#cb28-337" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-338"><a href="#cb28-338" aria-hidden="true" tabindex="-1"></a>Observe que a variável <span class="in">`i`</span> é incrementada a cada repetição. Sem essa atualização, o programa poderia continuar indefinidamente se a condição permanecesse verdadeira.</span>
 <span id="cb28-339"><a href="#cb28-339" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-340"><a href="#cb28-340" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3.3. Estrutura `repeat`</span></span>
+<span id="cb28-340"><a href="#cb28-340" aria-hidden="true" tabindex="-1"></a><span class="fu">## Estrutura `repeat`</span></span>
 <span id="cb28-341"><a href="#cb28-341" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-342"><a href="#cb28-342" aria-hidden="true" tabindex="-1"></a>A estrutura <span class="in">`repeat`</span> executa um bloco de instruções repetidamente até que um comando <span class="in">`break`</span> interrompa o processo.</span>
 <span id="cb28-343"><a href="#cb28-343" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-344"><a href="#cb28-344" aria-hidden="true" tabindex="-1"></a>Sintaxe:</span>
 <span id="cb28-345"><a href="#cb28-345" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-346"><a href="#cb28-346" aria-hidden="true" tabindex="-1"></a><span class="in">```r</span></span>
+<span id="cb28-346"><a href="#cb28-346" aria-hidden="true" tabindex="-1"></a><span class="in">``` r</span></span>
 <span id="cb28-347"><a href="#cb28-347" aria-hidden="true" tabindex="-1"></a><span class="cf">repeat</span> {</span>
 <span id="cb28-348"><a href="#cb28-348" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instruções repetidas</span></span>
 <span id="cb28-349"><a href="#cb28-349" aria-hidden="true" tabindex="-1"></a></span>
@@ -1839,22 +1856,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb28-401"><a href="#cb28-401" aria-hidden="true" tabindex="-1"></a><span class="fu"># Comparação entre as estruturas</span></span>
 <span id="cb28-402"><a href="#cb28-402" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-403"><a href="#cb28-403" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Estrutura <span class="pp">|</span> Objetivo <span class="pp">|</span> Quando utilizar <span class="pp">|</span></span>
-<span id="cb28-404"><a href="#cb28-404" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span>:--<span class="pp">|</span></span>
+<span id="cb28-404"><a href="#cb28-404" aria-hidden="true" tabindex="-1"></a><span class="pp">|:-----------------------|:-----------------------|:-----------------------|</span></span>
 <span id="cb28-405"><a href="#cb28-405" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Sequencial <span class="pp">|</span> Executar instruções em uma ordem definida <span class="pp">|</span> Quando todas as operações devem ser executadas em sequência <span class="pp">|</span></span>
-<span id="cb28-406"><a href="#cb28-406" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`if`</span> <span class="pp">|</span> Execut</span>
+<span id="cb28-406"><a href="#cb28-406" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`if`</span> <span class="pp">|</span> Execut <span class="pp">|</span>  <span class="pp">|</span></span>
 <span id="cb28-407"><a href="#cb28-407" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-408"><a href="#cb28-408" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-409"><a href="#cb28-409" aria-hidden="true" tabindex="-1"></a><span class="fu"># Slides da aula</span></span>
-<span id="cb28-410"><a href="#cb28-410" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-411"><a href="#cb28-411" aria-hidden="true" tabindex="-1"></a>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</span>
-<span id="cb28-412"><a href="#cb28-412" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-413"><a href="#cb28-413" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Tela cheia 📺</span><span class="co">](slides.qmd)</span></span>
-<span id="cb28-414"><a href="#cb28-414" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-415"><a href="#cb28-415" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ```{=html} --&gt;</span></span>
-<span id="cb28-416"><a href="#cb28-416" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-417"><a href="#cb28-417" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- &lt;iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"&gt;&lt;/iframe&gt; --&gt;</span></span>
-<span id="cb28-418"><a href="#cb28-418" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb28-419"><a href="#cb28-419" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ``` --&gt;</span></span>
+<span id="cb28-408"><a href="#cb28-408" aria-hidden="true" tabindex="-1"></a><span class="fu"># Slides da aula</span></span>
+<span id="cb28-409"><a href="#cb28-409" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-410"><a href="#cb28-410" aria-hidden="true" tabindex="-1"></a>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</span>
+<span id="cb28-411"><a href="#cb28-411" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-412"><a href="#cb28-412" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Tela cheia 📺</span><span class="co">](slides.qmd)</span></span>
+<span id="cb28-413"><a href="#cb28-413" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-414"><a href="#cb28-414" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ```{=html} --&gt;</span></span>
+<span id="cb28-415"><a href="#cb28-415" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-416"><a href="#cb28-416" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- &lt;iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"&gt;&lt;/iframe&gt; --&gt;</span></span>
+<span id="cb28-417"><a href="#cb28-417" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-418"><a href="#cb28-418" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ``` --&gt;</span></span>
 </code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
