@@ -1,218 +1,224 @@
 [
   {
-    "objectID": "aulas/aula0_preparacao_computadores/index.html",
-    "href": "aulas/aula0_preparacao_computadores/index.html",
-    "title": "Instruções iniciais para a disciplina",
-    "section": "",
-    "text": "Para que a disciplina ocorra de maneira mais suave para todos e todas, é necessário que alguns ajustes iniciais sejam feitos. Durante a disciplina iremos utilizar intensamente atividades práticas que envolvem a escrita e execução de códigos para resolução destes exercícios. Por isso, e para facilitar a entrega e compartilhamento destes exercícios, iremos utilizar algumas ferramentas externas ao moodle.\nApesar das ferramentas adicionais a nossa comunicação principal será feita via moodle.\nDe maneira resumida, você precisa seguir os seguintes passos:",
-    "crumbs": [
-      "Aulas",
-      "Aula 0 - Preparação para início da disciplina"
-    ]
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos-para-pacote-de-benefícios-de-estudantes",
-    "href": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos-para-pacote-de-benefícios-de-estudantes",
-    "title": "Instruções iniciais para a disciplina",
-    "section": "Pré-requisitos para pacote de benefícios de estudantes",
-    "text": "Pré-requisitos para pacote de benefícios de estudantes\nAntes de iniciar, certifique-se de ter em mãos:\n\nEmail Institucional: Acesso ao seu e-mail fornecido pela instituição de ensino (geralmente terminado em .edu.br ou domínio oficial da escola/universidade). Para a maioria isso corresponde ao email com domínio @ufmg\nComprovante de Vínculo: Foto ou PDF de um documento que comprove que você está matriculado no semestre atual. Exemplos válidos são: Carteirinha de estudante com data de validade visível, declaração de matrícula recente ou histórico escolar do período atual.\nDispositivo com Câmera: Celular ou computador com webcam (o GitHub pode exigir uma foto do seu comprovante enviada em tempo real).\n\n\nPasso 1: Criar uma Conta no GitHub\nSe você já possui uma conta pessoal no GitHub, pode pular para o Passo 2. Caso contrário, siga os passos abaixo:\n\nAcesse o site oficial: github.com.\nClique no botão “Sign up” (Cadastrar-se) no canto superior direito.\nInsira seu e-mail.\n\n\n\n\n\n\n\nDica\n\n\n\nDica Importante\nVocê pode usar seu e-mail pessoal para criar a conta principal e adicionar o e-mail institucional depois. Isso garante que você não perderá o acesso ao seu perfil após se formar ou quando seu vínculo com a UFMG acabar!\n\nCrie uma senha forte e escolha um username (nome de usuário) profissional (ex: nome-sobrenome).\nResponda ao desafio de verificação de segurança (captcha).\nDigite o código de verificação enviado para o seu e-mail.\n\n\n\n\n\nPasso 2: Vincular o E-mail Institucional à Conta\nPara validar seu status de estudante, seu e-mail acadêmico deve estar associado à sua conta do GitHub, para isso:\n\nFaça login na sua conta no GitHub.\nClique na sua foto de perfil (canto superior direito) e vá em Settings (Configurações).\nNo menu esquerdo, clique em Emails.\nEm Add email address, digite seu e-mail institucional e clique em Add.\nAcesse a caixa de entrada do seu e-mail acadêmico e clique no link de confirmação enviado pelo GitHub.\n\n\n\nPasso 3: Solicitar benefícios de estudante no Github\nCom a conta criada e o e-mail verificado, siga o processo de solicitação do pacote de benefícios:\n\nAcesse o portal de do GitHub: https://education.github.com/pack?ref=apidog.com\nEm “Select your academic status”, selecione a opção Student como seu status\nNa janela aberta, indique a insituição que você faz parte, selecione e confirme\nFaça um upload de um documento com foto que confirme seu status como estudante. Nesse momento você precisará permitir o uso da sua câmera pelo site. Certifique-se de que o seu nome completo, nome da instituição e data de validade/semestre atual estejam visíveis e legíveis.\nEnvie a inscrição e aguarde a aprovação\n\nA verificação pode levar de poucos minutos até alguns dias, dependendo da demanda e da clareza dos documentos enviados. Você receberá um e-mail informando se seu pedido foi aprovado ou se necessita de correções.\nEm caso de recusa verifique se o documento enviado tem a data do semestre atual, se o nome da escola bate exatamente com a sua seleção ou tente realizar o processo conectado na rede Wi-Fi da sua instituição (se disponível).\n\n\n\n\n\n\nImportante\n\n\n\nO Github será a plataforma que iremos utilizar para a realização de todas as atividades práticas, por isso a importância de realizar esse cadastro antes do início das aulas",
-    "crumbs": [
-      "Aulas",
-      "Aula 0 - Preparação para início da disciplina"
-    ]
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/index.html#como-iniciar-o-seu-codespaces",
-    "href": "aulas/aula0_preparacao_computadores/index.html#como-iniciar-o-seu-codespaces",
-    "title": "Instruções iniciais para a disciplina",
-    "section": "Como iniciar o seu codespaces",
-    "text": "Como iniciar o seu codespaces\nComo ele funciona na prática durante o curso?\n\nA partir de um repositório modelo disponibilizado no GitHub. Você clica no botão verde Code, na aba Codespaces clique em Create codespace on main, como mostrado na imagem abaixo:\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\nAceitem o convite nesse link para realizar esse procedimento.\n\nEm poucos segundos (pode demorar mais ou menos dependendo da conexão de internet), uma tela exatamente igual ao VS Code se abre no navegador. Todas as linguagens, ferramentas, extensões e arquivos necessários para as aulas e tarefas já vêm instalados e testados. A partir daqui basta iniciar os seus códigos e exercícios\nSeu progresso fica salvo na nuvem. Se você começar um trabalho no laboratório da universidade, pode fechá-lo e continuar exatamente de onde parou na sua casa. Ou abri-lô de novo quando quiser retomar o trabalho. Para abrir novamente o codespaces basta seguir os passos da indicados no passo 1 mas agora você verá um nome para o codespaces, basta clicar nele que será iniciado\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\n\n\n\n\n\n\nImportante\n\n\n\nVocê fará esse processo de configuração apenas uma vez. Isso pode ser feito a partir de qualquer computador, inclusive o seu pessoal. O importante é que isso seja feito antes do início das aulas. Uma vez realizado esse procedimento basta abrir o codespace em qualquer outro computador a partir do repositório do Github como indicado no passo um, com a diferença que ao invés de criar um novo Codespaces, iremos apenas abrir o que já existe",
-    "crumbs": [
-      "Aulas",
-      "Aula 0 - Preparação para início da disciplina"
-    ]
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/index.html#slides-da-aula-e-arquivos-de-apoio",
-    "href": "aulas/aula0_preparacao_computadores/index.html#slides-da-aula-e-arquivos-de-apoio",
-    "title": "Instruções iniciais para a disciplina",
-    "section": "Slides da aula e arquivos de apoio",
-    "text": "Slides da aula e arquivos de apoio\nAqui você encontra os slides apresentados em aula sobre esse tópico\n\n\n\n\nAbrir o PDF em uma nova página",
-    "crumbs": [
-      "Aulas",
-      "Aula 0 - Preparação para início da disciplina"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html",
-    "href": "aulas/aula2_estruturas_programacao/index.html",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "",
-    "text": "Nesta seção você encontrará uma breve explicação para aquilo que chamamos de estruturas de programação. Segundo Bohm e Jacopini (1996) essas estruturas permitem a criação de qualquer algoritmo possível de ser implementado em um computador. Portanto, essa seção tem grande importância para todos os conteúdos que veremos posteriormente, bem como para a criação dos algoritmos que iremos criar daqui em diante. A partir daqui começaremos a utilizar o R como a linguagem para expressar os comandos desejados.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#exemplo-1-calcular-a-densidade-populacional",
-    "href": "aulas/aula2_estruturas_programacao/index.html#exemplo-1-calcular-a-densidade-populacional",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "1.1 Exemplo 1: calcular a densidade populacional",
-    "text": "1.1 Exemplo 1: calcular a densidade populacional\nImagine que queremos calcular a densidade de uma população de animais em uma determinada área.\n\n# Número de indivíduos observados\nindividuos &lt;- 150\n\n# Área amostrada em hectares\narea &lt;- 30\n\n# Calcular a densidade populacional\ndensidade &lt;- individuos / area\n\n# Exibir o resultado\ndensidade\n\n[1] 5\n\n\nNesse exemplo, as instruções são executadas na seguinte ordem:\n\nArmazenar o número de indivíduos.\nArmazenar a área amostrada.\nDividir o número de indivíduos pela área.\nExibir o resultado.\n\nA densidade populacional calculada é de 5 indivíduos por hectare.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#exemplo-2-calcular-a-média-de-abundância",
-    "href": "aulas/aula2_estruturas_programacao/index.html#exemplo-2-calcular-a-média-de-abundância",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "1.2 Exemplo 2: calcular a média de abundância",
-    "text": "1.2 Exemplo 2: calcular a média de abundância\n\n# Abundância de indivíduos em três parcelas\nparcela_1 &lt;- 12\nparcela_2 &lt;- 18\nparcela_3 &lt;- 15\n\n# Calcular a média\nmedia &lt;- (parcela_1 + parcela_2 + parcela_3) / 3\n\n# Exibir o resultado\nmedia\n\n[1] 15\n\n\nAs operações são realizadas sequencialmente, sem que o programa precise escolher entre alternativas.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-sequencial",
-    "href": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-sequencial",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "1.3 Fluxograma de uma estrutura sequencial",
-    "text": "1.3 Fluxograma de uma estrutura sequencial\nUma estrutura sequincial pode ser representada pelo seguinte fluxograma geral:\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler os dados/]\n    B --&gt; C[Realizar os cálculos]\n    C --&gt; D[/Exibir o resultado/]\n    D --&gt; E([Fim])",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-if",
-    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-if",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "2.1 Estrutura if",
-    "text": "2.1 Estrutura if\nA estrutura if executa um bloco de código somente quando determinada condição é verdadeira.\nSintaxe:\nif (condicao) {\n  # Instruções executadas se a condição for TRUE\n}\n\n2.1.1 Exemplo: verificar uma abundância\n\nabundancia &lt;- 25\n\nif (abundancia &gt; 20) {\n  print(\"Abundância elevada\")\n}\n\n[1] \"Abundância elevada\"\n\n\nComo a abundância é maior que 20 (TRUE), a mensagem será exibida. Caso contrário (FALSE), nenhuma instrução dentro do bloco será executada.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else",
-    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "2.2 2.2. Estrutura if...else",
-    "text": "2.2 2.2. Estrutura if...else\nA estrutura if...else permite escolher entre dois caminhos: um quando a condição é verdadeira e outro quando ela é falsa.\nSintaxe:\nif (condicao) {\n  # Instruções se TRUE\n} else {\n  # Instruções se FALSE\n}\n\n2.2.1 Exemplo: classificar uma espécie\n\nindividuos &lt;- 8\n\nif (individuos &gt;= 10) {\n  print(\"Espécie abundante\")\n} else {\n  print(\"Espécie pouco abundante\")\n}\n\n[1] \"Espécie pouco abundante\"\n\n\nComo o número de indivíduos é menor que 10, o programa exibirá \"Espécie pouco abundante\".",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else-if...else",
-    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else-if...else",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "2.3 Estrutura if...else if...else",
-    "text": "2.3 Estrutura if...else if...else\nQuando existem mais de duas possibilidades, podemos utilizar else if para avaliar condições adicionais.\n\n2.3.1 Exemplo: classificar a riqueza de espécies\n\nriqueza &lt;- 12\n\nif (riqueza &lt; 5) {\n  print(\"Riqueza baixa\")\n} else if (riqueza &lt; 15) {\n  print(\"Riqueza intermediária\")\n} else {\n  print(\"Riqueza elevada\")\n}\n\n[1] \"Riqueza intermediária\"\n\n\nNesse exemplo:\n\nRiqueza menor que 5: baixa.\nRiqueza maior ou igual a 5 e menor que 15: intermediária.\nRiqueza maior ou igual a 15: elevada.\n\nO programa verifica as condições na ordem em que foram escritas e executa somente o primeiro bloco cuja condição seja verdadeira.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-decisão",
-    "href": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-decisão",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "2.4 Fluxograma de uma estrutura de decisão",
-    "text": "2.4 Fluxograma de uma estrutura de decisão\nAs estruturas de decisão podem ser representadas da seguinte forma, em um fluxograma. Lembre-se que para resolver a lista 1 de exercícios vocês já utilizaram esse tipo de estrutura.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler a abundância/]\n    B --&gt; C{Abundância maior que 20?}\n    C --&gt;|Sim| D[/Exibir \"Elevada\"/]\n    C --&gt;|Não| E[/Exibir \"Baixa ou igual a 20\"/]\n    D --&gt; F([Fim])\n    E --&gt; F",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#operadores-utilizados-nas-condições",
-    "href": "aulas/aula2_estruturas_programacao/index.html#operadores-utilizados-nas-condições",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "2.5 Operadores utilizados nas condições",
-    "text": "2.5 Operadores utilizados nas condições\nOs operadores relacionais e lógicos permitem construir condições mais elaboradas.\n\n\n\n\n\n\n\n\nOperador em R\nSignificado\nExemplo\n\n\n\n\n&gt;\nMaior que\nx &gt; 10\n\n\n&lt;\nMenor que\nx &lt; 10\n\n\n&gt;=\nMaior ou igual a\nx &gt;= 10\n\n\n&lt;=\nMenor ou igual a\nx &lt;= 10\n\n\n==\nIgual a\nx == 10\n\n\n!=\nDiferente de\nx != 10\n\n\n&\nE lógico, elemento a elemento\nx &gt; 5 & x &lt; 20\n\n\n|\nOU lógico, elemento a elemento\nx &lt; 5 | x &gt; 20\n\n\n!\nNegação lógica\n!(x &gt; 10)\n\n\n&&\nE lógico, considerando o primeiro elemento\nx &gt; 5 && y &lt; 20\n\n\n||\nOU lógico, considerando o primeiro elemento\nx &lt; 5 || y &gt; 20\n\n\n\n\n2.5.1 Exemplo: combinar condições\n\ntemperatura &lt;- 25\numidade &lt;- 70\n\nif (temperatura &gt; 20 && umidade &gt; 60) {\n  print(\"Condições favoráveis\")\n} else {\n  print(\"Condições não atendem aos critérios\")\n}\n\n[1] \"Condições favoráveis\"\n\n\nO programa exibirá \"Condições favoráveis\" somente se as duas condições forem verdadeiras.\nAtenção: em R, & e | são usados frequentemente para avaliar vetores elemento a elemento. Já && e || são apropriados para condições de decisão que precisam avaliar apenas o primeiro elemento lógico.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-for",
-    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-for",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "3.1 Estrutura for",
-    "text": "3.1 Estrutura for\nA estrutura for é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.\nSintaxe:\nfor (variavel in sequencia) {\n  # Instruções que serão repetidas\n}\nA cada repetição, a variável assume o próximo valor da sequência.\n\n3.1.1 Exemplo 1: contar indivíduos em parcelas\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\nfor (i in 1:length(abundancias)) {\n  print(abundancias[i])\n}\n\n[1] 12\n[1] 8\n[1] 25\n[1] 17\n[1] 10\n\n\nO programa exibirá a abundância de cada parcela, uma de cada vez.\nNesse exemplo:\n\nabundancias é um vetor com os dados.\ni indica a posição do elemento que será acessado.\nabundancias[i] retorna o valor armazenado naquela posição.\n\nEsse mesmo código pode ser escrito da seguinte maneira:\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\nfor (i in abundancias) {\n  print(i)\n}\n\n[1] 12\n[1] 8\n[1] 25\n[1] 17\n[1] 10\n\n\nNesse caso o índice i assume cada valor contido no vetor abundância. Diferentemente do exemplo anterior, aqui ele indica diretamente o valor, e não a posição.\n\n\n3.1.2 Exemplo 2: calcular o total de indivíduos\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\n\nfor (i in 1:length(abundancias)) {\n  total &lt;- total + abundancias[i]\n}\n\ntotal\n\n[1] 72\n\n\nA cada repetição, o programa acrescenta a abundância da parcela atual ao total acumulado.\nO resultado final é 72 indivíduos.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-while",
-    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-while",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "3.2 Estrutura while",
-    "text": "3.2 Estrutura while\nA estrutura while repete um bloco de instruções enquanto uma condição for verdadeira.\nSintaxe:\nwhile (condicao) {\n  # Instruções repetidas\n}\nAntes de cada repetição, o programa verifica a condição. Se ela for falsa desde o início, nenhuma repetição será realizada.\n\n3.2.1 Exemplo: acumular abundâncias até atingir um limite\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nwhile (total &lt; 30 && i &lt;= length(abundancias)) {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n}\n\nprint(total)\n\n[1] 45\n\n\nO programa soma as abundâncias na ordem do vetor até que o total alcance ou ultrapasse 30, ou até que todos os elementos tenham sido utilizados.\nNesse exemplo, o resultado será 45, pois a soma passa de 30 ao incluir o terceiro elemento.\nObserve que a variável i é incrementada a cada repetição. Sem essa atualização, o programa poderia continuar indefinidamente se a condição permanecesse verdadeira.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-repeat",
-    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-repeat",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "3.3 Estrutura repeat",
-    "text": "3.3 Estrutura repeat\nA estrutura repeat executa um bloco de instruções repetidamente até que um comando break interrompa o processo.\nSintaxe:\nrepeat {\n  # Instruções repetidas\n\n  if (condicao_de_parada) {\n    break\n  }\n}\nDiferentemente de while, a estrutura repeat não possui uma condição de entrada. Por isso, é importante definir uma condição de parada dentro do bloco.\n\n3.3.1 Exemplo: acumular abundâncias\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nrepeat {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n\n  if (total &gt;= 30 || i &gt; length(abundancias)) {\n    break\n  }\n}\n\ntotal\n\n[1] 45\n\n\nNesse exemplo, o programa acumula os valores até atingir pelo menos 30 indivíduos ou até percorrer todo o vetor.\nO resultado será 45.\nO comando break interrompe imediatamente a repetição quando a condição de parada é satisfeita.",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-repetição",
-    "href": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-repetição",
-    "title": "Aula 2 - estruturas de programação (Controle)",
-    "section": "3.4 Fluxograma de uma estrutura de repetição",
-    "text": "3.4 Fluxograma de uma estrutura de repetição\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir total = 0 e i = 1]\n    B --&gt; C{i menor ou igual ao número de elementos?}\n    C --&gt;|Sim| D[Adicionar o elemento ao total]\n    D --&gt; E[Incrementar i]\n    E --&gt; C\n    C --&gt;|Não| F[/Exibir o total/]\n    F --&gt; G([Fim])",
-    "crumbs": [
-      "Aulas",
-      "Aula 2 - Estruturas de programação"
-    ]
-  },
-  {
-    "objectID": "aulas/lista2/index.html",
-    "href": "aulas/lista2/index.html",
-    "title": "Lista de exercícios 2 - generalizações e funções",
-    "section": "",
-    "text": "O objetivo desta lista é desenvolver estruturas de funções que podem ser generalizadas para diferentes tipos de dados.\n\n\nAo final desta atividade, você deverá ser capaz de:\n\ncriar e modificar funções;\nreutilizar funções para diferentes propósitos;\ncompreender a lógica de funções;\n\n\n\n\nA lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados."
-  },
-  {
-    "objectID": "aulas/lista2/index.html#objetivos",
-    "href": "aulas/lista2/index.html#objetivos",
-    "title": "Lista de exercícios 2 - generalizações e funções",
-    "section": "",
-    "text": "Ao final desta atividade, você deverá ser capaz de:\n\ncriar e modificar funções;\nreutilizar funções para diferentes propósitos;\ncompreender a lógica de funções;"
-  },
-  {
-    "objectID": "aulas/lista2/index.html#lista-de-exercícios",
-    "href": "aulas/lista2/index.html#lista-de-exercícios",
-    "title": "Lista de exercícios 2 - generalizações e funções",
-    "section": "",
-    "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados."
-  },
-  {
-    "objectID": "aulas/resolucoes/index.html",
-    "href": "aulas/resolucoes/index.html",
+    "objectID": "aulas/resolucoes_lista0/index.html",
+    "href": "aulas/resolucoes_lista0/index.html",
     "title": "Resolução dos exercícios com fluxogramas",
     "section": "",
-    "text": "1 Temperatura da água\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt; 25?}\n    C -- Sim --&gt; D[/Exibir \"Temperatura elevada\"/]\n    C -- Não --&gt; E[/Exibir \"Temperatura dentro do limite\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n2 Contagem de indivíduos\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler número de peixes/]\n    B --&gt; C{peixes &gt;= 20?}\n    C -- Sim --&gt; D[/Exibir \"Meta atingida\"/]\n    C -- Não --&gt; E[/Exibir \"Meta não atingida\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n3 Verificação de uma faixa de valores\nA condição composta verifica se a temperatura está entre os dois limites, incluindo ambos.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt;= 18 AND temperatura &lt;= 30?}\n    C -- Sim --&gt; D[/Exibir \"Dentro da faixa\"/]\n    C -- Não --&gt; E[/Exibir \"Fora da faixa\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n4 Identificação de uma espécie por características\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler comprimento e massa/]\n    B --&gt; C{comprimento &gt; 10 AND massa &lt; 50?}\n    C -- Sim --&gt; D[/Exibir \"Atende aos critérios\"/]\n    C -- Não --&gt; E[/Exibir \"Não atende aos critérios\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n5 Alerta ambiental\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura e oxigênio dissolvido/]\n    B --&gt; C{temperatura &gt; 30 OR oxigênio &lt; 3?}\n    C -- Sim --&gt; D[/Exibir \"Alerta ambiental\"/]\n    C -- Não --&gt; E[/Exibir \"Condições sem alerta\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n6 Classificação de um ambiente\nOs parênteses indicam que primeiro se avalia a condição do oxigênio ou do pH; esse resultado é então combinado com a condição da temperatura.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura, oxigênio e pH/]\n    B --&gt; C{Temperatura &gt; 28?}\n    C -- Não --&gt; E[/Lagoa não prioritária/]\n    C -- Sim --&gt; D{Oxigênio &lt; 4?}\n    D -- Sim --&gt; F[/Lagoa prioritária/]\n    D -- Não --&gt; G{pH &lt; 5.5?}\n    G -- Sim --&gt; F\n    G -- Não --&gt; E\n    E --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n7 Triagem de amostras biológicas\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler concentração e pureza do DNA/]\n    B --&gt; C{Concentração &gt; 50?}\n    C -- Sim --&gt; D[/Encaminhar para análise adicional/]\n    C -- Não --&gt; E{Concentração &gt; 30?}\n    E -- Não --&gt; F[/Não encaminhar para análise adicional/]\n    E -- Sim --&gt; G{Pureza &gt;= 1.8?}\n    G -- Sim --&gt; D\n    G -- Não --&gt; F\n    D --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n8 Verificação de ausência de dados\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura_registrada/]\n    B --&gt; C{NOT temperatura_registrada?}\n    C -- Sim --&gt; D[/Exibir \"Registro incompleto\"/]\n    C -- Não --&gt; E[/Exibir \"Registro completo\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n9 Identificação de parcelas fora dos critérios\nA parcela é inadequada quando não atende simultaneamente aos dois critérios de adequação.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler área e número de espécies/]\n    B --&gt; C{Área &gt;= 100?}\n    C -- Não --&gt; D[/Exibir Parcela inadequada/]\n    C -- Sim --&gt; E{Espécies &gt;= 10?}\n    E -- Não --&gt; D\n    E -- Sim --&gt; F[/Exibir Parcela adequada/]\n    D --&gt; G([Fim])\n    F --&gt; G\n\n\n\n\n\n\n\n\n10 Classificação de registros\nNeste fluxograma, coordenadas_disponiveis e identificacao_confiavel são variáveis booleanas. A identificação não pode estar marcada como duvidosa, portanto usamos NOT identificacao_duvidosa.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler abundância, coordenadas_disponiveis e identificacao_duvidosa/]\n    B --&gt; C{abundância &gt; 0 AND coordenadas_disponiveis AND NOT identificacao_duvidosa?}\n    C -- Sim --&gt; D[/Exibir \"Válido\"/]\n    C -- Não --&gt; E[/Exibir \"Inválido\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n11 Números primos\nUm número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo. O algoritmo testa possíveis divisores de 2 até (n-1); se encontrar algum divisor exato, o número não é primo.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C{n &lt;= 1?}\n    C -- Sim --&gt; D[/Exibir \"Não é primo\"/]\n    C -- Não --&gt; E[ divisor = 2 ]\n    E --&gt; F{divisor &lt; n?}\n    F -- Não --&gt; G[/Exibir \"É primo\"/]\n    F --&gt;|Sim| H{\"n / divisor&lt;br/&gt; == um número inteiro?\"}\n    H -- Sim --&gt; I[/Exibir \"Não é primo\"/]\n    H -- Não --&gt; J[divisor = divisor + 1]\n    J --&gt; F\n    D --&gt; K([Fim])\n    G --&gt; K\n    I --&gt; K\n\n\n\n\n\n\n\n\n12 O tal do \\(\\pi\\)\nA série de Leibniz é calculada termo a termo. Depois de cada termo, comparamos a aproximação atual com a anterior. O algoritmo termina quando a diferença absoluta entre as duas aproximações consecutivas é menor ou igual a \\(5 \\times 10^{-12}\\).\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0 e k = 0\"]\n    B --&gt; C[\"Definir pi_anterior = 0\"]\n    C --&gt; D[\"termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"pi_atual = soma\"]\n    F --&gt; G{\"k &gt; 0?\"}\n    G -- Não --&gt; I[\"pi_anterior = pi_atual\"]\n    G -- Sim --&gt; H{\"abs(pi_atual - pi_anterior) &lt;= 0.000000000005?\"}\n    H -- Sim --&gt; J[/Exibir pi_atual/]\n    H -- Não --&gt; I\n    I --&gt; K[\"k = k + 1\"]\n    K --&gt; D\n    J --&gt; L([Fim])\n\n\n\n\n\n\n\n\n13 Séries numéricas\nObservação: o enunciado fornecido não apresenta uma nova série matemática para este exercício. Para deixar o fluxograma utilizável sem inventar uma fórmula diferente, o diagrama abaixo aplica o mesmo procedimento da série de Leibniz para (), usando a tolerância indicada neste exercício, (5 ^{-11}). Se a intenção era outra série, substitua a expressão do termo pela fórmula correspondente.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0; k = 0\"]\n    B --&gt; C[\"Definir valor_anterior = 0\"]\n    C --&gt; D[\"Calcular termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"valor_atual = soma\"]\n    F --&gt; G{\"k &gt; 0 AND abs(valor_atual - valor_anterior) &lt;= 0.00000000005?\"}\n    G --&gt;|Sim| H[/\"Exibir valor_atual\"/]\n    G --&gt;|Não| I[\"valor_anterior = valor_atual\"]\n    I --&gt; J[\"k = k + 1\"]\n    J --&gt; D\n    H --&gt; K([Fim])\n\n\n\n\n\n\n\n\n14 3025\nPara um inteiro de quatro algarismos, separam-se os dois primeiros algarismos dos dois últimos. A propriedade é satisfeita quando o quadrado da soma dessas duas partes é igual ao número original.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C[/parte_esquerda = n %/% 100; parte_direita = n %% 100/]\n    C --&gt; D[soma = parte_esquerda + parte_direita]\n    D --&gt; E{soma * soma == n?}\n    E -- Sim --&gt; F[/Exibir \"Possui a propriedade\"/]\n    E -- Não --&gt; G[/Exibir \"Não possui a propriedade\"/]\n    F --&gt; H([Fim])\n    G --&gt; H\n\n\n\n\n\n\nConsidere que %/% representa a divisão inteira e %% representa o resto da divisão. O enunciado pressupõe que n seja um inteiro entre 1000 e 9999.\n\n\n15 Mais séries\nO enunciado pede os 50 primeiros termos. Para \\(k\\) de 1 a 50, o termo é \\(\\frac{2(2k+1)}{X+(2k+1)}\\), correspondendo aos denominadores \\(X+3, X+5, X+7,\\ldots\\). O algoritmo acumula os termos em uma soma.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/\"Ler X\"/]\n    B --&gt; C[\"Definir soma = 0; k = 1\"]\n    C --&gt; D[\"termo = 2 * (2*k + 1) / (X + 2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F{\"k &lt; 50?\"}\n    F --&gt;|Sim| G[\"k = k + 1\"]\n    G --&gt; D\n    F --&gt;|Não| H[/\"Exibir soma\"/]\n    H --&gt; I([Fim])\n\n\n\n\n\n\nO valor de (X) deve ser tal que nenhum denominador (X+3, X+5, , X+101) seja zero."
+    "text": "1 Temperatura da água\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt; 25?}\n    C -- Sim --&gt; D[/Exibir \"Temperatura elevada\"/]\n    C -- Não --&gt; E[/Exibir \"Temperatura dentro do limite\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n2 Contagem de indivíduos\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler número de peixes/]\n    B --&gt; C{peixes &gt;= 20?}\n    C -- Sim --&gt; D[/Exibir \"Meta atingida\"/]\n    C -- Não --&gt; E[/Exibir \"Meta não atingida\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n3 Verificação de uma faixa de valores\nA condição composta verifica se a temperatura está entre os dois limites, incluindo ambos.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt;= 18 AND temperatura &lt;= 30?}\n    C -- Sim --&gt; D[/Exibir \"Dentro da faixa\"/]\n    C -- Não --&gt; E[/Exibir \"Fora da faixa\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n4 Identificação de uma espécie por características\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler comprimento e massa/]\n    B --&gt; C{comprimento &gt; 10 AND massa &lt; 50?}\n    C -- Sim --&gt; D[/Exibir \"Atende aos critérios\"/]\n    C -- Não --&gt; E[/Exibir \"Não atende aos critérios\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n5 Alerta ambiental\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura e oxigênio dissolvido/]\n    B --&gt; C{temperatura &gt; 30 OR oxigênio &lt; 3?}\n    C -- Sim --&gt; D[/Exibir \"Alerta ambiental\"/]\n    C -- Não --&gt; E[/Exibir \"Condições sem alerta\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n6 Classificação de um ambiente\nOs parênteses indicam que primeiro se avalia a condição do oxigênio ou do pH; esse resultado é então combinado com a condição da temperatura.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura, oxigênio e pH/]\n    B --&gt; C{Temperatura &gt; 28?}\n    C -- Não --&gt; E[/Lagoa não prioritária/]\n    C -- Sim --&gt; D{Oxigênio &lt; 4?}\n    D -- Sim --&gt; F[/Lagoa prioritária/]\n    D -- Não --&gt; G{pH &lt; 5.5?}\n    G -- Sim --&gt; F\n    G -- Não --&gt; E\n    E --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n7 Triagem de amostras biológicas\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler concentração e pureza do DNA/]\n    B --&gt; C{Concentração &gt; 50?}\n    C -- Sim --&gt; D[/Encaminhar para análise adicional/]\n    C -- Não --&gt; E{Concentração &gt; 30?}\n    E -- Não --&gt; F[/Não encaminhar para análise adicional/]\n    E -- Sim --&gt; G{Pureza &gt;= 1.8?}\n    G -- Sim --&gt; D\n    G -- Não --&gt; F\n    D --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n8 Verificação de ausência de dados\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura_registrada/]\n    B --&gt; C{NOT temperatura_registrada?}\n    C -- Sim --&gt; D[/Exibir \"Registro incompleto\"/]\n    C -- Não --&gt; E[/Exibir \"Registro completo\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n9 Identificação de parcelas fora dos critérios\nA parcela é inadequada quando não atende simultaneamente aos dois critérios de adequação.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler área e número de espécies/]\n    B --&gt; C{Área &gt;= 100?}\n    C -- Não --&gt; D[/Exibir Parcela inadequada/]\n    C -- Sim --&gt; E{Espécies &gt;= 10?}\n    E -- Não --&gt; D\n    E -- Sim --&gt; F[/Exibir Parcela adequada/]\n    D --&gt; G([Fim])\n    F --&gt; G\n\n\n\n\n\n\n\n\n10 Classificação de registros\nNeste fluxograma, coordenadas_disponiveis e identificacao_confiavel são variáveis booleanas. A identificação não pode estar marcada como duvidosa, portanto usamos NOT identificacao_duvidosa.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler abundância, coordenadas_disponiveis e identificacao_duvidosa/]\n    B --&gt; C{abundância &gt; 0 AND coordenadas_disponiveis AND NOT identificacao_duvidosa?}\n    C -- Sim --&gt; D[/Exibir \"Válido\"/]\n    C -- Não --&gt; E[/Exibir \"Inválido\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n11 Números primos\nUm número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo. O algoritmo testa possíveis divisores de 2 até (n-1); se encontrar algum divisor exato, o número não é primo.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C{n &lt;= 1?}\n    C -- Sim --&gt; D[/Exibir \"Não é primo\"/]\n    C -- Não --&gt; E[ divisor = 2 ]\n    E --&gt; F{divisor &lt; n?}\n    F -- Não --&gt; G[/Exibir \"É primo\"/]\n    F --&gt;|Sim| H{\"n / divisor&lt;br/&gt; == um número inteiro?\"}\n    H -- Sim --&gt; I[/Exibir \"Não é primo\"/]\n    H -- Não --&gt; J[divisor = divisor + 1]\n    J --&gt; F\n    D --&gt; K([Fim])\n    G --&gt; K\n    I --&gt; K\n\n\n\n\n\n\n\n\n12 O tal do \\(\\pi\\)\nA série de Leibniz é calculada termo a termo. Depois de cada termo, comparamos a aproximação atual com a anterior. O algoritmo termina quando a diferença absoluta entre as duas aproximações consecutivas é menor ou igual a \\(5 \\times 10^{-12}\\).\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0 e k = 0\"]\n    B --&gt; C[\"Definir pi_anterior = 0\"]\n    C --&gt; D[\"termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"pi_atual = soma\"]\n    F --&gt; G{\"k &gt; 0?\"}\n    G -- Não --&gt; I[\"pi_anterior = pi_atual\"]\n    G -- Sim --&gt; H{\"abs(pi_atual - pi_anterior) &lt;= 0.000000000005?\"}\n    H -- Sim --&gt; J[/Exibir pi_atual/]\n    H -- Não --&gt; I\n    I --&gt; K[\"k = k + 1\"]\n    K --&gt; D\n    J --&gt; L([Fim])\n\n\n\n\n\n\n\n\n13 Séries numéricas\nObservação: o enunciado fornecido não apresenta uma nova série matemática para este exercício. Para deixar o fluxograma utilizável sem inventar uma fórmula diferente, o diagrama abaixo aplica o mesmo procedimento da série de Leibniz para (), usando a tolerância indicada neste exercício, (5 ^{-11}). Se a intenção era outra série, substitua a expressão do termo pela fórmula correspondente.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0; k = 0\"]\n    B --&gt; C[\"Definir valor_anterior = 0\"]\n    C --&gt; D[\"Calcular termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"valor_atual = soma\"]\n    F --&gt; G{\"k &gt; 0 AND abs(valor_atual - valor_anterior) &lt;= 0.00000000005?\"}\n    G --&gt;|Sim| H[/\"Exibir valor_atual\"/]\n    G --&gt;|Não| I[\"valor_anterior = valor_atual\"]\n    I --&gt; J[\"k = k + 1\"]\n    J --&gt; D\n    H --&gt; K([Fim])\n\n\n\n\n\n\n\n\n14 3025\nPara um inteiro de quatro algarismos, separam-se os dois primeiros algarismos dos dois últimos. A propriedade é satisfeita quando o quadrado da soma dessas duas partes é igual ao número original.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C[/parte_esquerda = n %/% 100; parte_direita = n %% 100/]\n    C --&gt; D[soma = parte_esquerda + parte_direita]\n    D --&gt; E{soma * soma == n?}\n    E -- Sim --&gt; F[/Exibir \"Possui a propriedade\"/]\n    E -- Não --&gt; G[/Exibir \"Não possui a propriedade\"/]\n    F --&gt; H([Fim])\n    G --&gt; H\n\n\n\n\n\n\nConsidere que %/% representa a divisão inteira e %% representa o resto da divisão. O enunciado pressupõe que n seja um inteiro entre 1000 e 9999.\n\n\n15 Mais séries\nO enunciado pede os 50 primeiros termos. Para \\(k\\) de 1 a 50, o termo é \\(\\frac{2(2k+1)}{X+(2k+1)}\\), correspondendo aos denominadores \\(X+3, X+5, X+7,\\ldots\\). O algoritmo acumula os termos em uma soma.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/\"Ler X\"/]\n    B --&gt; C[\"Definir soma = 0; k = 1\"]\n    C --&gt; D[\"termo = 2 * (2*k + 1) / (X + 2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F{\"k &lt; 50?\"}\n    F --&gt;|Sim| G[\"k = k + 1\"]\n    G --&gt; D\n    F --&gt;|Não| H[/\"Exibir soma\"/]\n    H --&gt; I([Fim])\n\n\n\n\n\n\nO valor de (X) deve ser tal que nenhum denominador (X+3, X+5, , X+101) seja zero.",
+    "crumbs": [
+      "Resoluções das listas",
+      "Resoluções - algoritmos e lógica"
+    ]
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#macroecologia-macroevolutiva-algumas-questões",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#macroecologia-macroevolutiva-algumas-questões",
+    "title": "Ecologia evolutiva",
+    "section": "(Macro)Ecologia (Macro)evolutiva: algumas questões",
+    "text": "(Macro)Ecologia (Macro)evolutiva: algumas questões"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão",
+    "title": "Ecologia evolutiva",
+    "section": "Filogenia como fonte de “confusão””",
+    "text": "Filogenia como fonte de “confusão””"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão-1",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão-1",
+    "title": "Ecologia evolutiva",
+    "section": "Filogenia como fonte de “confusão””",
+    "text": "Filogenia como fonte de “confusão””"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos",
+    "title": "Ecologia evolutiva",
+    "section": "Filogenias como “proxy” de padrões e processos",
+    "text": "Filogenias como “proxy” de padrões e processos"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos-1",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos-1",
+    "title": "Ecologia evolutiva",
+    "section": "Filogenias como “proxy” de padrões e processos",
+    "text": "Filogenias como “proxy” de padrões e processos"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-fonte-de-informação-de-processos-históricos",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-fonte-de-informação-de-processos-históricos",
+    "title": "Ecologia evolutiva",
+    "section": "Filogenias como fonte de informação de processos históricos",
+    "text": "Filogenias como fonte de informação de processos históricos"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado",
+    "title": "Ecologia evolutiva",
+    "section": "Tentativa de compreender o passado",
+    "text": "Tentativa de compreender o passado"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado-1",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado-1",
+    "title": "Ecologia evolutiva",
+    "section": "Tentativa de compreender o passado",
+    "text": "Tentativa de compreender o passado"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#ferramentas-de-inferência-para-entender-o-passado-um-pequeno-parênteses",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#ferramentas-de-inferência-para-entender-o-passado-um-pequeno-parênteses",
+    "title": "Ecologia evolutiva",
+    "section": "Ferramentas de inferência para entender o passado (um pequeno parênteses)",
+    "text": "Ferramentas de inferência para entender o passado (um pequeno parênteses)"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-1",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-1",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-2",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-2",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-3",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-3",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-4",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-4",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-5",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-5",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-6",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-6",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-7",
+    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-7",
+    "title": "Ecologia evolutiva",
+    "section": "Uma brevíssima explicação sobre likelihood",
+    "text": "Uma brevíssima explicação sobre likelihood"
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#estruturas-de-programação",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#estruturas-de-programação",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "Estruturas de programação",
+    "text": "Estruturas de programação\nAs estruturas de controle definem a ordem em que as instruções são executadas. Em R, vamos trabalhar com:\n\nSequência: executar instruções na ordem em que aparecem.\nDecisão: escolher caminhos de acordo com uma condição.\nRepetição: executar instruções várias vezes.\n\nEm cada exemplo, acompanhe o fluxograma à esquerda e o código correspondente à direita."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-densidade-populacional",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-densidade-populacional",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "1. Estrutura sequencial: densidade populacional",
+    "text": "1. Estrutura sequencial: densidade populacional\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir individuos = 150]\n    B --&gt; C[Definir area = 30]\n    C --&gt; D[ densidade = individuos / area ]\n    D --&gt; E[/Exibir densidade/]\n    E --&gt; F([Fim])\n\n\n\n\n\n\n\nCódigo em R\n# Número de indivíduos observados\nindividuos &lt;- 150\n\n# Área amostrada em hectares\narea &lt;- 30\n\n# Calcular a densidade\ndensidade &lt;- individuos / area\n\n# Exibir o resultado\ndensidade\nResultado: 5 indivíduos por hectare."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-média-de-abundância",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-média-de-abundância",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "2. Estrutura sequencial: média de abundância",
+    "text": "2. Estrutura sequencial: média de abundância\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir parcela_1 = 12]\n    B --&gt; C[Definir parcela_2 = 18]\n    C --&gt; D[Definir parcela_3 = 15]\n    D --&gt; E[Calcular a média]\n    E --&gt; F[/Exibir media/]\n    F --&gt; G([Fim])\n\n\n\n\n\n\n\nCódigo em R\nparcela_1 &lt;- 12\nparcela_2 &lt;- 18\nparcela_3 &lt;- 15\n\nmedia &lt;- (\n  parcela_1 +\n  parcela_2 +\n  parcela_3\n) / 3\n\nmedia\nAs instruções são executadas em sequência, sem desvios ou repetições."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "3. Decisão com if",
+    "text": "3. Decisão com if\nO bloco dentro de if só é executado quando a condição é verdadeira (TRUE).\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir abundancia = 25]\n    B --&gt; C{abundancia &gt; 20?}\n    C --&gt;|Sim| D[/Exibir \"Abundância elevada\"/]\n    C --&gt;|Não| E[Seguir sem exibir mensagem]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\nCódigo em R\nabundancia &lt;- 25\n\nif (abundancia &gt; 20) {\n  print(\"Abundância elevada\")\n}\nComo 25 &gt; 20 é verdadeiro, a mensagem é exibida. Se a condição fosse falsa, o bloco seria ignorado."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "4. Decisão com if...else",
+    "text": "4. Decisão com if...else\nUse if...else quando o algoritmo deve escolher entre dois caminhos.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir individuos = 8]\n    B --&gt; C{individuos &gt;= 10?}\n    C --&gt;|Sim| D[/Exibir \"Espécie abundante\"/]\n    C --&gt;|Não| E[/Exibir \"Espécie pouco abundante\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\nCódigo em R\nindividuos &lt;- 8\n\nif (individuos &gt;= 10) {\n  print(\"Espécie abundante\")\n} else {\n  print(\"Espécie pouco abundante\")\n}\nComo 8 &gt;= 10 é falso, o programa exibe \"Espécie pouco abundante\"."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else-if...else",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else-if...else",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "5. Decisão com if...else if...else",
+    "text": "5. Decisão com if...else if...else\nQuando há mais de duas possibilidades, podemos testar condições em sequência. O primeiro bloco cuja condição seja verdadeira será executado.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir riqueza = 12]\n    B --&gt; C{riqueza &lt; 5?}\n    C --&gt;|Sim| D[/Exibir \"Riqueza baixa\"/]\n    C --&gt;|Não| E{riqueza &lt; 15?}\n    E --&gt;|Sim| F[/Exibir \"Riqueza intermediária\"/]\n    E --&gt;|Não| G[/Exibir \"Riqueza elevada\"/]\n    D --&gt; H([Fim])\n    F --&gt; H\n    G --&gt; H\n\n\n\n\n\n\n\nCódigo em R\nriqueza &lt;- 12\n\nif (riqueza &lt; 5) {\n  print(\"Riqueza baixa\")\n} else if (riqueza &lt; 15) {\n  print(\"Riqueza intermediária\")\n} else {\n  print(\"Riqueza elevada\")\n}\nComo 12 &lt; 5 é falso e 12 &lt; 15 é verdadeiro, a classificação será intermediária."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-operadores-lógicos",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-operadores-lógicos",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "6. Decisão com operadores lógicos",
+    "text": "6. Decisão com operadores lógicos\nO operador && exige que as duas condições sejam verdadeiras. Se uma delas for falsa, o resultado conjunto será falso.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir temperatura = 25 e umidade = 70]\n    B --&gt; C{temperatura &gt; 20 E umidade &gt; 60?}\n    C --&gt;|Sim| D[/Exibir \"Condições favoráveis\"/]\n    C --&gt;|Não| E[/Exibir \"Condições não atendem aos critérios\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\nCódigo em R\ntemperatura &lt;- 25\numidade &lt;- 70\n\nif (temperatura &gt; 20 &&\n    umidade &gt; 60) {\n  print(\"Condições favoráveis\")\n} else {\n  print(\"Condições não atendem aos critérios\")\n}\nEm R, && e || são úteis em decisões que avaliam uma única condição lógica. & e | permitem avaliações elemento a elemento em vetores."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-percorrer-posições",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-percorrer-posições",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "7. Repetição com for: percorrer posições",
+    "text": "7. Repetição com for: percorrer posições\nO for é útil quando sabemos qual sequência ou conjunto de valores será percorrido.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir abundancias = 12, 8, 25, 17, 10]\n    B --&gt; C[Definir i como cada posição]\n    C --&gt; D{Há uma próxima posição?}\n    D --&gt;|Sim| E[\"Exibir o valor da posição atual\"]\n    E --&gt; C\n    D --&gt;|Não| F([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\nfor (i in 1:length(abundancias)) {\n  print(abundancias[i])\n}\ni representa a posição no vetor; abundancias[i] acessa o valor nessa posição."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-somar-abundâncias",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-somar-abundâncias",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "8. Repetição com for: somar abundâncias",
+    "text": "8. Repetição com for: somar abundâncias\nUma variável acumuladora guarda o resultado parcial e é atualizada a cada repetição.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir abundancias]\n    B --&gt; C[Definir total = 0]\n    C --&gt; D[Percorrer cada posição i]\n    D --&gt; E{Há uma próxima posição?}\n    E --&gt;|Sim| F[\"Somar abundancias[i] ao total\"]\n    F --&gt; D\n    E --&gt;|Não| G[/Exibir total/]\n    G --&gt; H([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\n\nfor (i in 1:length(abundancias)) {\n  total &lt;- total + abundancias[i]\n}\n\ntotal\nResultado: 72. A cada volta, o valor da parcela atual é adicionado ao total acumulado."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-while",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-while",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "9. Repetição com while",
+    "text": "9. Repetição com while\nO while testa a condição antes de executar o bloco. Neste exemplo, a soma continua enquanto o total for menor que 30 e ainda houver elementos no vetor.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir total igual a zero e i igual a um\"]\n    B --&gt; C{\"Total menor que 30 e ainda há elementos no vetor?\"}\n    C --&gt;|Sim| D[\"Adicionar o elemento da posição i ao total\"]\n    D --&gt; E[\"Incrementar i em uma unidade\"]\n    E --&gt; C\n    C --&gt;|Não| F[/Exibir total/]\n    F --&gt; G([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nwhile (total &lt; 30 &&\n       i &lt;= length(abundancias)) {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n}\n\nprint(total)\nResultado: 45. A soma ultrapassa 30 quando o terceiro valor é adicionado. Atualizar i evita repetir indefinidamente a mesma posição."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-repeat-e-break",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-repeat-e-break",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "10. Repetição com repeat e break",
+    "text": "10. Repetição com repeat e break\nO repeat não testa uma condição de entrada. O bloco começa a executar e precisa conter uma condição de parada, que pode usar break.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir total = 0 e i = 1]\n    B --&gt; C[Somar abundancias[i] ao total]\n    C --&gt; D[Incrementar i]\n    D --&gt; E{total &gt;= 30 OU i &gt; número de elementos?}\n    E --&gt;|Sim| F[Interromper com break]\n    E --&gt;|Não| C\n    F --&gt; G[/Exibir total/]\n    G --&gt; H([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nrepeat {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n\n  if (total &gt;= 30 ||\n      i &gt; length(abundancias)) {\n    break\n  }\n}\n\ntotal\nResultado: 45. O break interrompe a repetição assim que uma das condições de parada é satisfeita."
+  },
+  {
+    "objectID": "aulas/aula2_estruturas_programacao/slides.html#comparação-das-estruturas-de-controle",
+    "href": "aulas/aula2_estruturas_programacao/slides.html#comparação-das-estruturas-de-controle",
+    "title": "Estruturas de programação: estruturas de controle",
+    "section": "11. Comparação das estruturas de controle",
+    "text": "11. Comparação das estruturas de controle\n\n\nFluxograma geral\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Executar instruções]\n    B --&gt; C{É necessária uma decisão?}\n    C --&gt;|Sim| D[Escolher caminho com if]\n    C --&gt;|Não| E{É necessário repetir?}\n    E --&gt;|Sim| F[Usar for, while ou repeat]\n    E --&gt;|Não| G[Seguir para a próxima instrução]\n    D --&gt; H([Continuar o algoritmo])\n    F --&gt; H\n    G --&gt; H\n\n\n\n\n\n\n\nReferência em R\n# Sequência\nx &lt;- 10\ny &lt;- x * 2\n\n# Decisão\nif (y &gt; 10) {\n  print(\"Maior que 10\")\n} else {\n  print(\"10 ou menos\")\n}\n\n# Repetição\nfor (i in 1:3) {\n  print(i)\n}\n\n\n\nEstrutura\nQuando usar\n\n\n\n\nSequencial\nExecutar passos em ordem\n\n\nif / if...else\nEscolher um caminho\n\n\nfor\nPercorrer uma sequência\n\n\nwhile\nRepetir enquanto a condição for verdadeira\n\n\nrepeat\nRepetir até executar break"
+  },
+  {
+    "objectID": "aulas/lista2/lista2_funcoes_gerais.html",
+    "href": "aulas/lista2/lista2_funcoes_gerais.html",
+    "title": "Lista de exercícios 2 - generalizações e funções",
+    "section": "",
+    "text": "Essa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados.\n\nExercício 1: Transformando um algoritmo em função\nConsidere os seguintes dados:\n\nespecie &lt;- c(\"Onca\", \"Anta\", \"Capivara\", \"Tamandua\", \"Lobo-guara\")\n\npeso &lt;- c(75, 180, 45, 5, 25)\n\nNa lista anterior, você desenvolveu um algoritmo capaz de ordenar esses dados pela massa corporal. Agora transforme esse algoritmo em uma função:\n\nordenar_peso &lt;- function(especie, peso) {\n  \n  # seu algoritmo\n  \n}\n\nA função deve receber dois vetores:\n\nespecie\npeso\n\n\n\nExercício 2: Testando sua função com novos dados\nUtilize sua função ordenar_peso() com os seguintes dados:\n\nespecie &lt;- c(\n  \"Jaguatirica\",\n  \"Veado\",\n  \"Queixada\",\n  \"Tatu\",\n  \"Ariranha\",\n  \"Paca\"\n)\n\npeso &lt;- c(14, 65, 32, 4, 20, 8)\n\nVerifique se sua função produz o resultado esperado. Depois, teste sua função com um conjunto de dados criado por você.\n\n\n\n\n\n\nImportante\n\n\n\nUma função verdadeiramente reutilizável não deve depender dos valores específicos utilizados durante seu desenvolvimento.\n\n\n\n\nExercício 3: Ordenação por diferentes critérios\nConsidere os seguintes dados\n\nespecie &lt;- c(\n  \"Onca\",\n  \"Anta\",\n  \"Capivara\",\n  \"Tamandua\",\n  \"Lobo-guara\"\n)\n\nabundancia &lt;- c(4, 2, 18, 7, 11)\n\narea &lt;- c(300, 1500, 200, 80, 500)\n\nCrie uma função capaz de ordenar os dados utilizando diferentes critérios. A função deve ter o seguinte formato:\n\nordenar_dados &lt;- function(especie, abundancia, area, criterio) {\n  \n  # seu algoritmo\n  \n}\n\nA função deve permitir ordenar os dados utilizando abundancia e area. Por exemplo:\n\nordenar_dados(\n  especie = especie,\n  abundancia = abundancia,\n  area = area,\n  criterio = \"abundancia\"\n)\n\nNULL\n\n\nOu\n\nordenar_dados(\n  especie = especie,\n  abundancia = abundancia,\n  area = area,\n  criterio = \"area\"\n)\n\nNULL\n\n\n\n\n\n\n\n\nDica\n\n\n\nComece modificando sua função para aceitar apenas dois critérios. Utilize estruturas de decisão para determinar qual variável deverá ser utilizada pelo algoritmo de ordenação.\n\n\n\n\nExercício 4 - Escolhendo a direção da ordenação\nModifique sua função ordenar_dados() para que o usuário também possa escolher se deseja uma ordenação crescente ou decrescente.\nA função deverá ter o seguinte formato:\n\nordenar_dados &lt;- function(especie, abundancia, area, criterio, decrescente) {\n  \n  # seu algoritmo\n  \n}\n\nPor exemplo\n\nordenar_dados(\n  especie,\n  abundancia,\n  area,\n  criterio = \"abundancia\",\n  decrescente = FALSE\n)\n\nNULL\n\n\nDeve produzir uma ordenação de abundâncias do menor valor para o maior valor\n\n\n\n\n\n\nDica\n\n\n\nContinue sem utilizar as funções sort(), order() ou funções equivalentes. Lembre-se de utilizar loops for(), condicionais if() ou ifelse()\n\n\n\n\nExercício 5 - generalizando o algoritmo\nPense em como você poderia modificar sua função para trabalhar com qualquer vetor numérico utilizado como critério de ordenação, em vez de precisar informar separadamente abundancia e area.\nPor exemplo, imagine uma função:\n\nordenar &lt;- function(dados, criterio, decrescente = FALSE) {\n  \n  # seu algoritmo\n  \n}\n\nComo você poderia utilizar essa função para ordenar um conjunto de dados pela abundância?\nE pela área?"
   },
   {
     "objectID": "aulas/aula1_algoritmos_logica/slides.html#arvores-filogenéticas-o-que-são",
@@ -1049,213 +1055,211 @@
     ]
   },
   {
-    "objectID": "aulas/lista2/lista2_funcoes_gerais.html",
-    "href": "aulas/lista2/lista2_funcoes_gerais.html",
+    "objectID": "aulas/lista2/index.html",
+    "href": "aulas/lista2/index.html",
     "title": "Lista de exercícios 2 - generalizações e funções",
     "section": "",
-    "text": "Essa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados.\n\nExercício 1: Transformando um algoritmo em função\nConsidere os seguintes dados:\n\nespecie &lt;- c(\"Onca\", \"Anta\", \"Capivara\", \"Tamandua\", \"Lobo-guara\")\n\npeso &lt;- c(75, 180, 45, 5, 25)\n\nNa lista anterior, você desenvolveu um algoritmo capaz de ordenar esses dados pela massa corporal. Agora transforme esse algoritmo em uma função:\n\nordenar_peso &lt;- function(especie, peso) {\n  \n  # seu algoritmo\n  \n}\n\nA função deve receber dois vetores:\n\nespecie\npeso\n\n\n\nExercício 2: Testando sua função com novos dados\nUtilize sua função ordenar_peso() com os seguintes dados:\n\nespecie &lt;- c(\n  \"Jaguatirica\",\n  \"Veado\",\n  \"Queixada\",\n  \"Tatu\",\n  \"Ariranha\",\n  \"Paca\"\n)\n\npeso &lt;- c(14, 65, 32, 4, 20, 8)\n\nVerifique se sua função produz o resultado esperado. Depois, teste sua função com um conjunto de dados criado por você.\n\n\n\n\n\n\nImportante\n\n\n\nUma função verdadeiramente reutilizável não deve depender dos valores específicos utilizados durante seu desenvolvimento.\n\n\n\n\nExercício 3: Ordenação por diferentes critérios\nConsidere os seguintes dados\n\nespecie &lt;- c(\n  \"Onca\",\n  \"Anta\",\n  \"Capivara\",\n  \"Tamandua\",\n  \"Lobo-guara\"\n)\n\nabundancia &lt;- c(4, 2, 18, 7, 11)\n\narea &lt;- c(300, 1500, 200, 80, 500)\n\nCrie uma função capaz de ordenar os dados utilizando diferentes critérios. A função deve ter o seguinte formato:\n\nordenar_dados &lt;- function(especie, abundancia, area, criterio) {\n  \n  # seu algoritmo\n  \n}\n\nA função deve permitir ordenar os dados utilizando abundancia e area. Por exemplo:\n\nordenar_dados(\n  especie = especie,\n  abundancia = abundancia,\n  area = area,\n  criterio = \"abundancia\"\n)\n\nNULL\n\n\nOu\n\nordenar_dados(\n  especie = especie,\n  abundancia = abundancia,\n  area = area,\n  criterio = \"area\"\n)\n\nNULL\n\n\n\n\n\n\n\n\nDica\n\n\n\nComece modificando sua função para aceitar apenas dois critérios. Utilize estruturas de decisão para determinar qual variável deverá ser utilizada pelo algoritmo de ordenação.\n\n\n\n\nExercício 4 - Escolhendo a direção da ordenação\nModifique sua função ordenar_dados() para que o usuário também possa escolher se deseja uma ordenação crescente ou decrescente.\nA função deverá ter o seguinte formato:\n\nordenar_dados &lt;- function(especie, abundancia, area, criterio, decrescente) {\n  \n  # seu algoritmo\n  \n}\n\nPor exemplo\n\nordenar_dados(\n  especie,\n  abundancia,\n  area,\n  criterio = \"abundancia\",\n  decrescente = FALSE\n)\n\nNULL\n\n\nDeve produzir uma ordenação de abundâncias do menor valor para o maior valor\n\n\n\n\n\n\nDica\n\n\n\nContinue sem utilizar as funções sort(), order() ou funções equivalentes. Lembre-se de utilizar loops for(), condicionais if() ou ifelse()\n\n\n\n\nExercício 5 - generalizando o algoritmo\nPense em como você poderia modificar sua função para trabalhar com qualquer vetor numérico utilizado como critério de ordenação, em vez de precisar informar separadamente abundancia e area.\nPor exemplo, imagine uma função:\n\nordenar &lt;- function(dados, criterio, decrescente = FALSE) {\n  \n  # seu algoritmo\n  \n}\n\nComo você poderia utilizar essa função para ordenar um conjunto de dados pela abundância?\nE pela área?"
+    "text": "O objetivo desta lista é desenvolver estruturas de funções que podem ser generalizadas para diferentes tipos de dados.\n\n\nAo final desta atividade, você deverá ser capaz de:\n\ncriar e modificar funções;\nreutilizar funções para diferentes propósitos;\ncompreender a lógica de funções;\n\n\n\n\nA lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados."
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#estruturas-de-programação",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#estruturas-de-programação",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "Estruturas de programação",
-    "text": "Estruturas de programação\nAs estruturas de controle definem a ordem em que as instruções são executadas. Em R, vamos trabalhar com:\n\nSequência: executar instruções na ordem em que aparecem.\nDecisão: escolher caminhos de acordo com uma condição.\nRepetição: executar instruções várias vezes.\n\nEm cada exemplo, acompanhe o fluxograma à esquerda e o código correspondente à direita."
+    "objectID": "aulas/lista2/index.html#objetivos",
+    "href": "aulas/lista2/index.html#objetivos",
+    "title": "Lista de exercícios 2 - generalizações e funções",
+    "section": "",
+    "text": "Ao final desta atividade, você deverá ser capaz de:\n\ncriar e modificar funções;\nreutilizar funções para diferentes propósitos;\ncompreender a lógica de funções;"
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-densidade-populacional",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-densidade-populacional",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "1. Estrutura sequencial: densidade populacional",
-    "text": "1. Estrutura sequencial: densidade populacional\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir individuos = 150]\n    B --&gt; C[Definir area = 30]\n    C --&gt; D[ densidade = individuos / area ]\n    D --&gt; E[/Exibir densidade/]\n    E --&gt; F([Fim])\n\n\n\n\n\n\n\nCódigo em R\n# Número de indivíduos observados\nindividuos &lt;- 150\n\n# Área amostrada em hectares\narea &lt;- 30\n\n# Calcular a densidade\ndensidade &lt;- individuos / area\n\n# Exibir o resultado\ndensidade\nResultado: 5 indivíduos por hectare."
+    "objectID": "aulas/lista2/index.html#lista-de-exercícios",
+    "href": "aulas/lista2/index.html#lista-de-exercícios",
+    "title": "Lista de exercícios 2 - generalizações e funções",
+    "section": "",
+    "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar a construção de funções. Você utilizará os algoritmos desenvolvidos na lista anterior como ponto de partida para construir funções que possam ser reutilizadas com diferentes conjuntos de dados."
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-média-de-abundância",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#estrutura-sequencial-média-de-abundância",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "2. Estrutura sequencial: média de abundância",
-    "text": "2. Estrutura sequencial: média de abundância\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir parcela_1 = 12]\n    B --&gt; C[Definir parcela_2 = 18]\n    C --&gt; D[Definir parcela_3 = 15]\n    D --&gt; E[Calcular a média]\n    E --&gt; F[/Exibir media/]\n    F --&gt; G([Fim])\n\n\n\n\n\n\n\nCódigo em R\nparcela_1 &lt;- 12\nparcela_2 &lt;- 18\nparcela_3 &lt;- 15\n\nmedia &lt;- (\n  parcela_1 +\n  parcela_2 +\n  parcela_3\n) / 3\n\nmedia\nAs instruções são executadas em sequência, sem desvios ou repetições."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html",
+    "href": "aulas/aula2_estruturas_programacao/index.html",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "",
+    "text": "Nesta seção você encontrará uma breve explicação para aquilo que chamamos de estruturas de programação. Segundo Bohm e Jacopini (1996) essas estruturas permitem a criação de qualquer algoritmo possível de ser implementado em um computador. Portanto, essa seção tem grande importância para todos os conteúdos que veremos posteriormente, bem como para a criação dos algoritmos que iremos criar daqui em diante. A partir daqui começaremos a utilizar o R como a linguagem para expressar os comandos desejados.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "3. Decisão com if",
-    "text": "3. Decisão com if\nO bloco dentro de if só é executado quando a condição é verdadeira (TRUE).\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir abundancia = 25]\n    B --&gt; C{abundancia &gt; 20?}\n    C --&gt;|Sim| D[/Exibir \"Abundância elevada\"/]\n    C --&gt;|Não| E[Seguir sem exibir mensagem]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\nCódigo em R\nabundancia &lt;- 25\n\nif (abundancia &gt; 20) {\n  print(\"Abundância elevada\")\n}\nComo 25 &gt; 20 é verdadeiro, a mensagem é exibida. Se a condição fosse falsa, o bloco seria ignorado."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#exemplo-1-calcular-a-densidade-populacional",
+    "href": "aulas/aula2_estruturas_programacao/index.html#exemplo-1-calcular-a-densidade-populacional",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "1.1 Exemplo 1: calcular a densidade populacional",
+    "text": "1.1 Exemplo 1: calcular a densidade populacional\nImagine que queremos calcular a densidade de uma população de animais em uma determinada área.\n\n# Número de indivíduos observados\nindividuos &lt;- 150\n\n# Área amostrada em hectares\narea &lt;- 30\n\n# Calcular a densidade populacional\ndensidade &lt;- individuos / area\n\n# Exibir o resultado\ndensidade\n\n[1] 5\n\n\nNesse exemplo, as instruções são executadas na seguinte ordem:\n\nArmazenar o número de indivíduos.\nArmazenar a área amostrada.\nDividir o número de indivíduos pela área.\nExibir o resultado.\n\nA densidade populacional calculada é de 5 indivíduos por hectare.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "4. Decisão com if...else",
-    "text": "4. Decisão com if...else\nUse if...else quando o algoritmo deve escolher entre dois caminhos.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir individuos = 8]\n    B --&gt; C{individuos &gt;= 10?}\n    C --&gt;|Sim| D[/Exibir \"Espécie abundante\"/]\n    C --&gt;|Não| E[/Exibir \"Espécie pouco abundante\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\nCódigo em R\nindividuos &lt;- 8\n\nif (individuos &gt;= 10) {\n  print(\"Espécie abundante\")\n} else {\n  print(\"Espécie pouco abundante\")\n}\nComo 8 &gt;= 10 é falso, o programa exibe \"Espécie pouco abundante\"."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#exemplo-2-calcular-a-média-de-abundância",
+    "href": "aulas/aula2_estruturas_programacao/index.html#exemplo-2-calcular-a-média-de-abundância",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "1.2 Exemplo 2: calcular a média de abundância",
+    "text": "1.2 Exemplo 2: calcular a média de abundância\n\n# Abundância de indivíduos em três parcelas\nparcela_1 &lt;- 12\nparcela_2 &lt;- 18\nparcela_3 &lt;- 15\n\n# Calcular a média\nmedia &lt;- (parcela_1 + parcela_2 + parcela_3) / 3\n\n# Exibir o resultado\nmedia\n\n[1] 15\n\n\nAs operações são realizadas sequencialmente, sem que o programa precise escolher entre alternativas.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else-if...else",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-if...else-if...else",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "5. Decisão com if...else if...else",
-    "text": "5. Decisão com if...else if...else\nQuando há mais de duas possibilidades, podemos testar condições em sequência. O primeiro bloco cuja condição seja verdadeira será executado.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir riqueza = 12]\n    B --&gt; C{riqueza &lt; 5?}\n    C --&gt;|Sim| D[/Exibir \"Riqueza baixa\"/]\n    C --&gt;|Não| E{riqueza &lt; 15?}\n    E --&gt;|Sim| F[/Exibir \"Riqueza intermediária\"/]\n    E --&gt;|Não| G[/Exibir \"Riqueza elevada\"/]\n    D --&gt; H([Fim])\n    F --&gt; H\n    G --&gt; H\n\n\n\n\n\n\n\nCódigo em R\nriqueza &lt;- 12\n\nif (riqueza &lt; 5) {\n  print(\"Riqueza baixa\")\n} else if (riqueza &lt; 15) {\n  print(\"Riqueza intermediária\")\n} else {\n  print(\"Riqueza elevada\")\n}\nComo 12 &lt; 5 é falso e 12 &lt; 15 é verdadeiro, a classificação será intermediária."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-sequencial",
+    "href": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-sequencial",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "1.3 Fluxograma de uma estrutura sequencial",
+    "text": "1.3 Fluxograma de uma estrutura sequencial\nUma estrutura sequincial pode ser representada pelo seguinte fluxograma geral:\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler os dados/]\n    B --&gt; C[Realizar os cálculos]\n    C --&gt; D[/Exibir o resultado/]\n    D --&gt; E([Fim])",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-operadores-lógicos",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#decisão-com-operadores-lógicos",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "6. Decisão com operadores lógicos",
-    "text": "6. Decisão com operadores lógicos\nO operador && exige que as duas condições sejam verdadeiras. Se uma delas for falsa, o resultado conjunto será falso.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir temperatura = 25 e umidade = 70]\n    B --&gt; C{temperatura &gt; 20 E umidade &gt; 60?}\n    C --&gt;|Sim| D[/Exibir \"Condições favoráveis\"/]\n    C --&gt;|Não| E[/Exibir \"Condições não atendem aos critérios\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\nCódigo em R\ntemperatura &lt;- 25\numidade &lt;- 70\n\nif (temperatura &gt; 20 &&\n    umidade &gt; 60) {\n  print(\"Condições favoráveis\")\n} else {\n  print(\"Condições não atendem aos critérios\")\n}\nEm R, && e || são úteis em decisões que avaliam uma única condição lógica. & e | permitem avaliações elemento a elemento em vetores."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-if",
+    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-if",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "2.1 Estrutura if",
+    "text": "2.1 Estrutura if\nA estrutura if executa um bloco de código somente quando determinada condição é verdadeira.\nSintaxe:\nif (condicao) {\n  # Instruções executadas se a condição for TRUE\n}\n\n2.1.1 Exemplo: verificar uma abundância\n\nabundancia &lt;- 25\n\nif (abundancia &gt; 20) {\n  print(\"Abundância elevada\")\n}\n\n[1] \"Abundância elevada\"\n\n\nComo a abundância é maior que 20 (TRUE), a mensagem será exibida. Caso contrário (FALSE), nenhuma instrução dentro do bloco será executada.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-percorrer-posições",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-percorrer-posições",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "7. Repetição com for: percorrer posições",
-    "text": "7. Repetição com for: percorrer posições\nO for é útil quando sabemos qual sequência ou conjunto de valores será percorrido.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir abundancias = 12, 8, 25, 17, 10]\n    B --&gt; C[Definir i como cada posição]\n    C --&gt; D{Há uma próxima posição?}\n    D --&gt;|Sim| E[\"Exibir o valor da posição atual\"]\n    E --&gt; C\n    D --&gt;|Não| F([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\nfor (i in 1:length(abundancias)) {\n  print(abundancias[i])\n}\ni representa a posição no vetor; abundancias[i] acessa o valor nessa posição."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else",
+    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "2.2 2.2. Estrutura if...else",
+    "text": "2.2 2.2. Estrutura if...else\nA estrutura if...else permite escolher entre dois caminhos: um quando a condição é verdadeira e outro quando ela é falsa.\nSintaxe:\nif (condicao) {\n  # Instruções se TRUE\n} else {\n  # Instruções se FALSE\n}\n\n2.2.1 Exemplo: classificar uma espécie\n\nindividuos &lt;- 8\n\nif (individuos &gt;= 10) {\n  print(\"Espécie abundante\")\n} else {\n  print(\"Espécie pouco abundante\")\n}\n\n[1] \"Espécie pouco abundante\"\n\n\nComo o número de indivíduos é menor que 10, o programa exibirá \"Espécie pouco abundante\".",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-somar-abundâncias",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-for-somar-abundâncias",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "8. Repetição com for: somar abundâncias",
-    "text": "8. Repetição com for: somar abundâncias\nUma variável acumuladora guarda o resultado parcial e é atualizada a cada repetição.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir abundancias]\n    B --&gt; C[Definir total = 0]\n    C --&gt; D[Percorrer cada posição i]\n    D --&gt; E{Há uma próxima posição?}\n    E --&gt;|Sim| F[\"Somar abundancias[i] ao total\"]\n    F --&gt; D\n    E --&gt;|Não| G[/Exibir total/]\n    G --&gt; H([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\n\nfor (i in 1:length(abundancias)) {\n  total &lt;- total + abundancias[i]\n}\n\ntotal\nResultado: 72. A cada volta, o valor da parcela atual é adicionado ao total acumulado."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else-if...else",
+    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-if...else-if...else",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "2.3 Estrutura if...else if...else",
+    "text": "2.3 Estrutura if...else if...else\nQuando existem mais de duas possibilidades, podemos utilizar else if para avaliar condições adicionais.\n\n2.3.1 Exemplo: classificar a riqueza de espécies\n\nriqueza &lt;- 12\n\nif (riqueza &lt; 5) {\n  print(\"Riqueza baixa\")\n} else if (riqueza &lt; 15) {\n  print(\"Riqueza intermediária\")\n} else {\n  print(\"Riqueza elevada\")\n}\n\n[1] \"Riqueza intermediária\"\n\n\nNesse exemplo:\n\nRiqueza menor que 5: baixa.\nRiqueza maior ou igual a 5 e menor que 15: intermediária.\nRiqueza maior ou igual a 15: elevada.\n\nO programa verifica as condições na ordem em que foram escritas e executa somente o primeiro bloco cuja condição seja verdadeira.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-while",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-while",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "9. Repetição com while",
-    "text": "9. Repetição com while\nO while testa a condição antes de executar o bloco. Neste exemplo, a soma continua enquanto o total for menor que 30 e ainda houver elementos no vetor.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir total igual a zero e i igual a um\"]\n    B --&gt; C{\"Total menor que 30 e ainda há elementos no vetor?\"}\n    C --&gt;|Sim| D[\"Adicionar o elemento da posição i ao total\"]\n    D --&gt; E[\"Incrementar i em uma unidade\"]\n    E --&gt; C\n    C --&gt;|Não| F[/Exibir total/]\n    F --&gt; G([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nwhile (total &lt; 30 &&\n       i &lt;= length(abundancias)) {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n}\n\nprint(total)\nResultado: 45. A soma ultrapassa 30 quando o terceiro valor é adicionado. Atualizar i evita repetir indefinidamente a mesma posição."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-decisão",
+    "href": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-decisão",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "2.4 Fluxograma de uma estrutura de decisão",
+    "text": "2.4 Fluxograma de uma estrutura de decisão\nAs estruturas de decisão podem ser representadas da seguinte forma, em um fluxograma. Lembre-se que para resolver a lista 1 de exercícios vocês já utilizaram esse tipo de estrutura.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler a abundância/]\n    B --&gt; C{Abundância maior que 20?}\n    C --&gt;|Sim| D[/Exibir \"Elevada\"/]\n    C --&gt;|Não| E[/Exibir \"Baixa ou igual a 20\"/]\n    D --&gt; F([Fim])\n    E --&gt; F",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-repeat-e-break",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#repetição-com-repeat-e-break",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "10. Repetição com repeat e break",
-    "text": "10. Repetição com repeat e break\nO repeat não testa uma condição de entrada. O bloco começa a executar e precisa conter uma condição de parada, que pode usar break.\n\n\nFluxograma\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir total = 0 e i = 1]\n    B --&gt; C[Somar abundancias[i] ao total]\n    C --&gt; D[Incrementar i]\n    D --&gt; E{total &gt;= 30 OU i &gt; número de elementos?}\n    E --&gt;|Sim| F[Interromper com break]\n    E --&gt;|Não| C\n    F --&gt; G[/Exibir total/]\n    G --&gt; H([Fim])\n\n\n\n\n\n\n\nCódigo em R\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nrepeat {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n\n  if (total &gt;= 30 ||\n      i &gt; length(abundancias)) {\n    break\n  }\n}\n\ntotal\nResultado: 45. O break interrompe a repetição assim que uma das condições de parada é satisfeita."
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#operadores-utilizados-nas-condições",
+    "href": "aulas/aula2_estruturas_programacao/index.html#operadores-utilizados-nas-condições",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "2.5 Operadores utilizados nas condições",
+    "text": "2.5 Operadores utilizados nas condições\nOs operadores relacionais e lógicos permitem construir condições mais elaboradas.\n\n\n\n\n\n\n\n\nOperador em R\nSignificado\nExemplo\n\n\n\n\n&gt;\nMaior que\nx &gt; 10\n\n\n&lt;\nMenor que\nx &lt; 10\n\n\n&gt;=\nMaior ou igual a\nx &gt;= 10\n\n\n&lt;=\nMenor ou igual a\nx &lt;= 10\n\n\n==\nIgual a\nx == 10\n\n\n!=\nDiferente de\nx != 10\n\n\n&\nE lógico, elemento a elemento\nx &gt; 5 & x &lt; 20\n\n\n|\nOU lógico, elemento a elemento\nx &lt; 5 | x &gt; 20\n\n\n!\nNegação lógica\n!(x &gt; 10)\n\n\n&&\nE lógico, considerando o primeiro elemento\nx &gt; 5 && y &lt; 20\n\n\n||\nOU lógico, considerando o primeiro elemento\nx &lt; 5 || y &gt; 20\n\n\n\n\n2.5.1 Exemplo: combinar condições\n\ntemperatura &lt;- 25\numidade &lt;- 70\n\nif (temperatura &gt; 20 && umidade &gt; 60) {\n  print(\"Condições favoráveis\")\n} else {\n  print(\"Condições não atendem aos critérios\")\n}\n\n[1] \"Condições favoráveis\"\n\n\nO programa exibirá \"Condições favoráveis\" somente se as duas condições forem verdadeiras.\nAtenção: em R, & e | são usados frequentemente para avaliar vetores elemento a elemento. Já && e || são apropriados para condições de decisão que precisam avaliar apenas o primeiro elemento lógico.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula2_estruturas_programacao/slides.html#comparação-das-estruturas-de-controle",
-    "href": "aulas/aula2_estruturas_programacao/slides.html#comparação-das-estruturas-de-controle",
-    "title": "Estruturas de programação: estruturas de controle",
-    "section": "11. Comparação das estruturas de controle",
-    "text": "11. Comparação das estruturas de controle\n\n\nFluxograma geral\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Executar instruções]\n    B --&gt; C{É necessária uma decisão?}\n    C --&gt;|Sim| D[Escolher caminho com if]\n    C --&gt;|Não| E{É necessário repetir?}\n    E --&gt;|Sim| F[Usar for, while ou repeat]\n    E --&gt;|Não| G[Seguir para a próxima instrução]\n    D --&gt; H([Continuar o algoritmo])\n    F --&gt; H\n    G --&gt; H\n\n\n\n\n\n\n\nReferência em R\n# Sequência\nx &lt;- 10\ny &lt;- x * 2\n\n# Decisão\nif (y &gt; 10) {\n  print(\"Maior que 10\")\n} else {\n  print(\"10 ou menos\")\n}\n\n# Repetição\nfor (i in 1:3) {\n  print(i)\n}\n\n\n\nEstrutura\nQuando usar\n\n\n\n\nSequencial\nExecutar passos em ordem\n\n\nif / if...else\nEscolher um caminho\n\n\nfor\nPercorrer uma sequência\n\n\nwhile\nRepetir enquanto a condição for verdadeira\n\n\nrepeat\nRepetir até executar break"
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-for",
+    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-for",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "3.1 Estrutura for",
+    "text": "3.1 Estrutura for\nA estrutura for é utilizada quando queremos repetir instruções para cada elemento de uma sequência ou vetor.\nSintaxe:\nfor (variavel in sequencia) {\n  # Instruções que serão repetidas\n}\nA cada repetição, a variável assume o próximo valor da sequência.\n\n3.1.1 Exemplo 1: contar indivíduos em parcelas\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\nfor (i in 1:length(abundancias)) {\n  print(abundancias[i])\n}\n\n[1] 12\n[1] 8\n[1] 25\n[1] 17\n[1] 10\n\n\nO programa exibirá a abundância de cada parcela, uma de cada vez.\nNesse exemplo:\n\nabundancias é um vetor com os dados.\ni indica a posição do elemento que será acessado.\nabundancias[i] retorna o valor armazenado naquela posição.\n\nEsse mesmo código pode ser escrito da seguinte maneira:\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\nfor (i in abundancias) {\n  print(i)\n}\n\n[1] 12\n[1] 8\n[1] 25\n[1] 17\n[1] 10\n\n\nNesse caso o índice i assume cada valor contido no vetor abundância. Diferentemente do exemplo anterior, aqui ele indica diretamente o valor, e não a posição.\n\n\n3.1.2 Exemplo 2: calcular o total de indivíduos\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\n\nfor (i in 1:length(abundancias)) {\n  total &lt;- total + abundancias[i]\n}\n\ntotal\n\n[1] 72\n\n\nA cada repetição, o programa acrescenta a abundância da parcela atual ao total acumulado.\nO resultado final é 72 indivíduos.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#macroecologia-macroevolutiva-algumas-questões",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#macroecologia-macroevolutiva-algumas-questões",
-    "title": "Ecologia evolutiva",
-    "section": "(Macro)Ecologia (Macro)evolutiva: algumas questões",
-    "text": "(Macro)Ecologia (Macro)evolutiva: algumas questões"
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-while",
+    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-while",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "3.2 Estrutura while",
+    "text": "3.2 Estrutura while\nA estrutura while repete um bloco de instruções enquanto uma condição for verdadeira.\nSintaxe:\nwhile (condicao) {\n  # Instruções repetidas\n}\nAntes de cada repetição, o programa verifica a condição. Se ela for falsa desde o início, nenhuma repetição será realizada.\n\n3.2.1 Exemplo: acumular abundâncias até atingir um limite\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nwhile (total &lt; 30 && i &lt;= length(abundancias)) {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n}\n\nprint(total)\n\n[1] 45\n\n\nO programa soma as abundâncias na ordem do vetor até que o total alcance ou ultrapasse 30, ou até que todos os elementos tenham sido utilizados.\nNesse exemplo, o resultado será 45, pois a soma passa de 30 ao incluir o terceiro elemento.\nObserve que a variável i é incrementada a cada repetição. Sem essa atualização, o programa poderia continuar indefinidamente se a condição permanecesse verdadeira.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão",
-    "title": "Ecologia evolutiva",
-    "section": "Filogenia como fonte de “confusão””",
-    "text": "Filogenia como fonte de “confusão””"
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#estrutura-repeat",
+    "href": "aulas/aula2_estruturas_programacao/index.html#estrutura-repeat",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "3.3 Estrutura repeat",
+    "text": "3.3 Estrutura repeat\nA estrutura repeat executa um bloco de instruções repetidamente até que um comando break interrompa o processo.\nSintaxe:\nrepeat {\n  # Instruções repetidas\n\n  if (condicao_de_parada) {\n    break\n  }\n}\nDiferentemente de while, a estrutura repeat não possui uma condição de entrada. Por isso, é importante definir uma condição de parada dentro do bloco.\n\n3.3.1 Exemplo: acumular abundâncias\n\nabundancias &lt;- c(12, 8, 25, 17, 10)\n\ntotal &lt;- 0\ni &lt;- 1\n\nrepeat {\n  total &lt;- total + abundancias[i]\n  i &lt;- i + 1\n\n  if (total &gt;= 30 || i &gt; length(abundancias)) {\n    break\n  }\n}\n\ntotal\n\n[1] 45\n\n\nNesse exemplo, o programa acumula os valores até atingir pelo menos 30 indivíduos ou até percorrer todo o vetor.\nO resultado será 45.\nO comando break interrompe imediatamente a repetição quando a condição de parada é satisfeita.",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão-1",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenia-como-fonte-de-confusão-1",
-    "title": "Ecologia evolutiva",
-    "section": "Filogenia como fonte de “confusão””",
-    "text": "Filogenia como fonte de “confusão””"
+    "objectID": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-repetição",
+    "href": "aulas/aula2_estruturas_programacao/index.html#fluxograma-de-uma-estrutura-de-repetição",
+    "title": "Aula 2 - estruturas de programação (Controle)",
+    "section": "3.4 Fluxograma de uma estrutura de repetição",
+    "text": "3.4 Fluxograma de uma estrutura de repetição\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[Definir total = 0 e i = 1]\n    B --&gt; C{i menor ou igual ao número de elementos?}\n    C --&gt;|Sim| D[Adicionar o elemento ao total]\n    D --&gt; E[Incrementar i]\n    E --&gt; C\n    C --&gt;|Não| F[/Exibir o total/]\n    F --&gt; G([Fim])",
+    "crumbs": [
+      "Aulas",
+      "Aula 2 - Estruturas de programação"
+    ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos",
-    "title": "Ecologia evolutiva",
-    "section": "Filogenias como “proxy” de padrões e processos",
-    "text": "Filogenias como “proxy” de padrões e processos"
+    "objectID": "aulas/aula0_preparacao_computadores/index.html",
+    "href": "aulas/aula0_preparacao_computadores/index.html",
+    "title": "Instruções iniciais para a disciplina",
+    "section": "",
+    "text": "Para que a disciplina ocorra de maneira mais suave para todos e todas, é necessário que alguns ajustes iniciais sejam feitos. Durante a disciplina iremos utilizar intensamente atividades práticas que envolvem a escrita e execução de códigos para resolução destes exercícios. Por isso, e para facilitar a entrega e compartilhamento destes exercícios, iremos utilizar algumas ferramentas externas ao moodle.\nApesar das ferramentas adicionais a nossa comunicação principal será feita via moodle.\nDe maneira resumida, você precisa seguir os seguintes passos:",
+    "crumbs": [
+      "Aulas",
+      "Aula 0 - Preparação para início da disciplina"
+    ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos-1",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-proxy-de-padrões-e-processos-1",
-    "title": "Ecologia evolutiva",
-    "section": "Filogenias como “proxy” de padrões e processos",
-    "text": "Filogenias como “proxy” de padrões e processos"
+    "objectID": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos-para-pacote-de-benefícios-de-estudantes",
+    "href": "aulas/aula0_preparacao_computadores/index.html#pré-requisitos-para-pacote-de-benefícios-de-estudantes",
+    "title": "Instruções iniciais para a disciplina",
+    "section": "Pré-requisitos para pacote de benefícios de estudantes",
+    "text": "Pré-requisitos para pacote de benefícios de estudantes\nAntes de iniciar, certifique-se de ter em mãos:\n\nEmail Institucional: Acesso ao seu e-mail fornecido pela instituição de ensino (geralmente terminado em .edu.br ou domínio oficial da escola/universidade). Para a maioria isso corresponde ao email com domínio @ufmg\nComprovante de Vínculo: Foto ou PDF de um documento que comprove que você está matriculado no semestre atual. Exemplos válidos são: Carteirinha de estudante com data de validade visível, declaração de matrícula recente ou histórico escolar do período atual.\nDispositivo com Câmera: Celular ou computador com webcam (o GitHub pode exigir uma foto do seu comprovante enviada em tempo real).\n\n\nPasso 1: Criar uma Conta no GitHub\nSe você já possui uma conta pessoal no GitHub, pode pular para o Passo 2. Caso contrário, siga os passos abaixo:\n\nAcesse o site oficial: github.com.\nClique no botão “Sign up” (Cadastrar-se) no canto superior direito.\nInsira seu e-mail.\n\n\n\n\n\n\n\nDica\n\n\n\nDica Importante\nVocê pode usar seu e-mail pessoal para criar a conta principal e adicionar o e-mail institucional depois. Isso garante que você não perderá o acesso ao seu perfil após se formar ou quando seu vínculo com a UFMG acabar!\n\nCrie uma senha forte e escolha um username (nome de usuário) profissional (ex: nome-sobrenome).\nResponda ao desafio de verificação de segurança (captcha).\nDigite o código de verificação enviado para o seu e-mail.\n\n\n\n\n\nPasso 2: Vincular o E-mail Institucional à Conta\nPara validar seu status de estudante, seu e-mail acadêmico deve estar associado à sua conta do GitHub, para isso:\n\nFaça login na sua conta no GitHub.\nClique na sua foto de perfil (canto superior direito) e vá em Settings (Configurações).\nNo menu esquerdo, clique em Emails.\nEm Add email address, digite seu e-mail institucional e clique em Add.\nAcesse a caixa de entrada do seu e-mail acadêmico e clique no link de confirmação enviado pelo GitHub.\n\n\n\nPasso 3: Solicitar benefícios de estudante no Github\nCom a conta criada e o e-mail verificado, siga o processo de solicitação do pacote de benefícios:\n\nAcesse o portal de do GitHub: https://education.github.com/pack?ref=apidog.com\nEm “Select your academic status”, selecione a opção Student como seu status\nNa janela aberta, indique a insituição que você faz parte, selecione e confirme\nFaça um upload de um documento com foto que confirme seu status como estudante. Nesse momento você precisará permitir o uso da sua câmera pelo site. Certifique-se de que o seu nome completo, nome da instituição e data de validade/semestre atual estejam visíveis e legíveis.\nEnvie a inscrição e aguarde a aprovação\n\nA verificação pode levar de poucos minutos até alguns dias, dependendo da demanda e da clareza dos documentos enviados. Você receberá um e-mail informando se seu pedido foi aprovado ou se necessita de correções.\nEm caso de recusa verifique se o documento enviado tem a data do semestre atual, se o nome da escola bate exatamente com a sua seleção ou tente realizar o processo conectado na rede Wi-Fi da sua instituição (se disponível).\n\n\n\n\n\n\nImportante\n\n\n\nO Github será a plataforma que iremos utilizar para a realização de todas as atividades práticas, por isso a importância de realizar esse cadastro antes do início das aulas",
+    "crumbs": [
+      "Aulas",
+      "Aula 0 - Preparação para início da disciplina"
+    ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-fonte-de-informação-de-processos-históricos",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#filogenias-como-fonte-de-informação-de-processos-históricos",
-    "title": "Ecologia evolutiva",
-    "section": "Filogenias como fonte de informação de processos históricos",
-    "text": "Filogenias como fonte de informação de processos históricos"
+    "objectID": "aulas/aula0_preparacao_computadores/index.html#como-iniciar-o-seu-codespaces",
+    "href": "aulas/aula0_preparacao_computadores/index.html#como-iniciar-o-seu-codespaces",
+    "title": "Instruções iniciais para a disciplina",
+    "section": "Como iniciar o seu codespaces",
+    "text": "Como iniciar o seu codespaces\nComo ele funciona na prática durante o curso?\n\nA partir de um repositório modelo disponibilizado no GitHub. Você clica no botão verde Code, na aba Codespaces clique em Create codespace on main, como mostrado na imagem abaixo:\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\nAceitem o convite nesse link para realizar esse procedimento.\n\nEm poucos segundos (pode demorar mais ou menos dependendo da conexão de internet), uma tela exatamente igual ao VS Code se abre no navegador. Todas as linguagens, ferramentas, extensões e arquivos necessários para as aulas e tarefas já vêm instalados e testados. A partir daqui basta iniciar os seus códigos e exercícios\nSeu progresso fica salvo na nuvem. Se você começar um trabalho no laboratório da universidade, pode fechá-lo e continuar exatamente de onde parou na sua casa. Ou abri-lô de novo quando quiser retomar o trabalho. Para abrir novamente o codespaces basta seguir os passos da indicados no passo 1 mas agora você verá um nome para o codespaces, basta clicar nele que será iniciado\n\n\n\n\n\n\nIniciando Codespaces\n\n\n\n\n\n\n\n\n\n\nImportante\n\n\n\nVocê fará esse processo de configuração apenas uma vez. Isso pode ser feito a partir de qualquer computador, inclusive o seu pessoal. O importante é que isso seja feito antes do início das aulas. Uma vez realizado esse procedimento basta abrir o codespace em qualquer outro computador a partir do repositório do Github como indicado no passo um, com a diferença que ao invés de criar um novo Codespaces, iremos apenas abrir o que já existe",
+    "crumbs": [
+      "Aulas",
+      "Aula 0 - Preparação para início da disciplina"
+    ]
   },
   {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado",
-    "title": "Ecologia evolutiva",
-    "section": "Tentativa de compreender o passado",
-    "text": "Tentativa de compreender o passado"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado-1",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#tentativa-de-compreender-o-passado-1",
-    "title": "Ecologia evolutiva",
-    "section": "Tentativa de compreender o passado",
-    "text": "Tentativa de compreender o passado"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#ferramentas-de-inferência-para-entender-o-passado-um-pequeno-parênteses",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#ferramentas-de-inferência-para-entender-o-passado-um-pequeno-parênteses",
-    "title": "Ecologia evolutiva",
-    "section": "Ferramentas de inferência para entender o passado (um pequeno parênteses)",
-    "text": "Ferramentas de inferência para entender o passado (um pequeno parênteses)"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-1",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-1",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-2",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-2",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-3",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-3",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-4",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-4",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-5",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-5",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-6",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-6",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
-  },
-  {
-    "objectID": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-7",
-    "href": "aulas/aula0_preparacao_computadores/slides.html#uma-brevíssima-explicação-sobre-likelihood-7",
-    "title": "Ecologia evolutiva",
-    "section": "Uma brevíssima explicação sobre likelihood",
-    "text": "Uma brevíssima explicação sobre likelihood"
+    "objectID": "aulas/aula0_preparacao_computadores/index.html#slides-da-aula-e-arquivos-de-apoio",
+    "href": "aulas/aula0_preparacao_computadores/index.html#slides-da-aula-e-arquivos-de-apoio",
+    "title": "Instruções iniciais para a disciplina",
+    "section": "Slides da aula e arquivos de apoio",
+    "text": "Slides da aula e arquivos de apoio\nAqui você encontra os slides apresentados em aula sobre esse tópico\n\n\n\n\nAbrir o PDF em uma nova página",
+    "crumbs": [
+      "Aulas",
+      "Aula 0 - Preparação para início da disciplina"
+    ]
   }
 ]
