@@ -1,0 +1,343 @@
+---
+title: "Estruturas de Dados"
+subtitle: "Organização, armazenamento e acesso à informação (indexação)"
+author: Gabriel Nakamura
+lang: pt-BR
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+Em programação, **estruturas de dados** são formas de organizar, armazenar e acessar informações na memória de um computador.
+
+Diferentes linguagens de programação oferecem estruturas de dados com características próprias, mas muitos conceitos são compartilhados entre elas.
+
+As estruturas de dados permitem organizar informações de diferentes maneiras, dependendo da natureza dos dados e das operações que desejamos realizar.
+
+Podemos organizar as principais estruturas de dados em três grandes categorias:
+
+1.  Coleções sequenciais;
+2.  Coleções flexíveis;
+3.  Estruturas compostas.
+
+# Coleções sequenciais
+
+Coleções sequenciais organizam elementos em uma sequência, na qual cada elemento ocupa uma posição determinada.
+
+O acesso aos elementos ocorre por meio de índices numéricos, que indicam a posição ocupada por cada elemento.
+
+## Vetores (Arrays)
+
+Vetores são estruturas que armazenam uma sequência de elementos de um mesmo tipo de dado.
+
+Cada elemento ocupa uma posição na sequência e pode ser acessado individualmente por meio de um índice.
+
+**Características:**
+
+-   Organizam elementos em uma sequência;
+-   Permitem acesso por posição;
+-   Armazenam elementos de um mesmo tipo;
+-   São utilizados para representar conjuntos de valores.
+
+Exemplo em R:
+
+``` r
+abundancia <- c(15, 23, 8, 42, 11)
+
+# Acessar o primeiro elemento
+abundancia[1]
+
+# Acessar o terceiro elemento
+abundancia[3]
+
+# Acessar vários elementos
+abundancia[c(1, 3, 5)]
+```
+
+Também é possível atribuir nomes aos elementos de um vetor:
+
+``` r
+abundancia <- c(
+  especie_A = 15,
+  especie_B = 23,
+  especie_C = 8
+)
+
+# Acessar pelo nome
+abundancia["especie_B"]
+```
+
+Nesse caso, temos um **vetor nomeado** (*named vector*). Apesar de permitir acesso por nomes, sua estrutura continua sendo um vetor.
+
+## Matrizes (Matrices)
+
+Matrizes organizam elementos em duas dimensões: linhas e colunas.
+
+Assim como os vetores, matrizes tradicionais armazenam elementos de um mesmo tipo de dado.
+
+**Características:**
+
+-   Organizam dados em linhas e colunas;
+-   Permitem acesso por dois índices: linha e coluna;
+-   Geralmente armazenam elementos homogêneos;
+-   São úteis para representar dados tabulares homogêneos e operações matemáticas.
+
+Exemplo em R:
+
+``` r
+abundancia <- matrix(
+  c(10, 15, 20, 25, 30, 35),
+  nrow = 3,
+  ncol = 2
+)
+
+# Acessar o elemento da primeira linha e segunda coluna
+abundancia[1, 2]
+
+# Acessar toda a primeira linha
+abundancia[1, ]
+
+# Acessar toda a segunda coluna
+abundancia[, 2]
+```
+
+# Coleções flexíveis
+
+Coleções flexíveis permitem armazenar e organizar elementos de maneira menos restritiva.
+
+Diferentemente dos vetores e matrizes tradicionais, essas estruturas podem armazenar elementos de diferentes tipos ou permitir diferentes formas de acesso (ainda que elementos em vetores podem ser acessados de diferentes formas em R).
+
+## Listas (Lists)
+
+Listas são estruturas que armazenam coleções de elementos, permitindo combinar diferentes tipos de dados e até mesmo outras estruturas de dados. 
+
+::: callout-tip
+É importante lembrar que esse tipo de estrutura não é comum a todas as linguagens de programação. As características colocadas aqui são específicas da linguagem `R`
+:::
+
+**Características:**
+
+-   Podem armazenar elementos de diferentes tipos;
+-   Podem conter vetores, matrizes, outras listas e objetos complexos;
+-   Permitem acesso por posição ou por nome;
+-   São úteis para organizar informações heterogêneas.
+
+Exemplo em R:
+
+``` r
+dados <- list(
+  especie = "Canis lupus",
+  abundancia = 25,
+  distribuicao = c("Brasil", "Argentina"),
+  extinta = FALSE
+)
+
+# Acessar um elemento pelo nome
+dados$especie
+
+# Acessar um elemento pelo índice
+dados[[2]]
+
+# Acessar um elemento pelo nome usando colchetes duplos
+dados[["abundancia"]]
+```
+
+Uma característica importante das listas é que seus elementos podem ser outras estruturas de dados.
+
+Por exemplo:
+
+``` r
+dados <- list(
+  identificacao = list(
+    especie = "Canis lupus",
+    familia = "Canidae"
+  ),
+  abundancia = c(10, 15, 20),
+  medidas = matrix(c(1.2, 1.5, 2.0, 2.3), nrow = 2)
+)
+```
+
+## Dicionários (Dictionaries / Maps)
+
+Dicionários são estruturas que organizam informações em pares de chave e valor (*key-value pairs*).
+
+Cada valor é associado a uma chave, que permite localizar e acessar a informação correspondente.
+
+**Características:**
+
+-   Organizam informações em pares chave-valor;
+-   Permitem acesso por meio de chaves;
+-   As chaves geralmente precisam ser únicas;
+-   São úteis para associar identificadores a informações.
+
+Exemplo conceitual em Python:
+
+``` python
+abundancia = {
+    "especie_A": 15,
+    "especie_B": 23,
+    "especie_C": 8
+}
+
+# Acessar o valor associado a uma chave
+abundancia["especie_B"]
+```
+
+::: callout-note
+No R, não existe uma estrutura nativa chamada `dictionary`. Entretanto, listas nomeadas podem desempenhar uma função semelhante:
+
+``` r
+abundancia <- list(
+  especie_A = 15,
+  especie_B = 23,
+  especie_C = 8
+)
+
+# Acessar o valor associado a um nome
+abundancia[["especie_B"]]
+```
+:::
+
+É importante destacar que listas nomeadas e dicionários não são estruturas rigorosamente equivalentes. Por exemplo, listas nomeadas em R podem apresentar nomes repetidos, enquanto dicionários geralmente exigem chaves únicas.
+
+# Estruturas compostas
+
+Estruturas compostas permitem agrupar diferentes informações relacionadas em uma única unidade lógica.
+
+Elas são especialmente úteis quando precisamos representar entidades que possuem diferentes características ou atributos.
+
+## Registros e estruturas (Records / Structs)
+
+Registros são estruturas que agrupam diferentes variáveis, que podem apresentar tipos de dados distintos, sob uma mesma unidade.
+
+Por exemplo, podemos representar uma espécie por meio de diferentes atributos:
+
+-   Nome científico;
+-   Família;
+-   Massa corporal;
+-   Habitat;
+-   Status de conservação.
+
+Em linguagens como C, C++ e Julia, estruturas desse tipo podem ser implementadas por meio de `struct`. Em Python, podemos utilizar classes ou outras estruturas específicas.
+
+Exemplo em C:
+
+``` c
+struct Especie {
+    char nome[50];
+    char familia[50];
+    float massa;
+    int ameacada;
+};
+```
+
+No R, podemos representar uma estrutura semelhante utilizando uma lista nomeada:
+
+``` r
+especie <- list(
+  nome = "Panthera onca",
+  familia = "Felidae",
+  massa = 90,
+  ameacada = TRUE
+)
+
+# Acessar os atributos
+especie$nome
+especie$massa
+```
+
+## Data frames (para dados tabulares)
+
+Data frames são estruturas especializadas na organização de dados tabulares, distribuídos em linhas e colunas.
+
+Cada coluna representa uma variável, enquanto cada linha representa uma observação.
+
+Diferentemente das matrizes, os data frames permitem que diferentes colunas armazenem diferentes tipos de dados.
+
+**Características:**
+
+-   Organizam dados em linhas e colunas;
+-   Cada coluna representa uma variável;
+-   Cada linha representa uma observação;
+-   Diferentes colunas podem apresentar diferentes tipos de dados;
+-   São amplamente utilizados em análises estatísticas e científicas.
+
+Exemplo em R:
+
+``` r
+especies <- data.frame(
+  especie = c("Panthera onca", "Puma concolor", "Leopardus pardalis"),
+  familia = c("Felidae", "Felidae", "Felidae"),
+  massa = c(90, 60, 12),
+  ameacada = c(TRUE, FALSE, FALSE)
+)
+
+# Visualizar o data frame
+especies
+
+# Acessar uma coluna
+especies$especie
+
+# Acessar uma linha e coluna
+especies[1, 3]
+
+# Selecionar linhas
+especies[especies$massa > 20, ]
+```
+
+Data frames são encontrados em diferentes linguagens e ambientes de programação, embora possam receber nomes e implementações diferentes:
+
+-   R: `data.frame` e `tibble`;
+-   Python: `DataFrame`, do pacote pandas;
+-   Julia: `DataFrame`, do pacote DataFrames.jl;
+-   MATLAB: `table`.
+
+# Comparando as estruturas de dados
+
+As diferentes estruturas de dados apresentam características específicas que determinam como as informações são organizadas e acessadas.
+
+| Estrutura | Organização | Tipos de dados | Acesso |
+|------------------|------------------|------------------|------------------|
+| Vetor | Sequencial | Geralmente homogêneos | Posição ou nome |
+| Matriz | Linhas e colunas | Homogêneos | Linha e coluna |
+| Lista | Coleção de elementos | Heterogêneos | Posição ou nome |
+| Dicionário | Pares chave-valor | Valores heterogêneos, dependendo da linguagem | Chave |
+| Registro | Conjunto de atributos | Heterogêneos | Nome do atributo ou campo |
+| Data frame | Linhas e colunas | Diferentes tipos entre colunas | Linha, coluna ou nome |
+
+# Propriedades importantes das estruturas de dados
+
+Para compreender e comparar diferentes estruturas de dados, podemos considerar algumas propriedades fundamentais:
+
+**Homogeneidade:** os elementos precisam apresentar o mesmo tipo de dado ou podem combinar diferentes tipos?
+
+**Ordenação:** os elementos possuem uma sequência ou posição definida?
+
+**Indexação:** como podemos acessar os elementos? Por meio de posições numéricas, nomes, chaves ou combinações de índices?
+
+**Dimensionalidade:** os dados são organizados em uma dimensão, duas dimensões ou múltiplas dimensões?
+
+**Flexibilidade:** é possível adicionar, remover ou modificar elementos com facilidade?
+
+Essas propriedades ajudam a compreender por que diferentes estruturas são utilizadas para diferentes finalidades.
+
+# Considerações finais
+
+Estruturas de dados são fundamentais para a programação porque determinam como as informações são organizadas, armazenadas e acessadas.
+
+Embora diferentes linguagens apresentem implementações e sintaxes específicas, muitos dos conceitos discutidos nesta aula são compartilhados entre elas.
+
+Compreender esses conceitos permite que o conhecimento adquirido em uma linguagem de programação seja transferido para outras, facilitando o aprendizado de novas ferramentas e ambientes computacionais.
+
+# Slides da aula
+
+::: {style="width: 100%; height: 80vh;"}
+<iframe src="arquivos/Aula3_Estrutura_dados.pdf" width="100%" height="100%" style="border: none;">
+
+</iframe>
+:::
+
+[**Abrir o PDF em uma nova página**](arquivos/Aula3_Estrutura_dados.pdf){target="_blank"}
+
+

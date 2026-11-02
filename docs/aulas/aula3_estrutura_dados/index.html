@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.7.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Gabriel Nakamura">
 
-<title>Aula 3 – Fundamentos de programação para Ciências Biológicas</title>
+<title>Estruturas de Dados – Fundamentos de programação para Ciências Biológicas</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -93,17 +94,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
   }
 }</script>
 
@@ -278,13 +279,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <header id="quarto-header" class="headroom fixed-top">
   <nav class="quarto-secondary-nav">
     <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula3_/index.html">Aula 3</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Estruturas de Dados</li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+      <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
       </button>
     </div>
@@ -301,12 +302,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="sidebar-tools-main tools-wide">
     <a href="" title="Repositório do curso" class="quarto-navigation-tool px-1" aria-label="Repositório do curso"><i class="bi bi-github"></i></a>
     <a href="https://gabrielnakamura.netlify.app/" title="Website pessoal" class="quarto-navigation-tool px-1" aria-label="Website pessoal"><i class="bi bi-globe"></i></a>
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo escuro"><i class="bi"></i></a>
 </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
+        <div id="quarto-search" class="" title="Procurar"></div>
         </div>
         </div>
     <div class="sidebar-menu-container"> 
@@ -315,7 +316,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
  <span class="menu-text">Informações sobre o curso</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar seção">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
@@ -344,7 +345,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
  <span class="menu-text">Aulas</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar seção">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
@@ -369,8 +370,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../aulas/aula3_/index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Aula 3</span></a>
+  <a href="../../aulas/aula3_/index.qmd" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Aula 3 - Estruturas de dados</span></a>
   </div>
 </li>
       </ul>
@@ -379,7 +380,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
  <span class="menu-text">Listas de exercícios</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Alternar seção">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
@@ -414,14 +415,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
  <span class="menu-text">Resoluções das listas</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Alternar seção">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
       <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../aulas/resolucoes_lista0/index.html" class="sidebar-item-text sidebar-link">
+  <a href="../../aulas/resolucoes_lista0/" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Resoluções - algoritmos e lógica</span></a>
   </div>
 </li>
@@ -431,7 +432,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
  <span class="menu-text">Tutoriais</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Alternar seção">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
@@ -457,10 +458,28 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
+    <h2 id="toc-title">Nesta página</h2>
    
   <ul>
-  <li><a href="#slides-da-aula" id="toc-slides-da-aula" class="nav-link active" data-scroll-target="#slides-da-aula">Slides da aula</a></li>
+  <li><a href="#coleções-sequenciais" id="toc-coleções-sequenciais" class="nav-link active" data-scroll-target="#coleções-sequenciais"><span class="header-section-number">1</span> Coleções sequenciais</a>
+  <ul class="collapse">
+  <li><a href="#vetores-arrays" id="toc-vetores-arrays" class="nav-link" data-scroll-target="#vetores-arrays"><span class="header-section-number">1.1</span> Vetores (Arrays)</a></li>
+  <li><a href="#matrizes-matrices" id="toc-matrizes-matrices" class="nav-link" data-scroll-target="#matrizes-matrices"><span class="header-section-number">1.2</span> Matrizes (Matrices)</a></li>
+  </ul></li>
+  <li><a href="#coleções-flexíveis" id="toc-coleções-flexíveis" class="nav-link" data-scroll-target="#coleções-flexíveis"><span class="header-section-number">2</span> Coleções flexíveis</a>
+  <ul class="collapse">
+  <li><a href="#listas-lists" id="toc-listas-lists" class="nav-link" data-scroll-target="#listas-lists"><span class="header-section-number">2.1</span> Listas (Lists)</a></li>
+  <li><a href="#dicionários-dictionaries-maps" id="toc-dicionários-dictionaries-maps" class="nav-link" data-scroll-target="#dicionários-dictionaries-maps"><span class="header-section-number">2.2</span> Dicionários (Dictionaries / Maps)</a></li>
+  </ul></li>
+  <li><a href="#estruturas-compostas" id="toc-estruturas-compostas" class="nav-link" data-scroll-target="#estruturas-compostas"><span class="header-section-number">3</span> Estruturas compostas</a>
+  <ul class="collapse">
+  <li><a href="#registros-e-estruturas-records-structs" id="toc-registros-e-estruturas-records-structs" class="nav-link" data-scroll-target="#registros-e-estruturas-records-structs"><span class="header-section-number">3.1</span> Registros e estruturas (Records / Structs)</a></li>
+  <li><a href="#data-frames-para-dados-tabulares" id="toc-data-frames-para-dados-tabulares" class="nav-link" data-scroll-target="#data-frames-para-dados-tabulares"><span class="header-section-number">3.2</span> Data frames (para dados tabulares)</a></li>
+  </ul></li>
+  <li><a href="#comparando-as-estruturas-de-dados" id="toc-comparando-as-estruturas-de-dados" class="nav-link" data-scroll-target="#comparando-as-estruturas-de-dados"><span class="header-section-number">4</span> Comparando as estruturas de dados</a></li>
+  <li><a href="#propriedades-importantes-das-estruturas-de-dados" id="toc-propriedades-importantes-das-estruturas-de-dados" class="nav-link" data-scroll-target="#propriedades-importantes-das-estruturas-de-dados"><span class="header-section-number">5</span> Propriedades importantes das estruturas de dados</a></li>
+  <li><a href="#considerações-finais" id="toc-considerações-finais" class="nav-link" data-scroll-target="#considerações-finais"><span class="header-section-number">6</span> Considerações finais</a></li>
+  <li><a href="#slides-da-aula" id="toc-slides-da-aula" class="nav-link" data-scroll-target="#slides-da-aula"><span class="header-section-number">7</span> Slides da aula</a></li>
   </ul>
 </nav>
     </div>
@@ -468,15 +487,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../aulas/aula0_preparacao_computadores/index.html">Aulas</a></li><li class="breadcrumb-item"><a href="../../aulas/aula3_/index.html">Aula 3</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">Aula 3</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<h1 class="title">Estruturas de Dados</h1>
+<p class="subtitle lead">Organização, armazenamento e acesso à informação (indexação)</p>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Autor</div>
+    <div class="quarto-title-meta-contents">
+             <p>Gabriel Nakamura </p>
+          </div>
+  </div>
     
   
     
@@ -487,29 +513,336 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
+<p>Em programação, <strong>estruturas de dados</strong> são formas de organizar, armazenar e acessar informações na memória de um computador.</p>
+<p>Diferentes linguagens de programação oferecem estruturas de dados com características próprias, mas muitos conceitos são compartilhados entre elas.</p>
+<p>As estruturas de dados permitem organizar informações de diferentes maneiras, dependendo da natureza dos dados e das operações que desejamos realizar.</p>
+<p>Podemos organizar as principais estruturas de dados em três grandes categorias:</p>
+<ol type="1">
+<li>Coleções sequenciais;</li>
+<li>Coleções flexíveis;</li>
+<li>Estruturas compostas.</li>
+</ol>
+<section id="coleções-sequenciais" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Coleções sequenciais</h1>
+<p>Coleções sequenciais organizam elementos em uma sequência, na qual cada elemento ocupa uma posição determinada.</p>
+<p>O acesso aos elementos ocorre por meio de índices numéricos, que indicam a posição ocupada por cada elemento.</p>
+<section id="vetores-arrays" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="vetores-arrays"><span class="header-section-number">1.1</span> Vetores (Arrays)</h2>
+<p>Vetores são estruturas que armazenam uma sequência de elementos de um mesmo tipo de dado.</p>
+<p>Cada elemento ocupa uma posição na sequência e pode ser acessado individualmente por meio de um índice.</p>
+<p><strong>Características:</strong></p>
+<ul>
+<li>Organizam elementos em uma sequência;</li>
+<li>Permitem acesso por posição;</li>
+<li>Armazenam elementos de um mesmo tipo;</li>
+<li>São utilizados para representar conjuntos de valores.</li>
+</ul>
+<p>Exemplo em R:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>abundancia <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">15</span>, <span class="dv">23</span>, <span class="dv">8</span>, <span class="dv">42</span>, <span class="dv">11</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar o primeiro elemento</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>abundancia[<span class="dv">1</span>]</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar o terceiro elemento</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>abundancia[<span class="dv">3</span>]</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar vários elementos</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>abundancia[<span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">5</span>)]</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Também é possível atribuir nomes aos elementos de um vetor:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>abundancia <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie_A =</span> <span class="dv">15</span>,</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie_B =</span> <span class="dv">23</span>,</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie_C =</span> <span class="dv">8</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar pelo nome</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>abundancia[<span class="st">"especie_B"</span>]</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Nesse caso, temos um <strong>vetor nomeado</strong> (<em>named vector</em>). Apesar de permitir acesso por nomes, sua estrutura continua sendo um vetor.</p>
+</section>
+<section id="matrizes-matrices" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="matrizes-matrices"><span class="header-section-number">1.2</span> Matrizes (Matrices)</h2>
+<p>Matrizes organizam elementos em duas dimensões: linhas e colunas.</p>
+<p>Assim como os vetores, matrizes tradicionais armazenam elementos de um mesmo tipo de dado.</p>
+<p><strong>Características:</strong></p>
+<ul>
+<li>Organizam dados em linhas e colunas;</li>
+<li>Permitem acesso por dois índices: linha e coluna;</li>
+<li>Geralmente armazenam elementos homogêneos;</li>
+<li>São úteis para representar dados tabulares homogêneos e operações matemáticas.</li>
+</ul>
+<p>Exemplo em R:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>abundancia <span class="ot">&lt;-</span> <span class="fu">matrix</span>(</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">c</span>(<span class="dv">10</span>, <span class="dv">15</span>, <span class="dv">20</span>, <span class="dv">25</span>, <span class="dv">30</span>, <span class="dv">35</span>),</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">nrow =</span> <span class="dv">3</span>,</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">ncol =</span> <span class="dv">2</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar o elemento da primeira linha e segunda coluna</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>abundancia[<span class="dv">1</span>, <span class="dv">2</span>]</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar toda a primeira linha</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>abundancia[<span class="dv">1</span>, ]</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar toda a segunda coluna</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>abundancia[, <span class="dv">2</span>]</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+</section>
+<section id="coleções-flexíveis" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Coleções flexíveis</h1>
+<p>Coleções flexíveis permitem armazenar e organizar elementos de maneira menos restritiva.</p>
+<p>Diferentemente dos vetores e matrizes tradicionais, essas estruturas podem armazenar elementos de diferentes tipos ou permitir diferentes formas de acesso (ainda que elementos em vetores podem ser acessados de diferentes formas em R).</p>
+<section id="listas-lists" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="listas-lists"><span class="header-section-number">2.1</span> Listas (Lists)</h2>
+<p>Listas são estruturas que armazenam coleções de elementos, permitindo combinar diferentes tipos de dados e até mesmo outras estruturas de dados.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>É importante lembrar que esse tipo de estrutura não é comum a todas as linguagens de programação. As características colocadas aqui são específicas da linguagem <code>R</code></p>
+</div>
+</div>
+<p><strong>Características:</strong></p>
+<ul>
+<li>Podem armazenar elementos de diferentes tipos;</li>
+<li>Podem conter vetores, matrizes, outras listas e objetos complexos;</li>
+<li>Permitem acesso por posição ou por nome;</li>
+<li>São úteis para organizar informações heterogêneas.</li>
+</ul>
+<p>Exemplo em R:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>dados <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie =</span> <span class="st">"Canis lupus"</span>,</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">abundancia =</span> <span class="dv">25</span>,</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">distribuicao =</span> <span class="fu">c</span>(<span class="st">"Brasil"</span>, <span class="st">"Argentina"</span>),</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">extinta =</span> <span class="cn">FALSE</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar um elemento pelo nome</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>dados<span class="sc">$</span>especie</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar um elemento pelo índice</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>dados[[<span class="dv">2</span>]]</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar um elemento pelo nome usando colchetes duplos</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>dados[[<span class="st">"abundancia"</span>]]</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Uma característica importante das listas é que seus elementos podem ser outras estruturas de dados.</p>
+<p>Por exemplo:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>dados <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">identificacao =</span> <span class="fu">list</span>(</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">especie =</span> <span class="st">"Canis lupus"</span>,</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">familia =</span> <span class="st">"Canidae"</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  ),</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">abundancia =</span> <span class="fu">c</span>(<span class="dv">10</span>, <span class="dv">15</span>, <span class="dv">20</span>),</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">medidas =</span> <span class="fu">matrix</span>(<span class="fu">c</span>(<span class="fl">1.2</span>, <span class="fl">1.5</span>, <span class="fl">2.0</span>, <span class="fl">2.3</span>), <span class="at">nrow =</span> <span class="dv">2</span>)</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="dicionários-dictionaries-maps" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="dicionários-dictionaries-maps"><span class="header-section-number">2.2</span> Dicionários (Dictionaries / Maps)</h2>
+<p>Dicionários são estruturas que organizam informações em pares de chave e valor (<em>key-value pairs</em>).</p>
+<p>Cada valor é associado a uma chave, que permite localizar e acessar a informação correspondente.</p>
+<p><strong>Características:</strong></p>
+<ul>
+<li>Organizam informações em pares chave-valor;</li>
+<li>Permitem acesso por meio de chaves;</li>
+<li>As chaves geralmente precisam ser únicas;</li>
+<li>São úteis para associar identificadores a informações.</li>
+</ul>
+<p>Exemplo conceitual em Python:</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>abundancia <span class="op">=</span> {</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"especie_A"</span>: <span class="dv">15</span>,</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"especie_B"</span>: <span class="dv">23</span>,</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"especie_C"</span>: <span class="dv">8</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar o valor associado a uma chave</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>abundancia[<span class="st">"especie_B"</span>]</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Note
+Nota
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Em construção…</p>
+<p>No R, não existe uma estrutura nativa chamada <code>dictionary</code>. Entretanto, listas nomeadas podem desempenhar uma função semelhante:</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>abundancia <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie_A =</span> <span class="dv">15</span>,</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie_B =</span> <span class="dv">23</span>,</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie_C =</span> <span class="dv">8</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar o valor associado a um nome</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>abundancia[[<span class="st">"especie_B"</span>]]</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </div>
-<section id="slides-da-aula" class="level2">
-<h2 class="anchored" data-anchor-id="slides-da-aula">Slides da aula</h2>
-<p>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</p>
-<p><a href="../../aulas/aula3_/slides.html">Tela cheia 📺</a></p>
-<!-- ```{=html} -->
-<!-- <iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe> -->
-<!-- ``` -->
+<p>É importante destacar que listas nomeadas e dicionários não são estruturas rigorosamente equivalentes. Por exemplo, listas nomeadas em R podem apresentar nomes repetidos, enquanto dicionários geralmente exigem chaves únicas.</p>
+</section>
+</section>
+<section id="estruturas-compostas" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Estruturas compostas</h1>
+<p>Estruturas compostas permitem agrupar diferentes informações relacionadas em uma única unidade lógica.</p>
+<p>Elas são especialmente úteis quando precisamos representar entidades que possuem diferentes características ou atributos.</p>
+<section id="registros-e-estruturas-records-structs" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="registros-e-estruturas-records-structs"><span class="header-section-number">3.1</span> Registros e estruturas (Records / Structs)</h2>
+<p>Registros são estruturas que agrupam diferentes variáveis, que podem apresentar tipos de dados distintos, sob uma mesma unidade.</p>
+<p>Por exemplo, podemos representar uma espécie por meio de diferentes atributos:</p>
+<ul>
+<li>Nome científico;</li>
+<li>Família;</li>
+<li>Massa corporal;</li>
+<li>Habitat;</li>
+<li>Status de conservação.</li>
+</ul>
+<p>Em linguagens como C, C++ e Julia, estruturas desse tipo podem ser implementadas por meio de <code>struct</code>. Em Python, podemos utilizar classes ou outras estruturas específicas.</p>
+<p>Exemplo em C:</p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode c code-with-copy"><code class="sourceCode c"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> Especie <span class="op">{</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="dt">char</span> nome<span class="op">[</span><span class="dv">50</span><span class="op">];</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="dt">char</span> familia<span class="op">[</span><span class="dv">50</span><span class="op">];</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="dt">float</span> massa<span class="op">;</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    <span class="dt">int</span> ameacada<span class="op">;</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="op">};</span></span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>No R, podemos representar uma estrutura semelhante utilizando uma lista nomeada:</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>especie <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">nome =</span> <span class="st">"Panthera onca"</span>,</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">familia =</span> <span class="st">"Felidae"</span>,</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">massa =</span> <span class="dv">90</span>,</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">ameacada =</span> <span class="cn">TRUE</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar os atributos</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>especie<span class="sc">$</span>nome</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>especie<span class="sc">$</span>massa</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="data-frames-para-dados-tabulares" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="data-frames-para-dados-tabulares"><span class="header-section-number">3.2</span> Data frames (para dados tabulares)</h2>
+<p>Data frames são estruturas especializadas na organização de dados tabulares, distribuídos em linhas e colunas.</p>
+<p>Cada coluna representa uma variável, enquanto cada linha representa uma observação.</p>
+<p>Diferentemente das matrizes, os data frames permitem que diferentes colunas armazenem diferentes tipos de dados.</p>
+<p><strong>Características:</strong></p>
+<ul>
+<li>Organizam dados em linhas e colunas;</li>
+<li>Cada coluna representa uma variável;</li>
+<li>Cada linha representa uma observação;</li>
+<li>Diferentes colunas podem apresentar diferentes tipos de dados;</li>
+<li>São amplamente utilizados em análises estatísticas e científicas.</li>
+</ul>
+<p>Exemplo em R:</p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>especies <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">especie =</span> <span class="fu">c</span>(<span class="st">"Panthera onca"</span>, <span class="st">"Puma concolor"</span>, <span class="st">"Leopardus pardalis"</span>),</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">familia =</span> <span class="fu">c</span>(<span class="st">"Felidae"</span>, <span class="st">"Felidae"</span>, <span class="st">"Felidae"</span>),</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">massa =</span> <span class="fu">c</span>(<span class="dv">90</span>, <span class="dv">60</span>, <span class="dv">12</span>),</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">ameacada =</span> <span class="fu">c</span>(<span class="cn">TRUE</span>, <span class="cn">FALSE</span>, <span class="cn">FALSE</span>)</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualizar o data frame</span></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>especies</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar uma coluna</span></span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>especies<span class="sc">$</span>especie</span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Acessar uma linha e coluna</span></span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>especies[<span class="dv">1</span>, <span class="dv">3</span>]</span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a><span class="co"># Selecionar linhas</span></span>
+<span id="cb10-18"><a href="#cb10-18" aria-hidden="true" tabindex="-1"></a>especies[especies<span class="sc">$</span>massa <span class="sc">&gt;</span> <span class="dv">20</span>, ]</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Data frames são encontrados em diferentes linguagens e ambientes de programação, embora possam receber nomes e implementações diferentes:</p>
+<ul>
+<li>R: <code>data.frame</code> e <code>tibble</code>;</li>
+<li>Python: <code>DataFrame</code>, do pacote pandas;</li>
+<li>Julia: <code>DataFrame</code>, do pacote DataFrames.jl;</li>
+<li>MATLAB: <code>table</code>.</li>
+</ul>
+</section>
+</section>
+<section id="comparando-as-estruturas-de-dados" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Comparando as estruturas de dados</h1>
+<p>As diferentes estruturas de dados apresentam características específicas que determinam como as informações são organizadas e acessadas.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Estrutura</th>
+<th>Organização</th>
+<th>Tipos de dados</th>
+<th>Acesso</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vetor</td>
+<td>Sequencial</td>
+<td>Geralmente homogêneos</td>
+<td>Posição ou nome</td>
+</tr>
+<tr class="even">
+<td>Matriz</td>
+<td>Linhas e colunas</td>
+<td>Homogêneos</td>
+<td>Linha e coluna</td>
+</tr>
+<tr class="odd">
+<td>Lista</td>
+<td>Coleção de elementos</td>
+<td>Heterogêneos</td>
+<td>Posição ou nome</td>
+</tr>
+<tr class="even">
+<td>Dicionário</td>
+<td>Pares chave-valor</td>
+<td>Valores heterogêneos, dependendo da linguagem</td>
+<td>Chave</td>
+</tr>
+<tr class="odd">
+<td>Registro</td>
+<td>Conjunto de atributos</td>
+<td>Heterogêneos</td>
+<td>Nome do atributo ou campo</td>
+</tr>
+<tr class="even">
+<td>Data frame</td>
+<td>Linhas e colunas</td>
+<td>Diferentes tipos entre colunas</td>
+<td>Linha, coluna ou nome</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="propriedades-importantes-das-estruturas-de-dados" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Propriedades importantes das estruturas de dados</h1>
+<p>Para compreender e comparar diferentes estruturas de dados, podemos considerar algumas propriedades fundamentais:</p>
+<p><strong>Homogeneidade:</strong> os elementos precisam apresentar o mesmo tipo de dado ou podem combinar diferentes tipos?</p>
+<p><strong>Ordenação:</strong> os elementos possuem uma sequência ou posição definida?</p>
+<p><strong>Indexação:</strong> como podemos acessar os elementos? Por meio de posições numéricas, nomes, chaves ou combinações de índices?</p>
+<p><strong>Dimensionalidade:</strong> os dados são organizados em uma dimensão, duas dimensões ou múltiplas dimensões?</p>
+<p><strong>Flexibilidade:</strong> é possível adicionar, remover ou modificar elementos com facilidade?</p>
+<p>Essas propriedades ajudam a compreender por que diferentes estruturas são utilizadas para diferentes finalidades.</p>
+</section>
+<section id="considerações-finais" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Considerações finais</h1>
+<p>Estruturas de dados são fundamentais para a programação porque determinam como as informações são organizadas, armazenadas e acessadas.</p>
+<p>Embora diferentes linguagens apresentem implementações e sintaxes específicas, muitos dos conceitos discutidos nesta aula são compartilhados entre elas.</p>
+<p>Compreender esses conceitos permite que o conhecimento adquirido em uma linguagem de programação seja transferido para outras, facilitando o aprendizado de novas ferramentas e ambientes computacionais.</p>
+</section>
+<section id="slides-da-aula" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> Slides da aula</h1>
+<div style="width: 100%; height: 80vh;">
+<iframe src="arquivos/Aula3_Estrutura_dados.pdf" width="100%" height="100%" style="border: none;">
+</iframe>
+</div>
+<p><a href="arquivos/Aula3_Estrutura_dados.pdf" target="_blank"><strong>Abrir o PDF em uma nova página</strong></a></p>
 
-
-<!-- -->
 
 </section>
 
@@ -552,12 +885,12 @@ Note
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiada");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiada");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -596,57 +929,6 @@ Note
         container: window.document.getElementById('quarto-embedded-source-code-modal')
       });
       clipboardModal.on('success', onCopySuccess);
-    }
-    const viewSource = window.document.getElementById('quarto-view-source') ||
-                       window.document.getElementById('quarto-code-tools-source');
-    if (viewSource) {
-      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
-      viewSource.addEventListener("click", function(e) {
-        if (sourceUrl) {
-          // rstudio viewer pane
-          if (/\bcapabilities=\b/.test(window.location)) {
-            window.open(sourceUrl);
-          } else {
-            window.location.href = sourceUrl;
-          }
-        } else {
-          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
-          modal.show();
-        }
-        return false;
-      });
-    }
-    function toggleCodeHandler(show) {
-      return function(e) {
-        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
-        for (let i=0; i<detailsSrc.length; i++) {
-          const details = detailsSrc[i].parentElement;
-          if (show) {
-            details.open = true;
-          } else {
-            details.removeAttribute("open");
-          }
-        }
-        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
-        const fromCls = show ? "hidden" : "unhidden";
-        const toCls = show ? "unhidden" : "hidden";
-        for (let i=0; i<cellCodeDivs.length; i++) {
-          const codeDiv = cellCodeDivs[i];
-          if (codeDiv.classList.contains(fromCls)) {
-            codeDiv.classList.remove(fromCls);
-            codeDiv.classList.add(toCls);
-          } 
-        }
-        return false;
-      }
-    }
-    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
-    if (hideAllCode) {
-      hideAllCode.addEventListener("click", toggleCodeHandler(false));
-    }
-    const showAllCode = window.document.getElementById("quarto-show-all-code");
-    if (showAllCode) {
-      showAllCode.addEventListener("click", toggleCodeHandler(true));
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
@@ -976,31 +1258,7 @@ Note
       }
     }
   });
-  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Aula 3"</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    code-copy: true</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    code-tools:</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">      source: true</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">      toggle: true # Opcional: esconde o botão de ocultar/mostrar códigos se não quiser</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>::: callout-note</span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>Em construção...</span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## Slides da aula</span></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>Aqui você encontra os slides apresentados em sala de aula sobre esse tópico</span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Tela cheia 📺</span><span class="co">](slides.qmd)</span></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ```{=html} --&gt;</span></span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- &lt;iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"&gt;&lt;/iframe&gt; --&gt;</span></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- ``` --&gt;</span></span></code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
-</div></div></div></div></div>
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">

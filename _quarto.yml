@@ -39,7 +39,7 @@ website:
             href: aulas/aula1_algoritmos_logica/index.qmd
           - text: "Aula 2 - Estruturas de programação"
             href: aulas/aula2_estruturas_programacao/index.qmd
-          - text: "Aula 3"
+          - text: "Aula 3 - Estruturas de dados"
             href: aulas/aula3_/index.qmd
       - section: "Listas de exercícios"
         contents:
@@ -54,7 +54,7 @@ website:
       - section: "Resoluções das listas"
         contents:
           - text: "Resoluções - algoritmos e lógica"
-            href: aulas/resolucoes_lista0/index.qmd
+            href: aulas/resolucoes_lista0/
       - section: "Tutoriais"
         contents:
           - text: "Como salvar seu fluxograma drawio usando o github"
