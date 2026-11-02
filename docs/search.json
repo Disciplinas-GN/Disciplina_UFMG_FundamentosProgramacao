@@ -949,49 +949,77 @@
     "href": "aulas/aula3_estrutura_dados/index.html",
     "title": "Estruturas de Dados",
     "section": "",
-    "text": "Em programação, estruturas de dados são formas de organizar, armazenar e acessar informações na memória de um computador.\nDiferentes linguagens de programação oferecem estruturas de dados com características próprias, mas muitos conceitos são compartilhados entre elas.\nAs estruturas de dados permitem organizar informações de diferentes maneiras, dependendo da natureza dos dados e das operações que desejamos realizar.\nPodemos organizar as principais estruturas de dados em três grandes categorias:"
+    "text": "Em programação, estruturas de dados são formas de organizar, armazenar e acessar informações na memória de um computador.\nDiferentes linguagens de programação oferecem estruturas de dados com características próprias, mas muitos conceitos são compartilhados entre elas.\nAs estruturas de dados permitem organizar informações de diferentes maneiras, dependendo da natureza dos dados e das operações que desejamos realizar.\nPodemos organizar as principais estruturas de dados em três grandes categorias:",
+    "crumbs": [
+      "Aulas",
+      "Aula 3 - Estrutura de dados"
+    ]
   },
   {
     "objectID": "aulas/aula3_estrutura_dados/index.html#vetores-arrays",
     "href": "aulas/aula3_estrutura_dados/index.html#vetores-arrays",
     "title": "Estruturas de Dados",
     "section": "1.1 Vetores (Arrays)",
-    "text": "1.1 Vetores (Arrays)\nVetores são estruturas que armazenam uma sequência de elementos de um mesmo tipo de dado.\nCada elemento ocupa uma posição na sequência e pode ser acessado individualmente por meio de um índice.\nCaracterísticas:\n\nOrganizam elementos em uma sequência;\nPermitem acesso por posição;\nArmazenam elementos de um mesmo tipo;\nSão utilizados para representar conjuntos de valores.\n\nExemplo em R:\nabundancia &lt;- c(15, 23, 8, 42, 11)\n\n# Acessar o primeiro elemento\nabundancia[1]\n\n# Acessar o terceiro elemento\nabundancia[3]\n\n# Acessar vários elementos\nabundancia[c(1, 3, 5)]\nTambém é possível atribuir nomes aos elementos de um vetor:\nabundancia &lt;- c(\n  especie_A = 15,\n  especie_B = 23,\n  especie_C = 8\n)\n\n# Acessar pelo nome\nabundancia[\"especie_B\"]\nNesse caso, temos um vetor nomeado (named vector). Apesar de permitir acesso por nomes, sua estrutura continua sendo um vetor."
+    "text": "1.1 Vetores (Arrays)\nVetores são estruturas que armazenam uma sequência de elementos de um mesmo tipo de dado.\nCada elemento ocupa uma posição na sequência e pode ser acessado individualmente por meio de um índice.\nCaracterísticas:\n\nOrganizam elementos em uma sequência;\nPermitem acesso por posição;\nArmazenam elementos de um mesmo tipo;\nSão utilizados para representar conjuntos de valores.\n\nExemplo em R:\nabundancia &lt;- c(15, 23, 8, 42, 11)\n\n# Acessar o primeiro elemento\nabundancia[1]\n\n# Acessar o terceiro elemento\nabundancia[3]\n\n# Acessar vários elementos\nabundancia[c(1, 3, 5)]\nTambém é possível atribuir nomes aos elementos de um vetor:\nabundancia &lt;- c(\n  especie_A = 15,\n  especie_B = 23,\n  especie_C = 8\n)\n\n# Acessar pelo nome\nabundancia[\"especie_B\"]\nNesse caso, temos um vetor nomeado (named vector). Apesar de permitir acesso por nomes, sua estrutura continua sendo um vetor.",
+    "crumbs": [
+      "Aulas",
+      "Aula 3 - Estrutura de dados"
+    ]
   },
   {
     "objectID": "aulas/aula3_estrutura_dados/index.html#matrizes-matrices",
     "href": "aulas/aula3_estrutura_dados/index.html#matrizes-matrices",
     "title": "Estruturas de Dados",
     "section": "1.2 Matrizes (Matrices)",
-    "text": "1.2 Matrizes (Matrices)\nMatrizes organizam elementos em duas dimensões: linhas e colunas.\nAssim como os vetores, matrizes tradicionais armazenam elementos de um mesmo tipo de dado.\nCaracterísticas:\n\nOrganizam dados em linhas e colunas;\nPermitem acesso por dois índices: linha e coluna;\nGeralmente armazenam elementos homogêneos;\nSão úteis para representar dados tabulares homogêneos e operações matemáticas.\n\nExemplo em R:\nabundancia &lt;- matrix(\n  c(10, 15, 20, 25, 30, 35),\n  nrow = 3,\n  ncol = 2\n)\n\n# Acessar o elemento da primeira linha e segunda coluna\nabundancia[1, 2]\n\n# Acessar toda a primeira linha\nabundancia[1, ]\n\n# Acessar toda a segunda coluna\nabundancia[, 2]"
+    "text": "1.2 Matrizes (Matrices)\nMatrizes organizam elementos em duas dimensões: linhas e colunas.\nAssim como os vetores, matrizes tradicionais armazenam elementos de um mesmo tipo de dado.\nCaracterísticas:\n\nOrganizam dados em linhas e colunas;\nPermitem acesso por dois índices: linha e coluna;\nGeralmente armazenam elementos homogêneos;\nSão úteis para representar dados tabulares homogêneos e operações matemáticas.\n\nExemplo em R:\nabundancia &lt;- matrix(\n  c(10, 15, 20, 25, 30, 35),\n  nrow = 3,\n  ncol = 2\n)\n\n# Acessar o elemento da primeira linha e segunda coluna\nabundancia[1, 2]\n\n# Acessar toda a primeira linha\nabundancia[1, ]\n\n# Acessar toda a segunda coluna\nabundancia[, 2]",
+    "crumbs": [
+      "Aulas",
+      "Aula 3 - Estrutura de dados"
+    ]
   },
   {
     "objectID": "aulas/aula3_estrutura_dados/index.html#listas-lists",
     "href": "aulas/aula3_estrutura_dados/index.html#listas-lists",
     "title": "Estruturas de Dados",
     "section": "2.1 Listas (Lists)",
-    "text": "2.1 Listas (Lists)\nListas são estruturas que armazenam coleções de elementos, permitindo combinar diferentes tipos de dados e até mesmo outras estruturas de dados.\n\n\n\n\n\n\nDica\n\n\n\nÉ importante lembrar que esse tipo de estrutura não é comum a todas as linguagens de programação. As características colocadas aqui são específicas da linguagem R\n\n\nCaracterísticas:\n\nPodem armazenar elementos de diferentes tipos;\nPodem conter vetores, matrizes, outras listas e objetos complexos;\nPermitem acesso por posição ou por nome;\nSão úteis para organizar informações heterogêneas.\n\nExemplo em R:\ndados &lt;- list(\n  especie = \"Canis lupus\",\n  abundancia = 25,\n  distribuicao = c(\"Brasil\", \"Argentina\"),\n  extinta = FALSE\n)\n\n# Acessar um elemento pelo nome\ndados$especie\n\n# Acessar um elemento pelo índice\ndados[[2]]\n\n# Acessar um elemento pelo nome usando colchetes duplos\ndados[[\"abundancia\"]]\nUma característica importante das listas é que seus elementos podem ser outras estruturas de dados.\nPor exemplo:\ndados &lt;- list(\n  identificacao = list(\n    especie = \"Canis lupus\",\n    familia = \"Canidae\"\n  ),\n  abundancia = c(10, 15, 20),\n  medidas = matrix(c(1.2, 1.5, 2.0, 2.3), nrow = 2)\n)"
+    "text": "2.1 Listas (Lists)\nListas são estruturas que armazenam coleções de elementos, permitindo combinar diferentes tipos de dados e até mesmo outras estruturas de dados.\n\n\n\n\n\n\nDica\n\n\n\nÉ importante lembrar que esse tipo de estrutura não é comum a todas as linguagens de programação. As características colocadas aqui são específicas da linguagem R\n\n\nCaracterísticas:\n\nPodem armazenar elementos de diferentes tipos;\nPodem conter vetores, matrizes, outras listas e objetos complexos;\nPermitem acesso por posição ou por nome;\nSão úteis para organizar informações heterogêneas.\n\nExemplo em R:\ndados &lt;- list(\n  especie = \"Canis lupus\",\n  abundancia = 25,\n  distribuicao = c(\"Brasil\", \"Argentina\"),\n  extinta = FALSE\n)\n\n# Acessar um elemento pelo nome\ndados$especie\n\n# Acessar um elemento pelo índice\ndados[[2]]\n\n# Acessar um elemento pelo nome usando colchetes duplos\ndados[[\"abundancia\"]]\nUma característica importante das listas é que seus elementos podem ser outras estruturas de dados.\nPor exemplo:\ndados &lt;- list(\n  identificacao = list(\n    especie = \"Canis lupus\",\n    familia = \"Canidae\"\n  ),\n  abundancia = c(10, 15, 20),\n  medidas = matrix(c(1.2, 1.5, 2.0, 2.3), nrow = 2)\n)",
+    "crumbs": [
+      "Aulas",
+      "Aula 3 - Estrutura de dados"
+    ]
   },
   {
     "objectID": "aulas/aula3_estrutura_dados/index.html#dicionários-dictionaries-maps",
     "href": "aulas/aula3_estrutura_dados/index.html#dicionários-dictionaries-maps",
     "title": "Estruturas de Dados",
     "section": "2.2 Dicionários (Dictionaries / Maps)",
-    "text": "2.2 Dicionários (Dictionaries / Maps)\nDicionários são estruturas que organizam informações em pares de chave e valor (key-value pairs).\nCada valor é associado a uma chave, que permite localizar e acessar a informação correspondente.\nCaracterísticas:\n\nOrganizam informações em pares chave-valor;\nPermitem acesso por meio de chaves;\nAs chaves geralmente precisam ser únicas;\nSão úteis para associar identificadores a informações.\n\nExemplo conceitual em Python:\nabundancia = {\n    \"especie_A\": 15,\n    \"especie_B\": 23,\n    \"especie_C\": 8\n}\n\n# Acessar o valor associado a uma chave\nabundancia[\"especie_B\"]\n\n\n\n\n\n\nNota\n\n\n\nNo R, não existe uma estrutura nativa chamada dictionary. Entretanto, listas nomeadas podem desempenhar uma função semelhante:\nabundancia &lt;- list(\n  especie_A = 15,\n  especie_B = 23,\n  especie_C = 8\n)\n\n# Acessar o valor associado a um nome\nabundancia[[\"especie_B\"]]\n\n\nÉ importante destacar que listas nomeadas e dicionários não são estruturas rigorosamente equivalentes. Por exemplo, listas nomeadas em R podem apresentar nomes repetidos, enquanto dicionários geralmente exigem chaves únicas."
+    "text": "2.2 Dicionários (Dictionaries / Maps)\nDicionários são estruturas que organizam informações em pares de chave e valor (key-value pairs).\nCada valor é associado a uma chave, que permite localizar e acessar a informação correspondente.\nCaracterísticas:\n\nOrganizam informações em pares chave-valor;\nPermitem acesso por meio de chaves;\nAs chaves geralmente precisam ser únicas;\nSão úteis para associar identificadores a informações.\n\nExemplo conceitual em Python:\nabundancia = {\n    \"especie_A\": 15,\n    \"especie_B\": 23,\n    \"especie_C\": 8\n}\n\n# Acessar o valor associado a uma chave\nabundancia[\"especie_B\"]\n\n\n\n\n\n\nNota\n\n\n\nNo R, não existe uma estrutura nativa chamada dictionary. Entretanto, listas nomeadas podem desempenhar uma função semelhante:\nabundancia &lt;- list(\n  especie_A = 15,\n  especie_B = 23,\n  especie_C = 8\n)\n\n# Acessar o valor associado a um nome\nabundancia[[\"especie_B\"]]\n\n\nÉ importante destacar que listas nomeadas e dicionários não são estruturas rigorosamente equivalentes. Por exemplo, listas nomeadas em R podem apresentar nomes repetidos, enquanto dicionários geralmente exigem chaves únicas.",
+    "crumbs": [
+      "Aulas",
+      "Aula 3 - Estrutura de dados"
+    ]
   },
   {
     "objectID": "aulas/aula3_estrutura_dados/index.html#registros-e-estruturas-records-structs",
     "href": "aulas/aula3_estrutura_dados/index.html#registros-e-estruturas-records-structs",
     "title": "Estruturas de Dados",
     "section": "3.1 Registros e estruturas (Records / Structs)",
-    "text": "3.1 Registros e estruturas (Records / Structs)\nRegistros são estruturas que agrupam diferentes variáveis, que podem apresentar tipos de dados distintos, sob uma mesma unidade.\nPor exemplo, podemos representar uma espécie por meio de diferentes atributos:\n\nNome científico;\nFamília;\nMassa corporal;\nHabitat;\nStatus de conservação.\n\nEm linguagens como C, C++ e Julia, estruturas desse tipo podem ser implementadas por meio de struct. Em Python, podemos utilizar classes ou outras estruturas específicas.\nExemplo em C:\nstruct Especie {\n    char nome[50];\n    char familia[50];\n    float massa;\n    int ameacada;\n};\nNo R, podemos representar uma estrutura semelhante utilizando uma lista nomeada:\nespecie &lt;- list(\n  nome = \"Panthera onca\",\n  familia = \"Felidae\",\n  massa = 90,\n  ameacada = TRUE\n)\n\n# Acessar os atributos\nespecie$nome\nespecie$massa"
+    "text": "3.1 Registros e estruturas (Records / Structs)\nRegistros são estruturas que agrupam diferentes variáveis, que podem apresentar tipos de dados distintos, sob uma mesma unidade.\nPor exemplo, podemos representar uma espécie por meio de diferentes atributos:\n\nNome científico;\nFamília;\nMassa corporal;\nHabitat;\nStatus de conservação.\n\nEm linguagens como C, C++ e Julia, estruturas desse tipo podem ser implementadas por meio de struct. Em Python, podemos utilizar classes ou outras estruturas específicas.\nExemplo em C:\nstruct Especie {\n    char nome[50];\n    char familia[50];\n    float massa;\n    int ameacada;\n};\nNo R, podemos representar uma estrutura semelhante utilizando uma lista nomeada:\nespecie &lt;- list(\n  nome = \"Panthera onca\",\n  familia = \"Felidae\",\n  massa = 90,\n  ameacada = TRUE\n)\n\n# Acessar os atributos\nespecie$nome\nespecie$massa",
+    "crumbs": [
+      "Aulas",
+      "Aula 3 - Estrutura de dados"
+    ]
   },
   {
     "objectID": "aulas/aula3_estrutura_dados/index.html#data-frames-para-dados-tabulares",
     "href": "aulas/aula3_estrutura_dados/index.html#data-frames-para-dados-tabulares",
     "title": "Estruturas de Dados",
     "section": "3.2 Data frames (para dados tabulares)",
-    "text": "3.2 Data frames (para dados tabulares)\nData frames são estruturas especializadas na organização de dados tabulares, distribuídos em linhas e colunas.\nCada coluna representa uma variável, enquanto cada linha representa uma observação.\nDiferentemente das matrizes, os data frames permitem que diferentes colunas armazenem diferentes tipos de dados.\nCaracterísticas:\n\nOrganizam dados em linhas e colunas;\nCada coluna representa uma variável;\nCada linha representa uma observação;\nDiferentes colunas podem apresentar diferentes tipos de dados;\nSão amplamente utilizados em análises estatísticas e científicas.\n\nExemplo em R:\nespecies &lt;- data.frame(\n  especie = c(\"Panthera onca\", \"Puma concolor\", \"Leopardus pardalis\"),\n  familia = c(\"Felidae\", \"Felidae\", \"Felidae\"),\n  massa = c(90, 60, 12),\n  ameacada = c(TRUE, FALSE, FALSE)\n)\n\n# Visualizar o data frame\nespecies\n\n# Acessar uma coluna\nespecies$especie\n\n# Acessar uma linha e coluna\nespecies[1, 3]\n\n# Selecionar linhas\nespecies[especies$massa &gt; 20, ]\nData frames são encontrados em diferentes linguagens e ambientes de programação, embora possam receber nomes e implementações diferentes:\n\nR: data.frame e tibble;\nPython: DataFrame, do pacote pandas;\nJulia: DataFrame, do pacote DataFrames.jl;\nMATLAB: table."
+    "text": "3.2 Data frames (para dados tabulares)\nData frames são estruturas especializadas na organização de dados tabulares, distribuídos em linhas e colunas.\nCada coluna representa uma variável, enquanto cada linha representa uma observação.\nDiferentemente das matrizes, os data frames permitem que diferentes colunas armazenem diferentes tipos de dados.\nCaracterísticas:\n\nOrganizam dados em linhas e colunas;\nCada coluna representa uma variável;\nCada linha representa uma observação;\nDiferentes colunas podem apresentar diferentes tipos de dados;\nSão amplamente utilizados em análises estatísticas e científicas.\n\nExemplo em R:\nespecies &lt;- data.frame(\n  especie = c(\"Panthera onca\", \"Puma concolor\", \"Leopardus pardalis\"),\n  familia = c(\"Felidae\", \"Felidae\", \"Felidae\"),\n  massa = c(90, 60, 12),\n  ameacada = c(TRUE, FALSE, FALSE)\n)\n\n# Visualizar o data frame\nespecies\n\n# Acessar uma coluna\nespecies$especie\n\n# Acessar uma linha e coluna\nespecies[1, 3]\n\n# Selecionar linhas\nespecies[especies$massa &gt; 20, ]\nData frames são encontrados em diferentes linguagens e ambientes de programação, embora possam receber nomes e implementações diferentes:\n\nR: data.frame e tibble;\nPython: DataFrame, do pacote pandas;\nJulia: DataFrame, do pacote DataFrames.jl;\nMATLAB: table.",
+    "crumbs": [
+      "Aulas",
+      "Aula 3 - Estrutura de dados"
+    ]
   },
   {
     "objectID": "aulas/aula2_estruturas_programacao/index.html",
