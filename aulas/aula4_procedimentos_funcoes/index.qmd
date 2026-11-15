@@ -1,0 +1,278 @@
+---
+title: "Funções e procedimentos"
+subtitle: ""
+author: Gabriel Nakamura
+lang: pt-BR
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+# Funções e procedimentos em programação
+
+## O que são funções e procedimentos?
+
+Em programação, funções e procedimentos são estruturas utilizadas para organizar o código em blocos de instruções que podem ser reutilizados ao longo de um programa. A principal vantagem dessas estruturas é evitar a repetição de código, facilitando sua organização, manutenção e compreensão.
+
+Imagine que precisamos calcular a média de abundância de espécies em diferentes comunidades. Em vez de escrever repetidamente as instruções necessárias para realizar esse cálculo, podemos criar uma função que execute essa tarefa sempre que for chamada.
+
+**Funções** são blocos de código que recebem informações (argumentos), executam operações e retornam um resultado.
+
+**Procedimentos** são blocos de código destinados principalmente à execução de uma sequência de instruções, sem necessariamente retornar um resultado para ser utilizado posteriormente.
+
+::: {.callout-note}
+> **Importante:** Em R, não existe uma distinção sintática formal entre funções e procedimentos. Ambos são implementados por meio de funções (`function()`). A diferença está principalmente na finalidade: produzir um resultado ou executar uma ação.
+:::
+
+## Estrutura de uma função em R
+
+Em R, utilizamos a palavra-chave `function()` para definir uma função.
+
+A estrutura geral é:
+
+```{r}
+nome_da_funcao <- function(argumento1, argumento2) {
+  
+  # Instruções executadas pela função
+  
+  resultado <- argumento1 + argumento2
+  
+  return(resultado)
+}
+```
+
+Uma função possui três componentes principais:
+
+1. **Nome:** identifica a função e permite que ela seja chamada posteriormente.
+2. **Argumentos:** informações fornecidas à função para que ela execute suas operações.
+3. **Corpo:** conjunto de instruções que serão executadas quando a função for chamada.
+
+O comando `return()` permite definir explicitamente qual resultado será devolvido pela função.
+
+### Exemplo 1: Criando uma função para calcular a média
+
+```{r}
+calcular_media <- function(x) {
+  
+  media <- sum(x) / length(x)
+  
+  return(media)
+}
+```
+
+Nesse exemplo:
+
+- `calcular_media` é o nome da função.
+- `x` é o argumento, que representa um vetor numérico.
+- `sum(x)` calcula a soma dos elementos.
+- `length(x)` determina o número de elementos.
+- `return(media)` devolve o resultado do cálculo.
+
+Para utilizar a função, precisamos chamá-la e fornecer um argumento:
+
+```{r}
+abundancia <- c(12, 18, 25, 10, 15)
+
+calcular_media(abundancia)
+```
+
+
+## Funções com múltiplos argumentos
+
+Uma função pode receber mais de um argumento, permitindo realizar operações que dependem de diferentes informações.
+
+### Exemplo 2: Calculando a densidade populacional
+
+Imagine que queremos calcular a densidade de indivíduos de uma espécie em determinada área.
+
+A densidade pode ser calculada pela divisão do número de indivíduos pela área amostrada:
+
+\[
+D = \frac{N}{A}
+\]
+
+Podemos implementar esse cálculo em uma função:
+
+```{r}
+calcular_densidade <- function(individuos, area) {
+  
+  densidade <- individuos / area
+  
+  return(densidade)
+}
+```
+
+Agora podemos utilizar a função:
+
+```{r}
+calcular_densidade(
+  individuos = 150,
+  area = 30
+)
+```
+
+
+Nesse caso, a densidade é de 5 indivíduos por unidade de área.
+
+## Argumentos com valores padrão
+
+Em R, podemos definir valores padrão (*default values*) para os argumentos de uma função.
+
+Isso significa que, caso o usuário não forneça determinado argumento, a função utilizará automaticamente o valor previamente definido.
+
+### Exemplo 3: Calculando a riqueza de espécies
+
+```{r}
+calcular_riqueza <- function(abundancia, limite = 0) {
+  
+  riqueza <- sum(abundancia > limite)
+  
+  return(riqueza)
+}
+```
+
+Considere a seguinte comunidade:
+
+```{r}
+abundancia <- c(10, 0, 5, 12, 0, 8)
+```
+
+Podemos calcular a riqueza utilizando o limite padrão:
+
+```{r}
+calcular_riqueza(abundancia)
+```
+
+
+Também podemos modificar o argumento `limite`:
+
+```{r}
+calcular_riqueza(abundancia, limite = 5)
+```
+
+
+Nesse segundo caso, são contabilizadas apenas as espécies com abundância superior a 5 indivíduos.
+
+## Procedimentos: funções que executam ações
+
+Como mencionado anteriormente, em R os procedimentos também são implementados utilizando `function()`.
+
+Entretanto, enquanto algumas funções são criadas para produzir resultados numéricos ou objetos que serão utilizados em outras operações, procedimentos podem ser utilizados para executar ações, como apresentar informações na tela, salvar arquivos ou gerar gráficos.
+
+### Exemplo 4: Apresentando informações sobre uma comunidade
+
+```{r}
+resumir_comunidade <- function(abundancia) {
+  
+  cat("Número de espécies:", length(abundancia), "\n")
+  
+  cat("Abundância total:", sum(abundancia), "\n")
+  
+  cat("Abundância média:", mean(abundancia), "\n")
+}
+```
+
+Podemos executar o procedimento da seguinte maneira:
+
+```{r}
+abundancia <- c(12, 18, 25, 10, 15)
+
+resumir_comunidade(abundancia)
+```
+
+
+Observe que utilizamos `cat()` para apresentar informações na tela. Não precisamos utilizar `return()` explicitamente, pois o objetivo principal desse procedimento é executar uma ação.
+
+## O retorno de uma função em R
+
+Em R, toda função retorna um objeto, mesmo quando não utilizamos explicitamente o comando `return()`. Por padrão, o resultado da última expressão avaliada dentro da função é retornado.
+
+Por exemplo:
+
+```{r}
+dobrar_valor <- function(x) {
+  
+  resultado <- x * 2
+  
+  resultado
+}
+```
+
+Essa função produz o mesmo resultado que:
+
+```{r}
+dobrar_valor <- function(x) {
+  
+  resultado <- x * 2
+  
+  return(resultado)
+}
+```
+
+Portanto, o uso de `return()` é opcional, mas pode tornar o código mais explícito e facilitar a leitura.
+
+## Reutilização e combinação de funções
+
+Uma das principais vantagens de criar funções é a possibilidade de reutilizar operações e combinar diferentes funções para resolver problemas mais complexos.
+
+### Exemplo 5: Calculando a abundância relativa das espécies
+
+A abundância relativa representa a proporção de indivíduos de cada espécie em relação à abundância total da comunidade.
+
+\[
+AR_i = \frac{N_i}{N_{total}}
+\]
+
+Podemos criar uma função para realizar esse cálculo:
+
+```{r}
+calcular_abundancia_relativa <- function(abundancia) {
+  
+  total <- sum(abundancia)
+  
+  relativa <- abundancia / total
+  
+  return(relativa)
+}
+```
+
+Agora podemos utilizar a função:
+
+```{r}
+abundancia <- c(12, 18, 25, 10, 15)
+
+abundancia_relativa <- calcular_abundancia_relativa(abundancia)
+
+abundancia_relativa
+```
+
+Podemos também utilizar o resultado em outra operação:
+
+```{r}
+sum(abundancia_relativa)
+```
+
+Isso demonstra como os resultados produzidos por uma função podem ser armazenados em objetos e utilizados como argumentos em outras operações.
+
+## Por que utilizar funções?
+
+A utilização de funções é uma prática fundamental para desenvolver programas organizados e eficientes.
+
+Entre suas principais vantagens estão:
+
+- **Reutilização:** permite executar o mesmo conjunto de instruções várias vezes, sem precisar reescrever o código.
+- **Organização:** divide programas complexos em blocos menores e mais fáceis de compreender.
+- **Manutenção:** facilita a identificação e correção de erros.
+- **Modularidade:** permite construir programas a partir da combinação de diferentes funções.
+- **Reprodutibilidade:** facilita a aplicação consistente dos mesmos procedimentos em diferentes conjuntos de dados.
+
+**Em síntese:** funções e procedimentos permitem organizar programas em unidades menores e reutilizáveis. Ao aprender a criar suas próprias funções, deixamos de apenas executar comandos isolados e passamos a desenvolver soluções computacionais estruturadas para resolver problemas.
+
+# Slides da aula
+
+[Tela cheia 📺](slides.qmd)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="750" style="border: 1px solid #2e3846;"></iframe>
+```

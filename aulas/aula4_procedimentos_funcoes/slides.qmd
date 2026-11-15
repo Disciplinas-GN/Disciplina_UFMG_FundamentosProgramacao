@@ -1,0 +1,222 @@
+---
+title: "Funções e procedimentos"
+subtitle: "Organizando e reutilizando códigos em R"
+author: "Fundamentos de Programação para Ciências Biológicas"
+lang: pt-BR
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    show-slide-number: all
+    transition: slide
+    center: false
+    incremental: false
+    code-line-numbers: false
+    highlight-style: github
+    footer: "Fundamentos de Programação | Ciências Biológicas"
+---
+
+# O que são funções?
+
+Imagine que precisamos calcular a média de abundância de várias comunidades.
+
+Poderíamos escrever repetidamente:
+
+```{r}
+#| echo: true 
+#| eval: true
+abundancia1 <- c(12, 18, 25, 10, 15)
+mean(abundancia1)
+
+abundancia2 <- c(5, 8, 12, 15, 20)
+mean(abundancia2)
+
+abundancia3 <- c(10, 20, 30, 40, 50)
+mean(abundancia3)
+```
+
+## Funções e procedimentos
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+### Funções
+
+- Recebem informações.
+- Executam operações.
+- Retornam resultados.
+
+**Exemplo:** calcular a média de uma comunidade.
+
+:::
+
+::: {.column width="50%"}
+
+### Procedimentos
+
+- Executam uma sequência de instruções.
+- Realizam determinadas ações.
+- Não precisam produzir um resultado para uso posterior.
+
+**Exemplo:** apresentar informações na tela.
+
+:::
+
+:::
+
+
+## Por que criar funções?
+
+- **Reutilização:** executar as mesmas instruções várias vezes.
+- **Organização:** dividir programas em blocos menores.
+- **Manutenção:** facilitar a identificação e correção de erros.
+- **Modularidade:** combinar diferentes funções.
+- **Reprodutibilidade:** aplicar os mesmos procedimentos a diferentes conjuntos de dados.
+
+## Como criar uma função em R?
+
+::: {.columns}
+
+::: {.column width="50%"}
+Estrutura geral:
+
+```{r}
+#| eval: true
+#| echo: true
+nome_da_funcao <- function(argumento1, argumento2) {
+
+  # Instruções executadas pela função
+
+  resultado <- argumento1 + argumento2
+
+  return(resultado)
+}
+```
+:::
+
+::: {.column width="50%"}
+Três componentes principais:
+
+- **Nome:** identifica a função.
+- **Argumentos:** informações fornecidas para a execução.
+- **Corpo:** conjunto de instruções executadas.
+:::
+:::
+
+## Exemplo: função para média
+
+::: {.columns}
+::: {.column width="50%"}
+
+```{r}
+#| echo: true 
+#| eval: true
+
+calcular_media <- function(x) {
+
+  media <- sum(x) / length(x)
+
+  return(media)
+}
+```
+:::
+::: {.column width="50%"}
+Observe os componentes:
+
+- `calcular_media`: nome da função.
+- `x`: argumento.
+- `sum(x) / length(x)`: operação realizada.
+- `return(media)`: resultado devolvido.
+:::
+:::
+
+## Utilizando uma função
+
+::: {.columns}
+::: {.column width="50%"}
+Criar uma função não significa executá-la!
+
+```{r}
+#| echo: true 
+#| eval: true
+abundancia <- c(12, 18, 25, 10, 15)
+
+calcular_media(abundancia)
+```
+:::
+::: {.column width="50%"}
+
+Podemos reutilizar a mesma função com diferentes conjuntos de dados:
+
+```{r}
+#| eval: true
+#| echo: true
+calcular_media(c(5, 8, 12, 15, 20))
+
+calcular_media(c(10, 20, 30, 40, 50))
+```
+:::
+:::
+
+## Funções com múltiplos argumentos
+
+### Exemplo: densidade populacional
+
+A densidade populacional pode ser calculada pela relação entre o número de indivíduos e a área amostrada.
+
+$$
+D = \frac{N}{A}
+$$
+
+```{r}
+#| eval: true
+#| echo: true
+calcular_densidade <- function(individuos, area) {
+
+  densidade <- individuos / area
+
+  return(densidade)
+}
+```
+
+
+## Chamando a função
+
+```{r}
+#| eval: true
+#| echo: true
+calcular_densidade(
+  individuos = 150,
+  area = 30
+)
+```
+
+## Como uma função retorna resultados?
+
+Podemos utilizar `return()` para definir explicitamente o resultado que será devolvido.
+
+```{r}
+#| eval: true
+#| echo: true
+dobrar_valor <- function(x) {
+
+  resultado <- x * 2
+
+  return(resultado)
+}
+```
+
+OU
+
+```{r}
+#| eval: true
+#| echo: true
+dobrar_valor <- function(x) {
+
+  resultado <- x * 2
+
+  resultado
+}
+```
+

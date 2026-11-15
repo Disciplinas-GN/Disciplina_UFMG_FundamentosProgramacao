@@ -1,0 +1,15 @@
+{
+  "hash": "07365d15d1d344a5a5687f7be13d036d",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Instruções para projeto final\"\nauthor: \"Gabriel Nakamura\"\nlang: pt-BR\nnumber-sections: true\n---\n\nAqui você encontrará informações para desenvolvimento do seu projeto final. Lembrando que, para o desenvolvimento você deve aplicar os conhecimentos e técnicas vistas nessa disciplina. Já conversamos bastante em aulas, mas nunca é demais lembrar: **tente não utilizar nenhuma ferramenta de inteligência artificial**\n\n# Pergunta\n\nPara iniciar o seu projeto você deve pensar em uma questão que julga importante para ser respondida. Essa questão pode ser de qualquer natureza, não necessáriamente precisa ter a ver com o projeto de pesquisa que você desenvolve, ou ser relacionado com biologia/ecologia/genética. A pergunta tem que ser clara e o procedimento para implementação da solução precisa ser possível de ser implementada através de um algoritmo.\n\nLembre-se sempre, mais importante que a resposta é você ter a pergunta clara\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Qual era a pergunta?](images/42_the_answer.webp)\n:::\n:::\n\n\n# Fluxograma\n\nAntes de começar a implementar o código do seu projeto primeiro monte o fluxograma ou pseudocódigo. Lembre-se sempre de quebrar seu problema em problemas menores para que ele possa ser resolvido\n\n# Implementação do código\n\nFinalmente, após a montagem do seu pseudocódigo ou fluxograma, implemente o código na linguagem de sua preferência. Durante as aulas aprendemos principalmente R, mas caso se sinta a vontade para implementar em outra linguagem também é liberado.\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

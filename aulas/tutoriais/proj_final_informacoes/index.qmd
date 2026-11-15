@@ -1,0 +1,27 @@
+---
+title: "Instruções para projeto final"
+author: "Gabriel Nakamura"
+lang: pt-BR
+number-sections: true
+---
+
+Aqui você encontrará informações para desenvolvimento do seu projeto final. Lembrando que, para o desenvolvimento você deve aplicar os conhecimentos e técnicas vistas nessa disciplina. Já conversamos bastante em aulas, mas nunca é demais lembrar: **tente não utilizar nenhuma ferramenta de inteligência artificial**
+
+# Pergunta
+
+Para iniciar o seu projeto você deve pensar em uma questão que julga importante para ser respondida. Essa questão pode ser de qualquer natureza, não necessáriamente precisa ter a ver com o projeto de pesquisa que você desenvolve, ou ser relacionado com biologia/ecologia/genética. A pergunta tem que ser clara e o procedimento para implementação da solução precisa ser possível de ser implementada através de um algoritmo.
+
+Lembre-se sempre, mais importante que a resposta é você ter a pergunta clara
+
+```{r echo=FALSE,eval=TRUE,fig.cap="Qual era a pergunta?"}
+knitr::include_graphics("images/42_the_answer.webp")
+```
+
+# Fluxograma
+
+Antes de começar a implementar o código do seu projeto primeiro monte o fluxograma ou pseudocódigo. Lembre-se sempre de quebrar seu problema em problemas menores para que ele possa ser resolvido
+
+# Implementação do código
+
+Finalmente, após a montagem do seu pseudocódigo ou fluxograma, implemente o código na linguagem de sua preferência. Durante as aulas aprendemos principalmente R, mas caso se sinta a vontade para implementar em outra linguagem também é liberado.
+

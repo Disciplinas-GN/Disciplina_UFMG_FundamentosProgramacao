@@ -126,6 +126,62 @@
     "text": "Uma brevíssima explicação sobre likelihood"
   },
   {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#funções-e-procedimentos",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#funções-e-procedimentos",
+    "title": "Funções e procedimentos",
+    "section": "Funções e procedimentos",
+    "text": "Funções e procedimentos\n\n\nFunções\n\nRecebem informações.\nExecutam operações.\nRetornam resultados.\n\nExemplo: calcular a média de uma comunidade.\n\nProcedimentos\n\nExecutam uma sequência de instruções.\nRealizam determinadas ações.\nNão precisam produzir um resultado para uso posterior.\n\nExemplo: apresentar informações na tela."
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#por-que-criar-funções",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#por-que-criar-funções",
+    "title": "Funções e procedimentos",
+    "section": "Por que criar funções?",
+    "text": "Por que criar funções?\n\nReutilização: executar as mesmas instruções várias vezes.\nOrganização: dividir programas em blocos menores.\nManutenção: facilitar a identificação e correção de erros.\nModularidade: combinar diferentes funções.\nReprodutibilidade: aplicar os mesmos procedimentos a diferentes conjuntos de dados."
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#como-criar-uma-função-em-r",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#como-criar-uma-função-em-r",
+    "title": "Funções e procedimentos",
+    "section": "Como criar uma função em R?",
+    "text": "Como criar uma função em R?\n\n\nEstrutura geral:\n\nnome_da_funcao &lt;- function(argumento1, argumento2) {\n\n  # Instruções executadas pela função\n\n  resultado &lt;- argumento1 + argumento2\n\n  return(resultado)\n}\n\n\nTrês componentes principais:\n\nNome: identifica a função.\nArgumentos: informações fornecidas para a execução.\nCorpo: conjunto de instruções executadas."
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#exemplo-função-para-média",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#exemplo-função-para-média",
+    "title": "Funções e procedimentos",
+    "section": "Exemplo: função para média",
+    "text": "Exemplo: função para média\n\n\n\ncalcular_media &lt;- function(x) {\n\n  media &lt;- sum(x) / length(x)\n\n  return(media)\n}\n\n\nObserve os componentes:\n\ncalcular_media: nome da função.\nx: argumento.\nsum(x) / length(x): operação realizada.\nreturn(media): resultado devolvido."
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#utilizando-uma-função",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#utilizando-uma-função",
+    "title": "Funções e procedimentos",
+    "section": "Utilizando uma função",
+    "text": "Utilizando uma função\n\n\nCriar uma função não significa executá-la!\n\nabundancia &lt;- c(12, 18, 25, 10, 15)\n\ncalcular_media(abundancia)\n\n[1] 16\n\n\n\nPodemos reutilizar a mesma função com diferentes conjuntos de dados:\n\ncalcular_media(c(5, 8, 12, 15, 20))\n\n[1] 12\n\ncalcular_media(c(10, 20, 30, 40, 50))\n\n[1] 30"
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#funções-com-múltiplos-argumentos",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#funções-com-múltiplos-argumentos",
+    "title": "Funções e procedimentos",
+    "section": "Funções com múltiplos argumentos",
+    "text": "Funções com múltiplos argumentos\nExemplo: densidade populacional\nA densidade populacional pode ser calculada pela relação entre o número de indivíduos e a área amostrada.\n\\[\nD = \\frac{N}{A}\n\\]\n\ncalcular_densidade &lt;- function(individuos, area) {\n\n  densidade &lt;- individuos / area\n\n  return(densidade)\n}"
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#chamando-a-função",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#chamando-a-função",
+    "title": "Funções e procedimentos",
+    "section": "Chamando a função",
+    "text": "Chamando a função\n\ncalcular_densidade(\n  individuos = 150,\n  area = 30\n)\n\n[1] 5"
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/slides.html#como-uma-função-retorna-resultados",
+    "href": "aulas/aula4_procedimentos_funcoes/slides.html#como-uma-função-retorna-resultados",
+    "title": "Funções e procedimentos",
+    "section": "Como uma função retorna resultados?",
+    "text": "Como uma função retorna resultados?\nPodemos utilizar return() para definir explicitamente o resultado que será devolvido.\n\ndobrar_valor &lt;- function(x) {\n\n  resultado &lt;- x * 2\n\n  return(resultado)\n}\n\nOU\n\ndobrar_valor &lt;- function(x) {\n\n  resultado &lt;- x * 2\n\n  resultado\n}"
+  },
+  {
     "objectID": "aulas/aula2_estruturas_programacao/slides.html#estruturas-de-programação",
     "href": "aulas/aula2_estruturas_programacao/slides.html#estruturas-de-programação",
     "title": "Estruturas de programação: estruturas de controle",
@@ -343,165 +399,11 @@
     "text": "4.4 Envie as modificações\nPara finalizar, as modificações devem ser enviadas para o repositório do github. Isso é feito clicando no botão em destaque na imagem abaixo:\n\n\n\n\n\nAdicionando arquivos modificados\n\n\n\n\nSe tudo deu certo você irá ver a mensagem que escreveu, como destacado na figura abaixo.\n\n\n\n\n\nAdicionando arquivos modificados"
   },
   {
-    "objectID": "aulas/lista_estruturas_program/index.html",
-    "href": "aulas/lista_estruturas_program/index.html",
-    "title": "Lista de exercícios — estruturas de programação",
+    "objectID": "aulas/tutoriais/listas_no_github/index.html",
+    "href": "aulas/tutoriais/listas_no_github/index.html",
+    "title": "Salvando sua lista no seu repositório do Github",
     "section": "",
-    "text": "Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e abrir um repositório no github para salvar as suas resoluções para os problemas desta lista.\nO objetivo desta atividade é praticar a implementação de algoritmos em R, utilizando estruturas sequenciais e estruturas de repetição.\nA partir da lista anterior de exercícios resolvidos com fluxogramas, você deverá selecionar e resolver pelo menos seis exercícios, distribuídos entre as duas categorias:\nAs soluções deverão ser implementadas em R e acompanhadas de uma breve explicação da lógica utilizada."
-  },
-  {
-    "objectID": "aulas/lista_estruturas_program/index.html#parte-i-estruturas-sequenciais",
-    "href": "aulas/lista_estruturas_program/index.html#parte-i-estruturas-sequenciais",
-    "title": "Lista de exercícios — estruturas de programação",
-    "section": "3.1 Parte I — Estruturas sequenciais",
-    "text": "3.1 Parte I — Estruturas sequenciais\n\n3.1.1 Exercício 1\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do primeiro exercício\n\nResultado e interpretação:\n\n\n3.1.2 Exercício 2\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do segundo exercício\n\nResultado e interpretação:\n\n\n3.1.3 Exercício 3\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do terceiro exercício\n\nResultado e interpretação:"
-  },
-  {
-    "objectID": "aulas/lista_estruturas_program/index.html#parte-ii-estruturas-de-repetição",
-    "href": "aulas/lista_estruturas_program/index.html#parte-ii-estruturas-de-repetição",
-    "title": "Lista de exercícios — estruturas de programação",
-    "section": "3.2 Parte II — Estruturas de repetição",
-    "text": "3.2 Parte II — Estruturas de repetição\n\n3.2.1 Exercício 4\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do quarto exercício\n\nResultado e interpretação:\n\n\n3.2.2 Exercício 5\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do quinto exercício\n\nResultado e interpretação:\n\n\n3.2.3 Exercício 6\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do sexto exercício\n\nResultado e interpretação:"
-  },
-  {
-    "objectID": "aulas/lista0/index.html",
-    "href": "aulas/lista0/index.html",
-    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
-    "section": "",
-    "text": "Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e abrir um repositório no github para salvar as suas resoluções para os problemas desta lista.\n\n  \n    Aceitar assignment no GitHub Classroom\n  \n\n\n\n\n\n\n\n⚠️ Importante:\n\n\n\nVocê precisa estar conectado à sua conta do GitHub para aceitar a atividade. Após o aceite, o GitHub Classroom criará seu repositório individual.\n\n\nResolva os exercícios utilizando fluxogramas e os símbolos convencionais:\n\nElipse: início e fim do algoritmo.\nParalelogramo: entrada e saída de dados.\nRetângulo: processamento ou atribuição de valores.\nLosango: decisão ou condição lógica.\nSetas: direção do fluxo de execução.\n\nLembre-se que nos losangos é necessário escrever as condições utilizando operadores relacionais e lógicos, conforme necessário.\nOs operadores relacionais permitem comparar valores, produzindo um resultado verdadeiro ou falso. Os principais são:\n\n\n\nOperador\nSignificado\nExemplo\n\n\n\n\n&gt;\nMaior que\nidade &gt; 5\n\n\n&lt;\nMenor que\ntemperatura &lt; 30\n\n\n&gt;=\nMaior ou igual a\nabundancia &gt;= 10\n\n\n&lt;=\nMenor ou igual a\nidade &lt;= 20\n\n\n==\nIgual a\nespecie == 1\n\n\n!=\nDiferente de\nregiao != 2\n\n\n\nOs operadores lógicos permitem combinar ou inverter condições, possibilitando representar decisões mais complexas nos fluxogramas.\n\n\n\n\n\n\n\n\nOperador\nSignificado\nExemplo\n\n\n\n\nE (AND)\nAs duas condições devem ser verdadeiras\nidade &gt; 5 & idade &lt; 10\n\n\nOU (OR)\nPelo menos uma condição deve ser verdadeira\ntemperatura &lt; 10 | temperatura &gt; 35\n\n\n\nPor exemplo, para verificar se uma espécie apresenta abundância entre 10 e 50 indivíduos, a condição no losango pode ser escrita como:\nabundancia &gt;= 10 & abundancia &lt;= 50\nNesse caso, a resposta será Sim somente quando as duas condições forem verdadeiras. Já o operador OU permite que a decisão seja verdadeira quando pelo menos uma das condições for satisfeita.\nConsidere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados em cada exercício.\n\n\n\n\n\n\nNota\n\n\n\nVeja esse tutorial para aprender como salvar as tarefas no seu repositório do Github\n\n\n\n\n\n\n\n\n💡 Dica\n\n\n\nNão é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.\n\n\n\n\n\n\n\n\n💡 Dica\n\n\n\nVocê pode criar os fluxogramas utilizando o site draw.io e salvar os arquivos diretamente no seu repositório do GitHub. Outra opção é utilizar o Mermaid diretamente em um script Quarto (.qmd) e salvar o código no seu repositório. Nesse início prefira o drawio.\n\n\n\n1 Temperatura da água\nUm pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.\nTarefa: construa um fluxograma que leia a temperatura e exiba a mensagem \"Temperatura elevada\" quando a temperatura for maior que 25 °C. Caso contrário, exiba \"Temperatura dentro do limite\".\nUtilize o operador relacional &gt;.\n\n\n2 Contagem de indivíduos\nDurante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.\nTarefa: construa um fluxograma que leia o número de peixes e informe \"Meta atingida\" se foram capturados pelo menos 20 indivíduos. Caso contrário, informe \"Meta não atingida\".\nUtilize o operador &gt;=.\n\n\n3 Verificação de uma faixa de valores\nUma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.\nTarefa: construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.\nUtilize os operadores &gt;= e &lt;=. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.\n\n\n4 Identificação de uma espécie por características\nPara simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:\n\ncomprimento corporal maior que 10 cm;\nmassa corporal menor que 50 g.\n\nTarefa: construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.\nUtilize &gt; e &lt;, combinados pelo operador E.\n\n\n5 Alerta ambiental\nUma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.\nTarefa: construa um fluxograma que leia as duas variáveis e emita \"Alerta ambiental\" quando pelo menos uma das condições for verdadeira. Caso contrário, exiba \"Condições sem alerta\".\nUtilize o operador lógico OU.\n\n\n6 Classificação de um ambiente\nUma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:\n\noxigênio dissolvido inferior a 4 mg/L;\npH inferior a 5,5.\n\nTarefa: construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.\nA condição deve combinar os operadores E e OU. Utilize parênteses para deixar explícita a ordem lógica:\n(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))\n\n\n7 Triagem de amostras biológicas\nUma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:\n\nconcentração de DNA superior a 50 unidades;\nconcentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.\n\nTarefa: construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.\nA condição lógica é:\n(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))\n\n\n8 Verificação de ausência de dados\nUma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável temperatura_registrada pode assumir apenas os valores verdadeiro ou falso.\nTarefa: construa um fluxograma que leia essa variável e informe \"Registro incompleto\" quando não houver registro de temperatura. Caso contrário, informe \"Registro completo\".\nUtilize o operador NÃO.\n\n\n9 Identificação de parcelas fora dos critérios\nUma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:\n\nárea amostrada igual ou superior a 100 m²;\nnúmero de espécies igual ou superior a 10.\n\nTarefa: construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.\nUtilize o operador NÃO para negar a condição de adequação.\nConsidere a condição:\nNÃO ((área &gt;= 100) E (espécies &gt;= 10))\n\n\n10 Classificação de registros\nUma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:\n\na abundância for maior que zero;\nas coordenadas estiverem disponíveis;\na identificação taxonômica não estiver marcada como duvidosa.\n\nConsidere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.\nTarefa: construa um fluxograma que leia as três informações e classifique o registro como \"Válido\" ou \"Inválido\".\nUtilize operadores relacionais e lógicos, incluindo E e NÃO.\n\n\n11 Números primos\nElabore um fluxograma que leia um valor n inteiro e verifique se este é ou não é um número primo\n\n\n\n\n\n\nDica\n\n\n\nUm número primo é um número inteiro divisível somente por um e por ele mesmo\n\n\n\n\n12 O tal do \\(\\pi\\)\nO número \\(\\pi\\) pode ser calculado por meio da série infinita:\n\\[\n\\pi = 4 \\left(\n1 - \\frac{1}{3} + \\frac{1}{5}\n- \\frac{1}{7} + \\frac{1}{9} - \\cdots\n\\right)\n\\]\nElabore um fluxograma que calcule e exiba o valor do número \\(\\pi\\) utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005\n\n\n\n\n\n\n💡 Dica\n\n\n\nA série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:\n\\[\n4\\frac{(-1)^k}{2k+1}\n\\] Portanto, o \\(k\\) passa a ser o índice que, quando substituído, gera a série apresentada\n\n\n\n\n13 Séries numéricas\nElabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.\n\n\n14 3025\nO número 3025 possui uma característica interessante: \\(30 + 25 = 55\\) e \\(55^2\\) = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.\n\n\n\n\n\n\n💡 Dica\n\n\n\nUm número de quatro dígitos dividido por 100 resulta numa parte inteira correspondente aos dois primeiros dígitos. Por outro lado, a sobra da divisão por 100 corresponde aos dois dígitos da direita. - A parte inteira de uma divisão entre dois números pode ser obtida com %/% - O resto de uma divisão entre dois números pode ser obtido com %%\n\n\n\n\n15 Mais séries\nO Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:\n\\[\n\\frac{2 \\times 3}{X+3}\n+ \\frac{2 \\times 5}{X+5}\n+ \\frac{2 \\times 7}{X+7}\n+ \\frac{2 \\times 9}{X+9}\n\\]"
-  },
-  {
-    "objectID": "aulas/lista1/resolucao_lista-1.html",
-    "href": "aulas/lista1/resolucao_lista-1.html",
-    "title": "Resolução lista 1",
-    "section": "",
-    "text": "for (i in 1:(length(abundancia) - 1)) {\n  \n  menor &lt;- i\n  \n  for (j in (i + 1):length(abundancia)) {\n    \n    if (abundancia[j] &lt; abundancia[menor]) {\n      menor &lt;- j\n    }\n  }\n  \n  # Troca as abundâncias\n  temp &lt;- abundancia[i]\n  abundancia[i] &lt;- abundancia[menor]\n  abundancia[menor] &lt;- temp\n  \n  # Troca as espécies\n  temp &lt;- especies[i]\n  especies[i] &lt;- especies[menor]\n  especies[menor] &lt;- temp\n}\n\nespecies\nabundancia"
-  },
-  {
-    "objectID": "aulas/lista1/resolucao_lista-1.html#menor-valor",
-    "href": "aulas/lista1/resolucao_lista-1.html#menor-valor",
-    "title": "Resolução lista 1",
-    "section": "Menor valor",
-    "text": "Menor valor\n\ntemperatura &lt;- c(28.3, 24.1, 31.7, 22.8, 26.5, 29.2)\nmenor &lt;- temperatura[1]\nposicao &lt;- 1\n\nfor (i in 2:length(temperatura)) {\n  \n  if (temperatura[i] &lt; menor) {\n    menor &lt;- temperatura[i]\n    posicao &lt;- i\n  }\n}\n\nmenor\nposicao"
-  },
-  {
-    "objectID": "aulas/lista1/resolucao_lista-1.html#segundo-menor-valor",
-    "href": "aulas/lista1/resolucao_lista-1.html#segundo-menor-valor",
-    "title": "Resolução lista 1",
-    "section": "Segundo menor valor",
-    "text": "Segundo menor valor\n\nmenor &lt;- temperatura[1]\nposicao_menor &lt;- 1\n\nfor (i in 2:length(temperatura)) {\n  \n  if (temperatura[i] &lt; menor) {\n    menor &lt;- temperatura[i]\n    posicao_menor &lt;- i\n  }\n}\n\nsegundo_menor &lt;- Inf\nposicao_segundo &lt;- NA\n\nfor (i in 1:length(temperatura)) {\n  \n  if (i != posicao_menor && temperatura[i] &lt; segundo_menor) {\n    segundo_menor &lt;- temperatura[i]\n    posicao_segundo &lt;- i\n  }\n}\n\nsegundo_menor\nposicao_segundo"
-  },
-  {
-    "objectID": "aulas/lista1/lista_1_ordenacao_indices_seq.html",
-    "href": "aulas/lista1/lista_1_ordenacao_indices_seq.html",
-    "title": "Lista de exercícios 1 - comparações, índices e correspondências",
-    "section": "",
-    "text": "Essa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios.\n\n\n\n\nExercício 1: Ordenação de abundâncias\nVocê amostrou cinco espécies de uma comunidade e obteve as seguintes abundâncias:\n\nespecies &lt;- c(\"E1\", \"E2\", \"E3\", \"E4\", \"E5\")\nabundancia &lt;- c(23, 5, 17, 42, 11)\n\nTarefa: escreva um algoritmo que ordene as espécies da menor para a maior abundância.\n\n\n\n\n\n\nImportante\n\n\n\n\nRestrição: não use sort(), order() ou funções equivalentes.\n\n\n\n\n\nExercício 2: Encontrando o menor elemento\nConsidere:\n\ntemperatura &lt;- c(28.3, 24.1, 31.7, 22.8, 26.5, 29.2)\n\n\nEm vez de ordenar o vetor inteiro, escreva um algoritmo que encontre o menor valor e sua posição, sem usar min() ou which.min(). O resultado deve informar:\n\n\no menor valor;\na posição que esse valor ocupa no vetor\n\n\nModifique o algoritmo para encontrar o segundo menor valor\n\n\n\n\n\n\n\nDica\n\n\n\nPense em como você poderia utilizar índices e comparações para descobrir qual elemento deve ser considerado o menor elemento a cada etapa\n\n\n\n\nExercício 3: Organização de um vetor\nAgora transforme o exercício anterior em um algoritmo completo de ordenação.\nDado:\n\ncomprimento &lt;- c(12.4, 8.7, 15.2, 6.3, 10.1, 9.5)\n\nEscreva um algoritmo que:\n\nencontre o menor elemento;\ncoloque esse elemento na primeira posição;\nprocure o menor elemento entre os restantes;\ncoloque-o na segunda posição;\ncontinue até ordenar todo o vetor.\n\n\n\n\n\n\n\nImportante\n\n\n\n\nRestrição: não use sort(), order() ou funções equivalentes.\n\n\n\n\n\n\n\n\n\nDica\n\n\n\nesse procedimento é conhecido como ordenação por seleção (selection sort). Tente primeiro resolver o problema utilizando apenas comparações, índices e trocas de elementos.\n\n\n\n\nExercício 4: Ordenação com correspondencias\nDado um conjunto de espécies e seus pesos:\n\nespecie &lt;- c(\"Onca\", \"Anta\", \"Capivara\", \"Tamandua\", \"Lobo-guara\")\n\npeso &lt;- c(75, 180, 45, 5, 25)\n\nOrdene os dados pela massa corporal, sem perder a correspondência entre espécie e peso. Por exemplo, se você trocar a posição de dois valores de peso, deverá realizar as trocas correspondentes em especie.\nAo final, seu algoritmo deve produzir algo equivalente a\n\nTamandua     5\nLobo-guara  25\nCapivara    45\nOnca        75\nAnta        180"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Sobre o curso",
-    "section": "",
-    "text": "O conteúdo nesse sítio tem como objetivo servir como material de apoio para a disciplina Fundamentos de programação para Ciências Biológicas, oferecida como disciplina eletiva no Departamento de Genética, Ecologia e Evolução da Universidade Federal de Minas Gerais, ministrada por mim, Gabriel Nakamura.\nAqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja esta página.\nVeja página de preparação para a disciplina para saber o que você precisa fazer antes do início das aulas presenciais.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "about.html#avaliação",
-    "href": "about.html#avaliação",
-    "title": "Sobre o curso",
-    "section": "Avaliação",
-    "text": "Avaliação\nA avaliação da disciplina será feita a partir de listas de exercícios (três listas) e uma avaliação final. As instruções detalhadas da avaliação final podem ser acessadas aqui",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "about.html#professores",
-    "href": "about.html#professores",
-    "title": "Sobre o curso",
-    "section": "Professores",
-    "text": "Professores\n\n\n\n\nGabriel Nakamura\n\n\n\nSou professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tenho graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, macroecologia e reprodutibilidade computacional em pesquisa. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha página profissional",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Apresentação"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Fundamentos de Programação para Ciências Biológicas",
-    "section": "",
-    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nListas de exercícios\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\nEstrutura de dados\n\nPrincipais estruturas de dados\nVariáveis compostas e indexação\nVetores e matrizes\n\n\nDiscussão sobre projeto final\n\n📽\n\n\n\nAula 6\n10/11\n\n\nEntrega da proposta de projeto e discussão\n\n\n\n\n\n\nAula 7\n17/11\nReprodutibilidade e desenvolvimento de projetos\n\nOrganização de scripts e projetos\nFunções e modularização em projetos maiores\nDocumentação e comentários\nControle de versão com Git/GitHub\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos por grupo\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Cronograma do curso"
-    ]
-  },
-  {
-    "objectID": "links.html",
-    "href": "links.html",
-    "title": "Links para materiais",
-    "section": "",
-    "text": "Aqui vocês irão encontrar links para materiais abertos sobre ecologia filogenética e outros assuntos relacionados.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "links.html#livros-e-materiais-didáticos",
-    "href": "links.html#livros-e-materiais-didáticos",
-    "title": "Links para materiais",
-    "section": "Livros e materiais didáticos",
-    "text": "Livros e materiais didáticos\n\nPhylogenetic Biology por Cassey Dunn",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "links.html#ferramental",
-    "href": "links.html#ferramental",
-    "title": "Links para materiais",
-    "section": "Ferramental",
-    "text": "Ferramental\n\nCRAN Task View: Phylogenetics: compilado de pacotes em R voltados para filogenômica, ecologia filogenética, macroevolução e outros assuntos relacionados.",
-    "crumbs": [
-      "Informações sobre o curso",
-      "Links para materiais úteis"
-    ]
-  },
-  {
-    "objectID": "aulas/lista1/index.html",
-    "href": "aulas/lista1/index.html",
-    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
-    "section": "",
-    "text": "Nesta lista você vai praticar fundamentos de programação que envolvem estruturas de dados básicas, com foco em vetores, índices e sequências.\n\n\nAo final desta atividade, você deverá ser capaz de:\n\ncriar e manipular vetores;\nacessar elementos de um vetor utilizando índices;\ngerar sequências;\ncompreender a lógica de algoritmos de ordenação;\nimplementar uma ordenação de vetor sem utilizar funções prontas de ordenação.\n\n\n\n\nA lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
-  },
-  {
-    "objectID": "aulas/lista1/index.html#objetivos",
-    "href": "aulas/lista1/index.html#objetivos",
-    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
-    "section": "",
-    "text": "Ao final desta atividade, você deverá ser capaz de:\n\ncriar e manipular vetores;\nacessar elementos de um vetor utilizando índices;\ngerar sequências;\ncompreender a lógica de algoritmos de ordenação;\nimplementar uma ordenação de vetor sem utilizar funções prontas de ordenação."
-  },
-  {
-    "objectID": "aulas/lista1/index.html#lista-de-exercícios",
-    "href": "aulas/lista1/index.html#lista-de-exercícios",
-    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
-    "section": "",
-    "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
-  },
-  {
-    "objectID": "aulas/lista0/resolucoes_fluxogramas_mermaid.html",
-    "href": "aulas/lista0/resolucoes_fluxogramas_mermaid.html",
-    "title": "Resolução dos exercícios com fluxogramas",
-    "section": "",
-    "text": "1 Temperatura da água\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt; 25?}\n    C -- Sim --&gt; D[/Exibir \"Temperatura elevada\"/]\n    C -- Não --&gt; E[/Exibir \"Temperatura dentro do limite\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n2 Contagem de indivíduos\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler número de peixes/]\n    B --&gt; C{peixes &gt;= 20?}\n    C -- Sim --&gt; D[/Exibir \"Meta atingida\"/]\n    C -- Não --&gt; E[/Exibir \"Meta não atingida\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n3 Verificação de uma faixa de valores\nA condição composta verifica se a temperatura está entre os dois limites, incluindo ambos.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt;= 18 AND temperatura &lt;= 30?}\n    C -- Sim --&gt; D[/Exibir \"Dentro da faixa\"/]\n    C -- Não --&gt; E[/Exibir \"Fora da faixa\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n4 Identificação de uma espécie por características\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler comprimento e massa/]\n    B --&gt; C{comprimento &gt; 10 AND massa &lt; 50?}\n    C -- Sim --&gt; D[/Exibir \"Atende aos critérios\"/]\n    C -- Não --&gt; E[/Exibir \"Não atende aos critérios\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n5 Alerta ambiental\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura e oxigênio dissolvido/]\n    B --&gt; C{temperatura &gt; 30 OR oxigênio &lt; 3?}\n    C -- Sim --&gt; D[/Exibir \"Alerta ambiental\"/]\n    C -- Não --&gt; E[/Exibir \"Condições sem alerta\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n6 Classificação de um ambiente\nOs parênteses indicam que primeiro se avalia a condição do oxigênio ou do pH; esse resultado é então combinado com a condição da temperatura.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura, oxigênio e pH/]\n    B --&gt; C{Temperatura &gt; 28?}\n    C -- Não --&gt; E[/Lagoa não prioritária/]\n    C -- Sim --&gt; D{Oxigênio &lt; 4?}\n    D -- Sim --&gt; F[/Lagoa prioritária/]\n    D -- Não --&gt; G{pH &lt; 5.5?}\n    G -- Sim --&gt; F\n    G -- Não --&gt; E\n    E --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n7 Triagem de amostras biológicas\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler concentração e pureza do DNA/]\n    B --&gt; C{Concentração &gt; 50?}\n    C -- Sim --&gt; D[/Encaminhar para análise adicional/]\n    C -- Não --&gt; E{Concentração &gt; 30?}\n    E -- Não --&gt; F[/Não encaminhar para análise adicional/]\n    E -- Sim --&gt; G{Pureza &gt;= 1.8?}\n    G -- Sim --&gt; D\n    G -- Não --&gt; F\n    D --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n8 Verificação de ausência de dados\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura_registrada/]\n    B --&gt; C{NOT temperatura_registrada?}\n    C -- Sim --&gt; D[/Exibir \"Registro incompleto\"/]\n    C -- Não --&gt; E[/Exibir \"Registro completo\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n9 Identificação de parcelas fora dos critérios\nA parcela é inadequada quando não atende simultaneamente aos dois critérios de adequação.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler área e número de espécies/]\n    B --&gt; C{Área &gt;= 100?}\n    C -- Não --&gt; D[/Exibir Parcela inadequada/]\n    C -- Sim --&gt; E{Espécies &gt;= 10?}\n    E -- Não --&gt; D\n    E -- Sim --&gt; F[/Exibir Parcela adequada/]\n    D --&gt; G([Fim])\n    F --&gt; G\n\n\n\n\n\n\n\n\n10 Classificação de registros\nNeste fluxograma, coordenadas_disponiveis e identificacao_confiavel são variáveis booleanas. A identificação não pode estar marcada como duvidosa, portanto usamos NOT identificacao_duvidosa.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler abundância, coordenadas_disponiveis e identificacao_duvidosa/]\n    B --&gt; C{abundância &gt; 0 AND coordenadas_disponiveis AND NOT identificacao_duvidosa?}\n    C -- Sim --&gt; D[/Exibir \"Válido\"/]\n    C -- Não --&gt; E[/Exibir \"Inválido\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n11 Números primos\nUm número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo. O algoritmo testa possíveis divisores de 2 até (n-1); se encontrar algum divisor exato, o número não é primo.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C{n &lt;= 1?}\n    C -- Sim --&gt; D[/Exibir \"Não é primo\"/]\n    C -- Não --&gt; E[ divisor = 2 ]\n    E --&gt; F{divisor &lt; n?}\n    F -- Não --&gt; G[/Exibir \"É primo\"/]\n    F --&gt;|Sim| H{\"n / divisor&lt;br/&gt; == um número inteiro?\"}\n    H -- Sim --&gt; I[/Exibir \"Não é primo\"/]\n    H -- Não --&gt; J[divisor = divisor + 1]\n    J --&gt; F\n    D --&gt; K([Fim])\n    G --&gt; K\n    I --&gt; K\n\n\n\n\n\n\n\n\n12 O tal do \\(\\pi\\)\nA série de Leibniz é calculada termo a termo. Depois de cada termo, comparamos a aproximação atual com a anterior. O algoritmo termina quando a diferença absoluta entre as duas aproximações consecutivas é menor ou igual a \\(5 \\times 10^{-12}\\).\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0 e k = 0\"]\n    B --&gt; C[\"Definir pi_anterior = 0\"]\n    C --&gt; D[\"termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"pi_atual = soma\"]\n    F --&gt; G{\"k &gt; 0?\"}\n    G -- Não --&gt; I[\"pi_anterior = pi_atual\"]\n    G -- Sim --&gt; H{\"abs(pi_atual - pi_anterior) &lt;= 0.000000000005?\"}\n    H -- Sim --&gt; J[/Exibir pi_atual/]\n    H -- Não --&gt; I\n    I --&gt; K[\"k = k + 1\"]\n    K --&gt; D\n    J --&gt; L([Fim])\n\n\n\n\n\n\n\n\n13 Séries numéricas\nObservação: o enunciado fornecido não apresenta uma nova série matemática para este exercício. Para deixar o fluxograma utilizável sem inventar uma fórmula diferente, o diagrama abaixo aplica o mesmo procedimento da série de Leibniz para (), usando a tolerância indicada neste exercício, (5 ^{-11}). Se a intenção era outra série, substitua a expressão do termo pela fórmula correspondente.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0; k = 0\"]\n    B --&gt; C[\"Definir valor_anterior = 0\"]\n    C --&gt; D[\"Calcular termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"valor_atual = soma\"]\n    F --&gt; G{\"k &gt; 0 AND abs(valor_atual - valor_anterior) &lt;= 0.00000000005?\"}\n    G --&gt;|Sim| H[/\"Exibir valor_atual\"/]\n    G --&gt;|Não| I[\"valor_anterior = valor_atual\"]\n    I --&gt; J[\"k = k + 1\"]\n    J --&gt; D\n    H --&gt; K([Fim])\n\n\n\n\n\n\n\n\n14 3025\nPara um inteiro de quatro algarismos, separam-se os dois primeiros algarismos dos dois últimos. A propriedade é satisfeita quando o quadrado da soma dessas duas partes é igual ao número original.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C[/parte_esquerda = n %/% 100; parte_direita = n %% 100/]\n    C --&gt; D[soma = parte_esquerda + parte_direita]\n    D --&gt; E{soma * soma == n?}\n    E -- Sim --&gt; F[/Exibir \"Possui a propriedade\"/]\n    E -- Não --&gt; G[/Exibir \"Não possui a propriedade\"/]\n    F --&gt; H([Fim])\n    G --&gt; H\n\n\n\n\n\n\nConsidere que %/% representa a divisão inteira e %% representa o resto da divisão. O enunciado pressupõe que n seja um inteiro entre 1000 e 9999.\n\n\n15 Mais séries\nO enunciado pede os 50 primeiros termos. Para \\(k\\) de 1 a 50, o termo é \\(\\frac{2(2k+1)}{X+(2k+1)}\\), correspondendo aos denominadores \\(X+3, X+5, X+7,\\ldots\\). O algoritmo acumula os termos em uma soma.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/\"Ler X\"/]\n    B --&gt; C[\"Definir soma = 0; k = 1\"]\n    C --&gt; D[\"termo = 2 * (2*k + 1) / (X + 2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F{\"k &lt; 50?\"}\n    F --&gt;|Sim| G[\"k = k + 1\"]\n    G --&gt; D\n    F --&gt;|Não| H[/\"Exibir soma\"/]\n    H --&gt; I([Fim])\n\n\n\n\n\n\nO valor de (X) deve ser tal que nenhum denominador (X+3, X+5, , X+101) seja zero."
+    "text": "1 Aceitar o assignment no GitHub Classroom\nNo início de todas as listas de exercícios você verá um botão verde como o ilustrado abaixo:\n\n  \n    Aceitar assignment no GitHub Classroom\n  \n\nClique nesse botão para aceitar a tarefa. Esse passo é feito para que um repositório específico seja criado no seu github e assim as tarefas podem ser salvas. Esse repositório funciona como uma pasta particular, que não ocupa espaço no seu computador e que apenas o professor responsável pela disciplina tem acesso.\nLembrem-se que para que tudo isso funcione você precisa ter feito o tutorial inicial de configuração que está disponível aqui.\n\n\n2 Salvar fluxogramas no github\nPara salvar os fluxogramas no drawio você primeiro precisa aceitar o tarefa, como mostrado acima. Após isso abra o site drawio. Comece seu fluxograma e para salvar clique em Arquivo e salvar como, como mostrado na figura abaixo.\n\n\n\n\n\nSalvando trabalhos do drawio no Github\n\n\n\n\nIsso abrirá uma janelinha e você deve escolher a opção Github - nome do seu repositório. O nome do seu repositório deve ser algo como “Classroom_UFMG_Fundamentos_Programacao-seuUserName”.\n\n\n\n\n\nSalvando trabalhos do drawio no Github\n\n\n\n\nNa primeira vez que salvar um trabalho, você precisará autorizar o draw.io a acessar seu repositório no GitHub. Para isso, clique em Aceitar ou Permitir. Você será redirecionado para o GitHub, onde deverá conceder a autorização solicitada.\nApós concluir essa etapa, sempre que quiser salvar um trabalho, basta selecionar seu repositório do GitHub como local de destino."
   },
   {
     "objectID": "aulas/lista_estruturas_program/resolucoes_estrutura_program.html",
@@ -679,11 +581,172 @@
     "text": "4.4 4.4. Séries numéricas com condição de parada\nO exercício original não especifica uma fórmula diferente para esta série. Podemos utilizar novamente a série de Leibniz, agora interrompendo o cálculo quando a diferença entre duas aproximações consecutivas ficar abaixo de uma tolerância.\n\nsoma &lt;- 0\nk &lt;- 0\nvalor_anterior &lt;- 0\ntolerancia &lt;- 0.0001\ndiferenca &lt;- Inf\n\nwhile (diferenca &gt; tolerancia) {\n\n  termo &lt;- 4 * (-1)^k / (2 * k + 1)\n  soma &lt;- soma + termo\n\n  valor_atual &lt;- soma\n\n  if (k &gt; 0) {\n    diferenca &lt;- abs(valor_atual - valor_anterior)\n  }\n\n  valor_anterior &lt;- valor_atual\n  k &lt;- k + 1\n}\n\nprint(valor_atual)\n\n[1] 3.141643\n\nprint(k)\n\n[1] 20001\n\n\nSe o enunciado original se referir a outra série, será necessário substituir a fórmula do termo pela expressão correspondente."
   },
   {
-    "objectID": "aulas/tutoriais/listas_no_github/index.html",
-    "href": "aulas/tutoriais/listas_no_github/index.html",
-    "title": "Salvando sua lista no seu repositório do Github",
+    "objectID": "aulas/lista0/resolucoes_fluxogramas_mermaid.html",
+    "href": "aulas/lista0/resolucoes_fluxogramas_mermaid.html",
+    "title": "Resolução dos exercícios com fluxogramas",
     "section": "",
-    "text": "1 Aceitar o assignment no GitHub Classroom\nNo início de todas as listas de exercícios você verá um botão verde como o ilustrado abaixo:\n\n  \n    Aceitar assignment no GitHub Classroom\n  \n\nClique nesse botão para aceitar a tarefa. Esse passo é feito para que um repositório específico seja criado no seu github e assim as tarefas podem ser salvas. Esse repositório funciona como uma pasta particular, que não ocupa espaço no seu computador e que apenas o professor responsável pela disciplina tem acesso.\nLembrem-se que para que tudo isso funcione você precisa ter feito o tutorial inicial de configuração que está disponível aqui.\n\n\n2 Salvar fluxogramas no github\nPara salvar os fluxogramas no drawio você primeiro precisa aceitar o tarefa, como mostrado acima. Após isso abra o site drawio. Comece seu fluxograma e para salvar clique em Arquivo e salvar como, como mostrado na figura abaixo.\n\n\n\n\n\nSalvando trabalhos do drawio no Github\n\n\n\n\nIsso abrirá uma janelinha e você deve escolher a opção Github - nome do seu repositório. O nome do seu repositório deve ser algo como “Classroom_UFMG_Fundamentos_Programacao-seuUserName”.\n\n\n\n\n\nSalvando trabalhos do drawio no Github\n\n\n\n\nNa primeira vez que salvar um trabalho, você precisará autorizar o draw.io a acessar seu repositório no GitHub. Para isso, clique em Aceitar ou Permitir. Você será redirecionado para o GitHub, onde deverá conceder a autorização solicitada.\nApós concluir essa etapa, sempre que quiser salvar um trabalho, basta selecionar seu repositório do GitHub como local de destino."
+    "text": "1 Temperatura da água\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt; 25?}\n    C -- Sim --&gt; D[/Exibir \"Temperatura elevada\"/]\n    C -- Não --&gt; E[/Exibir \"Temperatura dentro do limite\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n2 Contagem de indivíduos\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler número de peixes/]\n    B --&gt; C{peixes &gt;= 20?}\n    C -- Sim --&gt; D[/Exibir \"Meta atingida\"/]\n    C -- Não --&gt; E[/Exibir \"Meta não atingida\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n3 Verificação de uma faixa de valores\nA condição composta verifica se a temperatura está entre os dois limites, incluindo ambos.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura/]\n    B --&gt; C{temperatura &gt;= 18 AND temperatura &lt;= 30?}\n    C -- Sim --&gt; D[/Exibir \"Dentro da faixa\"/]\n    C -- Não --&gt; E[/Exibir \"Fora da faixa\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n4 Identificação de uma espécie por características\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler comprimento e massa/]\n    B --&gt; C{comprimento &gt; 10 AND massa &lt; 50?}\n    C -- Sim --&gt; D[/Exibir \"Atende aos critérios\"/]\n    C -- Não --&gt; E[/Exibir \"Não atende aos critérios\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n5 Alerta ambiental\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura e oxigênio dissolvido/]\n    B --&gt; C{temperatura &gt; 30 OR oxigênio &lt; 3?}\n    C -- Sim --&gt; D[/Exibir \"Alerta ambiental\"/]\n    C -- Não --&gt; E[/Exibir \"Condições sem alerta\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n6 Classificação de um ambiente\nOs parênteses indicam que primeiro se avalia a condição do oxigênio ou do pH; esse resultado é então combinado com a condição da temperatura.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura, oxigênio e pH/]\n    B --&gt; C{Temperatura &gt; 28?}\n    C -- Não --&gt; E[/Lagoa não prioritária/]\n    C -- Sim --&gt; D{Oxigênio &lt; 4?}\n    D -- Sim --&gt; F[/Lagoa prioritária/]\n    D -- Não --&gt; G{pH &lt; 5.5?}\n    G -- Sim --&gt; F\n    G -- Não --&gt; E\n    E --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n7 Triagem de amostras biológicas\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler concentração e pureza do DNA/]\n    B --&gt; C{Concentração &gt; 50?}\n    C -- Sim --&gt; D[/Encaminhar para análise adicional/]\n    C -- Não --&gt; E{Concentração &gt; 30?}\n    E -- Não --&gt; F[/Não encaminhar para análise adicional/]\n    E -- Sim --&gt; G{Pureza &gt;= 1.8?}\n    G -- Sim --&gt; D\n    G -- Não --&gt; F\n    D --&gt; H([Fim])\n    F --&gt; H\n\n\n\n\n\n\n\n\n8 Verificação de ausência de dados\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler temperatura_registrada/]\n    B --&gt; C{NOT temperatura_registrada?}\n    C -- Sim --&gt; D[/Exibir \"Registro incompleto\"/]\n    C -- Não --&gt; E[/Exibir \"Registro completo\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n9 Identificação de parcelas fora dos critérios\nA parcela é inadequada quando não atende simultaneamente aos dois critérios de adequação.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler área e número de espécies/]\n    B --&gt; C{Área &gt;= 100?}\n    C -- Não --&gt; D[/Exibir Parcela inadequada/]\n    C -- Sim --&gt; E{Espécies &gt;= 10?}\n    E -- Não --&gt; D\n    E -- Sim --&gt; F[/Exibir Parcela adequada/]\n    D --&gt; G([Fim])\n    F --&gt; G\n\n\n\n\n\n\n\n\n10 Classificação de registros\nNeste fluxograma, coordenadas_disponiveis e identificacao_confiavel são variáveis booleanas. A identificação não pode estar marcada como duvidosa, portanto usamos NOT identificacao_duvidosa.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler abundância, coordenadas_disponiveis e identificacao_duvidosa/]\n    B --&gt; C{abundância &gt; 0 AND coordenadas_disponiveis AND NOT identificacao_duvidosa?}\n    C -- Sim --&gt; D[/Exibir \"Válido\"/]\n    C -- Não --&gt; E[/Exibir \"Inválido\"/]\n    D --&gt; F([Fim])\n    E --&gt; F\n\n\n\n\n\n\n\n\n11 Números primos\nUm número primo é um inteiro maior que 1 que possui exatamente dois divisores positivos: 1 e ele mesmo. O algoritmo testa possíveis divisores de 2 até (n-1); se encontrar algum divisor exato, o número não é primo.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C{n &lt;= 1?}\n    C -- Sim --&gt; D[/Exibir \"Não é primo\"/]\n    C -- Não --&gt; E[ divisor = 2 ]\n    E --&gt; F{divisor &lt; n?}\n    F -- Não --&gt; G[/Exibir \"É primo\"/]\n    F --&gt;|Sim| H{\"n / divisor&lt;br/&gt; == um número inteiro?\"}\n    H -- Sim --&gt; I[/Exibir \"Não é primo\"/]\n    H -- Não --&gt; J[divisor = divisor + 1]\n    J --&gt; F\n    D --&gt; K([Fim])\n    G --&gt; K\n    I --&gt; K\n\n\n\n\n\n\n\n\n12 O tal do \\(\\pi\\)\nA série de Leibniz é calculada termo a termo. Depois de cada termo, comparamos a aproximação atual com a anterior. O algoritmo termina quando a diferença absoluta entre as duas aproximações consecutivas é menor ou igual a \\(5 \\times 10^{-12}\\).\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0 e k = 0\"]\n    B --&gt; C[\"Definir pi_anterior = 0\"]\n    C --&gt; D[\"termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"pi_atual = soma\"]\n    F --&gt; G{\"k &gt; 0?\"}\n    G -- Não --&gt; I[\"pi_anterior = pi_atual\"]\n    G -- Sim --&gt; H{\"abs(pi_atual - pi_anterior) &lt;= 0.000000000005?\"}\n    H -- Sim --&gt; J[/Exibir pi_atual/]\n    H -- Não --&gt; I\n    I --&gt; K[\"k = k + 1\"]\n    K --&gt; D\n    J --&gt; L([Fim])\n\n\n\n\n\n\n\n\n13 Séries numéricas\nObservação: o enunciado fornecido não apresenta uma nova série matemática para este exercício. Para deixar o fluxograma utilizável sem inventar uma fórmula diferente, o diagrama abaixo aplica o mesmo procedimento da série de Leibniz para (), usando a tolerância indicada neste exercício, (5 ^{-11}). Se a intenção era outra série, substitua a expressão do termo pela fórmula correspondente.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[\"Definir soma = 0; k = 0\"]\n    B --&gt; C[\"Definir valor_anterior = 0\"]\n    C --&gt; D[\"Calcular termo = 4 * (-1)^k / (2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F[\"valor_atual = soma\"]\n    F --&gt; G{\"k &gt; 0 AND abs(valor_atual - valor_anterior) &lt;= 0.00000000005?\"}\n    G --&gt;|Sim| H[/\"Exibir valor_atual\"/]\n    G --&gt;|Não| I[\"valor_anterior = valor_atual\"]\n    I --&gt; J[\"k = k + 1\"]\n    J --&gt; D\n    H --&gt; K([Fim])\n\n\n\n\n\n\n\n\n14 3025\nPara um inteiro de quatro algarismos, separam-se os dois primeiros algarismos dos dois últimos. A propriedade é satisfeita quando o quadrado da soma dessas duas partes é igual ao número original.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/Ler n/]\n    B --&gt; C[/parte_esquerda = n %/% 100; parte_direita = n %% 100/]\n    C --&gt; D[soma = parte_esquerda + parte_direita]\n    D --&gt; E{soma * soma == n?}\n    E -- Sim --&gt; F[/Exibir \"Possui a propriedade\"/]\n    E -- Não --&gt; G[/Exibir \"Não possui a propriedade\"/]\n    F --&gt; H([Fim])\n    G --&gt; H\n\n\n\n\n\n\nConsidere que %/% representa a divisão inteira e %% representa o resto da divisão. O enunciado pressupõe que n seja um inteiro entre 1000 e 9999.\n\n\n15 Mais séries\nO enunciado pede os 50 primeiros termos. Para \\(k\\) de 1 a 50, o termo é \\(\\frac{2(2k+1)}{X+(2k+1)}\\), correspondendo aos denominadores \\(X+3, X+5, X+7,\\ldots\\). O algoritmo acumula os termos em uma soma.\n\n\n\n\n\nflowchart TD\n    A([Início]) --&gt; B[/\"Ler X\"/]\n    B --&gt; C[\"Definir soma = 0; k = 1\"]\n    C --&gt; D[\"termo = 2 * (2*k + 1) / (X + 2*k + 1)\"]\n    D --&gt; E[\"soma = soma + termo\"]\n    E --&gt; F{\"k &lt; 50?\"}\n    F --&gt;|Sim| G[\"k = k + 1\"]\n    G --&gt; D\n    F --&gt;|Não| H[/\"Exibir soma\"/]\n    H --&gt; I([Fim])\n\n\n\n\n\n\nO valor de (X) deve ser tal que nenhum denominador (X+3, X+5, , X+101) seja zero."
+  },
+  {
+    "objectID": "aulas/lista1/index.html",
+    "href": "aulas/lista1/index.html",
+    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
+    "section": "",
+    "text": "Nesta lista você vai praticar fundamentos de programação que envolvem estruturas de dados básicas, com foco em vetores, índices e sequências.\n\n\nAo final desta atividade, você deverá ser capaz de:\n\ncriar e manipular vetores;\nacessar elementos de um vetor utilizando índices;\ngerar sequências;\ncompreender a lógica de algoritmos de ordenação;\nimplementar uma ordenação de vetor sem utilizar funções prontas de ordenação.\n\n\n\n\nA lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
+  },
+  {
+    "objectID": "aulas/lista1/index.html#objetivos",
+    "href": "aulas/lista1/index.html#objetivos",
+    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
+    "section": "",
+    "text": "Ao final desta atividade, você deverá ser capaz de:\n\ncriar e manipular vetores;\nacessar elementos de um vetor utilizando índices;\ngerar sequências;\ncompreender a lógica de algoritmos de ordenação;\nimplementar uma ordenação de vetor sem utilizar funções prontas de ordenação."
+  },
+  {
+    "objectID": "aulas/lista1/index.html#lista-de-exercícios",
+    "href": "aulas/lista1/index.html#lista-de-exercícios",
+    "title": "Lista de exercícios 1 - comparações, índices e trocas de elementos",
+    "section": "",
+    "text": "A lista de exercícios desta aula está apresentada abaixo.\nEssa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios."
+  },
+  {
+    "objectID": "links.html",
+    "href": "links.html",
+    "title": "Links para materiais",
+    "section": "",
+    "text": "Aqui vocês irão encontrar links para materiais abertos sobre ecologia filogenética e outros assuntos relacionados.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "links.html#livros-e-materiais-didáticos",
+    "href": "links.html#livros-e-materiais-didáticos",
+    "title": "Links para materiais",
+    "section": "Livros e materiais didáticos",
+    "text": "Livros e materiais didáticos\n\nPhylogenetic Biology por Cassey Dunn",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "links.html#ferramental",
+    "href": "links.html#ferramental",
+    "title": "Links para materiais",
+    "section": "Ferramental",
+    "text": "Ferramental\n\nCRAN Task View: Phylogenetics: compilado de pacotes em R voltados para filogenômica, ecologia filogenética, macroevolução e outros assuntos relacionados.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Links para materiais úteis"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Fundamentos de Programação para Ciências Biológicas",
+    "section": "",
+    "text": "Cronograma e aulas\n\n\n\nAula\nData\nTópico\nDescrição\nListas de exercícios\nSlides\nLeituras\n\n\n\n\nAula 1\n06/10\nApresentação, configurações dos computadores e introdução a programação\n\nApresentação da disciplina\nAjuste dos computadores e instalação de ferramentas\nIntrodução a algoritmos e lógica de programação\nPrática: quebrando um problema em diferentes partes e descrevendo soluções\n\n💻\n📽\n📚\n\n\nAula 2\n13/10\nResolução de problemas com algorítmos\n\nFluxogramas\nPseudocódigos\nControle de versão e repositórios\n\n💻\n📽\n📚\n\n\nAula 3\n20/10\nEstruturas fundamentais de programação\n\nObjetos e estruturas de armazenamento\n\nVetores e índices\nEstruturas sequenciais\nEstruturas de decisão (if, else)\nEstruturas de repetição (for, while)-\nExercícios de construção de algoritmos simples\n\n\n\n\n\n\n\nAula 4\n27/10\nFunções e modularização\n\nO que são funções e por que utilizá-las\nArgumentos e valores de retorno\nCriando funções para resolver problemas biológicos\nTransformando sequências de comandos em funções reutilizáveis\n\n\n\n\n\n\nAula 5\n03/11\nEstrutura de dados\n\nPrincipais estruturas de dados\nVariáveis compostas e indexação\nVetores e matrizes\n\n\nDiscussão sobre projeto final\n\n📽\n\n\n\nAula 6\n10/11\nApresentação de ideias de projeto\n\napresentação das ideias iniciais de projeto e resolução de exercícios em conjunto\n\n\n\n\n\n\nAula 7\n17/11\nFunções e modularização e apresentação inicial de solução do projeto\n\nFunções e modularização em projetos maiores\nAplicação dos conceitos ao projeto\n\n\n\n\n\n\nAula 8\n24/11\nApresentação dos projetos\n\nApresentações dos projetos individuais\n\n\n\n\n\n\nAula 9\n01/12\nEncerramento\n\nDiscussão dos projetos\nRevisão dos principais conceitos de programação\nReflexão sobre boas práticas e próximos passos\nAtividade final de integração\n\n\n\n\n\n\n\n\n\nLocal e horário\n\n\n\n\n\n\nInformações de Encontro Presencial\n\n\n\n\n Local:  ICB — Instituto de Ciências Biológicas, Sala M1 — UFMG, Campus Pampulha\n\n\n Horário:  Terças-feiras, às 09:00\n\n\n\n\nSobre as Aulas\nAs nossas aulas presenciais ocorrem semanalmente no local e horário indicados acima. Por favor, certifique-se de chegar com alguns minutos de antecedência.\n\n\n\n\nEm caso de dúvidas\nEnvie uma mensagem via moodle da disciplina ou um email para gabrielnakamura[at]icb[dot]ufmg[dot]br",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Cronograma do curso"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre o curso",
+    "section": "",
+    "text": "O conteúdo nesse sítio tem como objetivo servir como material de apoio para a disciplina Fundamentos de programação para Ciências Biológicas, oferecida como disciplina eletiva no Departamento de Genética, Ecologia e Evolução da Universidade Federal de Minas Gerais, ministrada por mim, Gabriel Nakamura.\nAqui você irá encontrar os materiais de apoio e exercícios que serão realizados durante a disciplina. Para uma visão geral dos temas, horários e conteúdos veja esta página.\nVeja página de preparação para a disciplina para saber o que você precisa fazer antes do início das aulas presenciais.",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "about.html#avaliação",
+    "href": "about.html#avaliação",
+    "title": "Sobre o curso",
+    "section": "Avaliação",
+    "text": "Avaliação\nA avaliação da disciplina será feita a partir de listas de exercícios (três listas) e uma avaliação final. As instruções detalhadas da avaliação final podem ser acessadas aqui",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "about.html#professores",
+    "href": "about.html#professores",
+    "title": "Sobre o curso",
+    "section": "Professores",
+    "text": "Professores\n\n\n\n\nGabriel Nakamura\n\n\n\nSou professor no Departamento de Genética, Ecologia e Evolução da UFMG e credenciado como membro permanente do programa de pós-graduação em Ecologia, Conservação e Manejo da Vida Silvestre. Tenho graduação em Ciências Biológicas (licenciatura plena, UFMS), mestrado em Ecologia e Conservação (UFMS) e doutorado em Ecologia (UFRGS). Minha pesquisa busca compreender como processos históricos (especiação, extinção, dispersão) e ecológicos geram e moldam a biodiversidade no tempo profundo. Atuo principalmente no desenvolvimento de ferramentas numéricas para quantificar padrões e processos macroecológicos e macroevolutivos. Tenho experiência em métodos quantitativos, simulações, macroecologia e reprodutibilidade computacional em pesquisa. Fui pesquisador em biogeografia computacional na Texas AM University. Sou editor associado dos periódicos Austral Ecology e Perspectives in Ecology and Conservation e pesquisador do INCT - Ecologia, Evolução e Conservação da Biodiversidade. Mais informações em minha página profissional",
+    "crumbs": [
+      "Informações sobre o curso",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "aulas/lista1/lista_1_ordenacao_indices_seq.html",
+    "href": "aulas/lista1/lista_1_ordenacao_indices_seq.html",
+    "title": "Lista de exercícios 1 - comparações, índices e correspondências",
+    "section": "",
+    "text": "Essa lista tem como objetivo praticar os conceitos vistos na Aula 3 sobre estruturas de programação. Utilize os seus conhecimentos sobre estrutura de armazenamento, estruturas de decisão, estruturas sequências e estruturas de repetição para resolver os próximos exercícios.\n\n\n\n\n\n\nImportante\n\n\n\n\nNunca é demais lembrar, não utilize nenhuma ferramenta de inteligência artificial para resolução destes exercícios.\n\n\n\n\nExercício 1: Ordenação de abundâncias\nVocê amostrou cinco espécies de uma comunidade e obteve as seguintes abundâncias:\n\nespecies &lt;- c(\"E1\", \"E2\", \"E3\", \"E4\", \"E5\")\nabundancia &lt;- c(23, 5, 17, 42, 11)\n\nTarefa: escreva um algoritmo que ordene as espécies da menor para a maior abundância.\n\n\n\n\n\n\nImportante\n\n\n\n\nRestrição: não use sort(), order() ou funções equivalentes.\n\n\n\n\n\nExercício 2: Encontrando o menor elemento\nConsidere:\n\ntemperatura &lt;- c(28.3, 24.1, 31.7, 22.8, 26.5, 29.2)\n\n\nEm vez de ordenar o vetor inteiro, escreva um algoritmo que encontre o menor valor e sua posição, sem usar min() ou which.min(). O resultado deve informar:\n\n\no menor valor;\na posição que esse valor ocupa no vetor\n\n\nModifique o algoritmo para encontrar o segundo menor valor\n\n\n\n\n\n\n\nDica\n\n\n\nPense em como você poderia utilizar índices e comparações para descobrir qual elemento deve ser considerado o menor elemento a cada etapa\n\n\n\n\nExercício 3: Organização de um vetor\nAgora transforme o exercício anterior em um algoritmo completo de ordenação.\nDado:\n\ncomprimento &lt;- c(12.4, 8.7, 15.2, 6.3, 10.1, 9.5)\n\nEscreva um algoritmo que:\n\nencontre o menor elemento;\ncoloque esse elemento na primeira posição;\nprocure o menor elemento entre os restantes;\ncoloque-o na segunda posição;\ncontinue até ordenar todo o vetor.\n\n\n\n\n\n\n\nImportante\n\n\n\n\nRestrição: não use sort(), order() ou funções equivalentes.\n\n\n\n\n\n\n\n\n\nDica\n\n\n\nesse procedimento é conhecido como ordenação por seleção (selection sort). Tente primeiro resolver o problema utilizando apenas comparações, índices e trocas de elementos.\n\n\n\n\nExercício 4: Ordenação com correspondencias\nDado um conjunto de espécies e seus pesos:\n\nespecie &lt;- c(\"Onca\", \"Anta\", \"Capivara\", \"Tamandua\", \"Lobo-guara\")\n\npeso &lt;- c(75, 180, 45, 5, 25)\n\nOrdene os dados pela massa corporal, sem perder a correspondência entre espécie e peso. Por exemplo, se você trocar a posição de dois valores de peso, deverá realizar as trocas correspondentes em especie.\nAo final, seu algoritmo deve produzir algo equivalente a\n\nTamandua     5\nLobo-guara  25\nCapivara    45\nOnca        75\nAnta        180"
+  },
+  {
+    "objectID": "aulas/lista1/resolucao_lista-1.html",
+    "href": "aulas/lista1/resolucao_lista-1.html",
+    "title": "Resolução lista 1",
+    "section": "",
+    "text": "for (i in 1:(length(abundancia) - 1)) {\n  \n  menor &lt;- i\n  \n  for (j in (i + 1):length(abundancia)) {\n    \n    if (abundancia[j] &lt; abundancia[menor]) {\n      menor &lt;- j\n    }\n  }\n  \n  # Troca as abundâncias\n  temp &lt;- abundancia[i]\n  abundancia[i] &lt;- abundancia[menor]\n  abundancia[menor] &lt;- temp\n  \n  # Troca as espécies\n  temp &lt;- especies[i]\n  especies[i] &lt;- especies[menor]\n  especies[menor] &lt;- temp\n}\n\nespecies\nabundancia"
+  },
+  {
+    "objectID": "aulas/lista1/resolucao_lista-1.html#menor-valor",
+    "href": "aulas/lista1/resolucao_lista-1.html#menor-valor",
+    "title": "Resolução lista 1",
+    "section": "Menor valor",
+    "text": "Menor valor\n\ntemperatura &lt;- c(28.3, 24.1, 31.7, 22.8, 26.5, 29.2)\nmenor &lt;- temperatura[1]\nposicao &lt;- 1\n\nfor (i in 2:length(temperatura)) {\n  \n  if (temperatura[i] &lt; menor) {\n    menor &lt;- temperatura[i]\n    posicao &lt;- i\n  }\n}\n\nmenor\nposicao"
+  },
+  {
+    "objectID": "aulas/lista1/resolucao_lista-1.html#segundo-menor-valor",
+    "href": "aulas/lista1/resolucao_lista-1.html#segundo-menor-valor",
+    "title": "Resolução lista 1",
+    "section": "Segundo menor valor",
+    "text": "Segundo menor valor\n\nmenor &lt;- temperatura[1]\nposicao_menor &lt;- 1\n\nfor (i in 2:length(temperatura)) {\n  \n  if (temperatura[i] &lt; menor) {\n    menor &lt;- temperatura[i]\n    posicao_menor &lt;- i\n  }\n}\n\nsegundo_menor &lt;- Inf\nposicao_segundo &lt;- NA\n\nfor (i in 1:length(temperatura)) {\n  \n  if (i != posicao_menor && temperatura[i] &lt; segundo_menor) {\n    segundo_menor &lt;- temperatura[i]\n    posicao_segundo &lt;- i\n  }\n}\n\nsegundo_menor\nposicao_segundo"
+  },
+  {
+    "objectID": "aulas/lista0/index.html",
+    "href": "aulas/lista0/index.html",
+    "title": "Lista de exercícios — Operadores relacionais e lógicos em fluxogramas",
+    "section": "",
+    "text": "Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e abrir um repositório no github para salvar as suas resoluções para os problemas desta lista.\n\n  \n    Aceitar assignment no GitHub Classroom\n  \n\n\n\n\n\n\n\n⚠️ Importante:\n\n\n\nVocê precisa estar conectado à sua conta do GitHub para aceitar a atividade. Após o aceite, o GitHub Classroom criará seu repositório individual.\n\n\nResolva os exercícios utilizando fluxogramas e os símbolos convencionais:\n\nElipse: início e fim do algoritmo.\nParalelogramo: entrada e saída de dados.\nRetângulo: processamento ou atribuição de valores.\nLosango: decisão ou condição lógica.\nSetas: direção do fluxo de execução.\n\nLembre-se que nos losangos é necessário escrever as condições utilizando operadores relacionais e lógicos, conforme necessário.\nOs operadores relacionais permitem comparar valores, produzindo um resultado verdadeiro ou falso. Os principais são:\n\n\n\nOperador\nSignificado\nExemplo\n\n\n\n\n&gt;\nMaior que\nidade &gt; 5\n\n\n&lt;\nMenor que\ntemperatura &lt; 30\n\n\n&gt;=\nMaior ou igual a\nabundancia &gt;= 10\n\n\n&lt;=\nMenor ou igual a\nidade &lt;= 20\n\n\n==\nIgual a\nespecie == 1\n\n\n!=\nDiferente de\nregiao != 2\n\n\n\nOs operadores lógicos permitem combinar ou inverter condições, possibilitando representar decisões mais complexas nos fluxogramas.\n\n\n\n\n\n\n\n\nOperador\nSignificado\nExemplo\n\n\n\n\nE (AND)\nAs duas condições devem ser verdadeiras\nidade &gt; 5 & idade &lt; 10\n\n\nOU (OR)\nPelo menos uma condição deve ser verdadeira\ntemperatura &lt; 10 | temperatura &gt; 35\n\n\n\nPor exemplo, para verificar se uma espécie apresenta abundância entre 10 e 50 indivíduos, a condição no losango pode ser escrita como:\nabundancia &gt;= 10 & abundancia &lt;= 50\nNesse caso, a resposta será Sim somente quando as duas condições forem verdadeiras. Já o operador OU permite que a decisão seja verdadeira quando pelo menos uma das condições for satisfeita.\nConsidere que os dados fornecidos são válidos e que todas as variáveis possuem os valores e tipos indicados em cada exercício.\n\n\n\n\n\n\nNota\n\n\n\nVeja esse tutorial para aprender como salvar as tarefas no seu repositório do Github\n\n\n\n\n\n\n\n\n💡 Dica\n\n\n\nNão é necessário utilizar uma linguagem de programação. O foco está na construção dos algoritmos e na representação das decisões por meio de fluxogramas.\n\n\n\n\n\n\n\n\n💡 Dica\n\n\n\nVocê pode criar os fluxogramas utilizando o site draw.io e salvar os arquivos diretamente no seu repositório do GitHub. Outra opção é utilizar o Mermaid diretamente em um script Quarto (.qmd) e salvar o código no seu repositório. Nesse início prefira o drawio.\n\n\n\n1 Temperatura da água\nUm pesquisador mede a temperatura de um riacho. O algoritmo deve ler a temperatura da água e informar se ela está acima de 25 °C.\nTarefa: construa um fluxograma que leia a temperatura e exiba a mensagem \"Temperatura elevada\" quando a temperatura for maior que 25 °C. Caso contrário, exiba \"Temperatura dentro do limite\".\nUtilize o operador relacional &gt;.\n\n\n2 Contagem de indivíduos\nDurante uma amostragem, uma equipe registra o número de peixes capturados em um trecho de riacho.\nTarefa: construa um fluxograma que leia o número de peixes e informe \"Meta atingida\" se foram capturados pelo menos 20 indivíduos. Caso contrário, informe \"Meta não atingida\".\nUtilize o operador &gt;=.\n\n\n3 Verificação de uma faixa de valores\nUma pesquisadora considera que uma temperatura está dentro da faixa de interesse quando se encontra entre 18 °C e 30 °C, incluindo os dois limites.\nTarefa: construa um fluxograma que leia a temperatura e informe se ela está dentro ou fora da faixa de interesse.\nUtilize os operadores &gt;= e &lt;=. Você pode resolver este exercício usando duas decisões separadas ou uma condição composta.\n\n\n4 Identificação de uma espécie por características\nPara simplificar um exercício de identificação biológica, considere uma espécie hipotética que apresenta simultaneamente:\n\ncomprimento corporal maior que 10 cm;\nmassa corporal menor que 50 g.\n\nTarefa: construa um fluxograma que leia o comprimento e a massa de um indivíduo e informe se ele atende aos dois critérios.\nUtilize &gt; e &lt;, combinados pelo operador E.\n\n\n5 Alerta ambiental\nUma estação de monitoramento deve emitir um alerta quando a temperatura da água for superior a 30 °C ou quando o oxigênio dissolvido for inferior a 3 mg/L.\nTarefa: construa um fluxograma que leia as duas variáveis e emita \"Alerta ambiental\" quando pelo menos uma das condições for verdadeira. Caso contrário, exiba \"Condições sem alerta\".\nUtilize o operador lógico OU.\n\n\n6 Classificação de um ambiente\nUma lagoa será classificada como prioritária para monitoramento quando apresentar temperatura superior a 28 °C e, simultaneamente, pelo menos uma das condições seguintes:\n\noxigênio dissolvido inferior a 4 mg/L;\npH inferior a 5,5.\n\nTarefa: construa um fluxograma que leia as três variáveis e informe se a lagoa é prioritária.\nA condição deve combinar os operadores E e OU. Utilize parênteses para deixar explícita a ordem lógica:\n(temperatura &gt; 28) E ((oxigênio &lt; 4) OU (pH &lt; 5,5))\n\n\n7 Triagem de amostras biológicas\nUma amostra será encaminhada para análise adicional se atender a pelo menos uma das seguintes condições:\n\nconcentração de DNA superior a 50 unidades;\nconcentração de DNA superior a 30 unidades e pureza igual ou superior a 1,8.\n\nTarefa: construa um fluxograma que leia a concentração e a pureza do DNA e determine se a amostra deve ser encaminhada para análise adicional.\nA condição lógica é:\n(concentração &gt; 50) OU ((concentração &gt; 30) E (pureza &gt;= 1,8))\n\n\n8 Verificação de ausência de dados\nUma amostra é considerada incompleta quando não possui registro de temperatura. Neste exercício, a variável temperatura_registrada pode assumir apenas os valores verdadeiro ou falso.\nTarefa: construa um fluxograma que leia essa variável e informe \"Registro incompleto\" quando não houver registro de temperatura. Caso contrário, informe \"Registro completo\".\nUtilize o operador NÃO.\n\n\n9 Identificação de parcelas fora dos critérios\nUma parcela será considerada inadequada para uma análise específica quando não atender simultaneamente aos seguintes critérios:\n\nárea amostrada igual ou superior a 100 m²;\nnúmero de espécies igual ou superior a 10.\n\nTarefa: construa um fluxograma que leia a área e o número de espécies e informe se a parcela é inadequada.\nUtilize o operador NÃO para negar a condição de adequação.\nConsidere a condição:\nNÃO ((área &gt;= 100) E (espécies &gt;= 10))\n\n\n10 Classificação de registros\nUma base de dados de biodiversidade contém informações sobre abundância, coordenadas e identificação taxonômica. Um registro será considerado válido quando:\n\na abundância for maior que zero;\nas coordenadas estiverem disponíveis;\na identificação taxonômica não estiver marcada como duvidosa.\n\nConsidere que a disponibilidade das coordenadas e a confiabilidade da identificação são variáveis booleanas.\nTarefa: construa um fluxograma que leia as três informações e classifique o registro como \"Válido\" ou \"Inválido\".\nUtilize operadores relacionais e lógicos, incluindo E e NÃO.\n\n\n11 Números primos\nElabore um fluxograma que leia um valor n inteiro e verifique se este é ou não é um número primo\n\n\n\n\n\n\nDica\n\n\n\nUm número primo é um número inteiro divisível somente por um e por ele mesmo\n\n\n\n\n12 O tal do \\(\\pi\\)\nO número \\(\\pi\\) pode ser calculado por meio da série infinita:\n\\[\n\\pi = 4 \\left(\n1 - \\frac{1}{3} + \\frac{1}{5}\n- \\frac{1}{7} + \\frac{1}{9} - \\cdots\n\\right)\n\\]\nElabore um fluxograma que calcule e exiba o valor do número \\(\\pi\\) utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.000000000005\n\n\n\n\n\n\n💡 Dica\n\n\n\nA série infinita apresentada anteriormente pode ser representada, de maneira mais geral, a partir de:\n\\[\n4\\frac{(-1)^k}{2k+1}\n\\] Portanto, o \\(k\\) passa a ser o índice que, quando substituído, gera a série apresentada\n\n\n\n\n13 Séries numéricas\nElabore um fluxograma que calcule e exiba o valor do número n utilizando a série anterior, até que o valor absoluto da diferença entre o número calculado em uma iteração e o da anterior seja menor ou igual a 0.00000000005.\n\n\n14 3025\nO número 3025 possui uma característica interessante: \\(30 + 25 = 55\\) e \\(55^2\\) = 3025. Elabore um fluxograma que verifique se um número inteiro de quatro algarismos (digitado) tem essa propriedade ou não.\n\n\n\n\n\n\n💡 Dica\n\n\n\nUm número de quatro dígitos dividido por 100 resulta numa parte inteira correspondente aos dois primeiros dígitos. Por outro lado, a sobra da divisão por 100 corresponde aos dois dígitos da direita. - A parte inteira de uma divisão entre dois números pode ser obtida com %/% - O resto de uma divisão entre dois números pode ser obtido com %%\n\n\n\n\n15 Mais séries\nO Elabore um fluxograma que represente o algoritmo do cálculo dos 50 primeiros termos da série apresentada a seguir, sendo X um valor digitado:\n\\[\n\\frac{2 \\times 3}{X+3}\n+ \\frac{2 \\times 5}{X+5}\n+ \\frac{2 \\times 7}{X+7}\n+ \\frac{2 \\times 9}{X+9}\n\\]"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/index.html",
+    "href": "aulas/lista_estruturas_program/index.html",
+    "title": "Lista de exercícios — estruturas de programação",
+    "section": "",
+    "text": "Antes de começar, lembre-se de clicar no botão abaixo para aceitar a tarefa e abrir um repositório no github para salvar as suas resoluções para os problemas desta lista.\nO objetivo desta atividade é praticar a implementação de algoritmos em R, utilizando estruturas sequenciais e estruturas de repetição.\nA partir da lista anterior de exercícios resolvidos com fluxogramas, você deverá selecionar e resolver pelo menos seis exercícios, distribuídos entre as duas categorias:\nAs soluções deverão ser implementadas em R e acompanhadas de uma breve explicação da lógica utilizada."
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/index.html#parte-i-estruturas-sequenciais",
+    "href": "aulas/lista_estruturas_program/index.html#parte-i-estruturas-sequenciais",
+    "title": "Lista de exercícios — estruturas de programação",
+    "section": "3.1 Parte I — Estruturas sequenciais",
+    "text": "3.1 Parte I — Estruturas sequenciais\n\n3.1.1 Exercício 1\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do primeiro exercício\n\nResultado e interpretação:\n\n\n3.1.2 Exercício 2\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do segundo exercício\n\nResultado e interpretação:\n\n\n3.1.3 Exercício 3\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do terceiro exercício\n\nResultado e interpretação:"
+  },
+  {
+    "objectID": "aulas/lista_estruturas_program/index.html#parte-ii-estruturas-de-repetição",
+    "href": "aulas/lista_estruturas_program/index.html#parte-ii-estruturas-de-repetição",
+    "title": "Lista de exercícios — estruturas de programação",
+    "section": "3.2 Parte II — Estruturas de repetição",
+    "text": "3.2 Parte II — Estruturas de repetição\n\n3.2.1 Exercício 4\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do quarto exercício\n\nResultado e interpretação:\n\n\n3.2.2 Exercício 5\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do quinto exercício\n\nResultado e interpretação:\n\n\n3.2.3 Exercício 6\nNome do exercício:\nLógica utilizada:\n\n# Escreva aqui a solução do sexto exercício\n\nResultado e interpretação:"
+  },
+  {
+    "objectID": "aulas/tutoriais/proj_final_informacoes/index.html",
+    "href": "aulas/tutoriais/proj_final_informacoes/index.html",
+    "title": "Instruções para projeto final",
+    "section": "",
+    "text": "Aqui você encontrará informações para desenvolvimento do seu projeto final. Lembrando que, para o desenvolvimento você deve aplicar os conhecimentos e técnicas vistas nessa disciplina. Já conversamos bastante em aulas, mas nunca é demais lembrar: tente não utilizar nenhuma ferramenta de inteligência artificial\n\n1 Pergunta\nPara iniciar o seu projeto você deve pensar em uma questão que julga importante para ser respondida. Essa questão pode ser de qualquer natureza, não necessáriamente precisa ter a ver com o projeto de pesquisa que você desenvolve, ou ser relacionado com biologia/ecologia/genética. A pergunta tem que ser clara e o procedimento para implementação da solução precisa ser possível de ser implementada através de um algoritmo.\nLembre-se sempre, mais importante que a resposta é você ter a pergunta clara\n\n\n\n\n\nQual era a pergunta?\n\n\n\n\n\n\n2 Fluxograma\nAntes de começar a implementar o código do seu projeto primeiro monte o fluxograma ou pseudocódigo. Lembre-se sempre de quebrar seu problema em problemas menores para que ele possa ser resolvido\n\n\n3 Implementação do código\nFinalmente, após a montagem do seu pseudocódigo ou fluxograma, implemente o código na linguagem de sua preferência. Durante as aulas aprendemos principalmente R, mas caso se sinta a vontade para implementar em outra linguagem também é liberado."
   },
   {
     "objectID": "aulas/aula1_algoritmos_logica/slides.html#arvores-filogenéticas-o-que-são",
@@ -1162,6 +1225,105 @@
     "crumbs": [
       "Aulas",
       "Aula 2 - Estruturas de programação"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Em programação, funções e procedimentos são estruturas utilizadas para organizar o código em blocos de instruções que podem ser reutilizados ao longo de um programa. A principal vantagem dessas estruturas é evitar a repetição de código, facilitando sua organização, manutenção e compreensão.\nImagine que precisamos calcular a média de abundância de espécies em diferentes comunidades. Em vez de escrever repetidamente as instruções necessárias para realizar esse cálculo, podemos criar uma função que execute essa tarefa sempre que for chamada.\nFunções são blocos de código que recebem informações (argumentos), executam operações e retornam um resultado.\nProcedimentos são blocos de código destinados principalmente à execução de uma sequência de instruções, sem necessariamente retornar um resultado para ser utilizado posteriormente.\n\n\n\n\n\n\nNota\n\n\n\n\nImportante: Em R, não existe uma distinção sintática formal entre funções e procedimentos. Ambos são implementados por meio de funções (function()). A diferença está principalmente na finalidade: produzir um resultado ou executar uma ação.\n\n\n\n\n\n\nEm R, utilizamos a palavra-chave function() para definir uma função.\nA estrutura geral é:\n\nnome_da_funcao &lt;- function(argumento1, argumento2) {\n  \n  # Instruções executadas pela função\n  \n  resultado &lt;- argumento1 + argumento2\n  \n  return(resultado)\n}\n\nUma função possui três componentes principais:\n\nNome: identifica a função e permite que ela seja chamada posteriormente.\nArgumentos: informações fornecidas à função para que ela execute suas operações.\nCorpo: conjunto de instruções que serão executadas quando a função for chamada.\n\nO comando return() permite definir explicitamente qual resultado será devolvido pela função.\n\n\n\ncalcular_media &lt;- function(x) {\n  \n  media &lt;- sum(x) / length(x)\n  \n  return(media)\n}\n\nNesse exemplo:\n\ncalcular_media é o nome da função.\nx é o argumento, que representa um vetor numérico.\nsum(x) calcula a soma dos elementos.\nlength(x) determina o número de elementos.\nreturn(media) devolve o resultado do cálculo.\n\nPara utilizar a função, precisamos chamá-la e fornecer um argumento:\n\nabundancia &lt;- c(12, 18, 25, 10, 15)\n\ncalcular_media(abundancia)\n\n[1] 16\n\n\n\n\n\n\nUma função pode receber mais de um argumento, permitindo realizar operações que dependem de diferentes informações.\n\n\nImagine que queremos calcular a densidade de indivíduos de uma espécie em determinada área.\nA densidade pode ser calculada pela divisão do número de indivíduos pela área amostrada:\n[ D = ]\nPodemos implementar esse cálculo em uma função:\n\ncalcular_densidade &lt;- function(individuos, area) {\n  \n  densidade &lt;- individuos / area\n  \n  return(densidade)\n}\n\nAgora podemos utilizar a função:\n\ncalcular_densidade(\n  individuos = 150,\n  area = 30\n)\n\n[1] 5\n\n\nNesse caso, a densidade é de 5 indivíduos por unidade de área.\n\n\n\n\nEm R, podemos definir valores padrão (default values) para os argumentos de uma função.\nIsso significa que, caso o usuário não forneça determinado argumento, a função utilizará automaticamente o valor previamente definido.\n\n\n\ncalcular_riqueza &lt;- function(abundancia, limite = 0) {\n  \n  riqueza &lt;- sum(abundancia &gt; limite)\n  \n  return(riqueza)\n}\n\nConsidere a seguinte comunidade:\n\nabundancia &lt;- c(10, 0, 5, 12, 0, 8)\n\nPodemos calcular a riqueza utilizando o limite padrão:\n\ncalcular_riqueza(abundancia)\n\n[1] 4\n\n\nTambém podemos modificar o argumento limite:\n\ncalcular_riqueza(abundancia, limite = 5)\n\n[1] 3\n\n\nNesse segundo caso, são contabilizadas apenas as espécies com abundância superior a 5 indivíduos.\n\n\n\n\nComo mencionado anteriormente, em R os procedimentos também são implementados utilizando function().\nEntretanto, enquanto algumas funções são criadas para produzir resultados numéricos ou objetos que serão utilizados em outras operações, procedimentos podem ser utilizados para executar ações, como apresentar informações na tela, salvar arquivos ou gerar gráficos.\n\n\n\nresumir_comunidade &lt;- function(abundancia) {\n  \n  cat(\"Número de espécies:\", length(abundancia), \"\\n\")\n  \n  cat(\"Abundância total:\", sum(abundancia), \"\\n\")\n  \n  cat(\"Abundância média:\", mean(abundancia), \"\\n\")\n}\n\nPodemos executar o procedimento da seguinte maneira:\n\nabundancia &lt;- c(12, 18, 25, 10, 15)\n\nresumir_comunidade(abundancia)\n\nNúmero de espécies: 5 \nAbundância total: 80 \nAbundância média: 16 \n\n\nObserve que utilizamos cat() para apresentar informações na tela. Não precisamos utilizar return() explicitamente, pois o objetivo principal desse procedimento é executar uma ação.\n\n\n\n\nEm R, toda função retorna um objeto, mesmo quando não utilizamos explicitamente o comando return(). Por padrão, o resultado da última expressão avaliada dentro da função é retornado.\nPor exemplo:\n\ndobrar_valor &lt;- function(x) {\n  \n  resultado &lt;- x * 2\n  \n  resultado\n}\n\nEssa função produz o mesmo resultado que:\n\ndobrar_valor &lt;- function(x) {\n  \n  resultado &lt;- x * 2\n  \n  return(resultado)\n}\n\nPortanto, o uso de return() é opcional, mas pode tornar o código mais explícito e facilitar a leitura.\n\n\n\nUma das principais vantagens de criar funções é a possibilidade de reutilizar operações e combinar diferentes funções para resolver problemas mais complexos.\n\n\nA abundância relativa representa a proporção de indivíduos de cada espécie em relação à abundância total da comunidade.\n[ AR_i = ]\nPodemos criar uma função para realizar esse cálculo:\n\ncalcular_abundancia_relativa &lt;- function(abundancia) {\n  \n  total &lt;- sum(abundancia)\n  \n  relativa &lt;- abundancia / total\n  \n  return(relativa)\n}\n\nAgora podemos utilizar a função:\n\nabundancia &lt;- c(12, 18, 25, 10, 15)\n\nabundancia_relativa &lt;- calcular_abundancia_relativa(abundancia)\n\nabundancia_relativa\n\n[1] 0.1500 0.2250 0.3125 0.1250 0.1875\n\n\nPodemos também utilizar o resultado em outra operação:\n\nsum(abundancia_relativa)\n\n[1] 1\n\n\nIsso demonstra como os resultados produzidos por uma função podem ser armazenados em objetos e utilizados como argumentos em outras operações.\n\n\n\n\nA utilização de funções é uma prática fundamental para desenvolver programas organizados e eficientes.\nEntre suas principais vantagens estão:\n\nReutilização: permite executar o mesmo conjunto de instruções várias vezes, sem precisar reescrever o código.\nOrganização: divide programas complexos em blocos menores e mais fáceis de compreender.\nManutenção: facilita a identificação e correção de erros.\nModularidade: permite construir programas a partir da combinação de diferentes funções.\nReprodutibilidade: facilita a aplicação consistente dos mesmos procedimentos em diferentes conjuntos de dados.\n\nEm síntese: funções e procedimentos permitem organizar programas em unidades menores e reutilizáveis. Ao aprender a criar suas próprias funções, deixamos de apenas executar comandos isolados e passamos a desenvolver soluções computacionais estruturadas para resolver problemas.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#o-que-são-funções-e-procedimentos",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#o-que-são-funções-e-procedimentos",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Em programação, funções e procedimentos são estruturas utilizadas para organizar o código em blocos de instruções que podem ser reutilizados ao longo de um programa. A principal vantagem dessas estruturas é evitar a repetição de código, facilitando sua organização, manutenção e compreensão.\nImagine que precisamos calcular a média de abundância de espécies em diferentes comunidades. Em vez de escrever repetidamente as instruções necessárias para realizar esse cálculo, podemos criar uma função que execute essa tarefa sempre que for chamada.\nFunções são blocos de código que recebem informações (argumentos), executam operações e retornam um resultado.\nProcedimentos são blocos de código destinados principalmente à execução de uma sequência de instruções, sem necessariamente retornar um resultado para ser utilizado posteriormente.\n\n\n\n\n\n\nNota\n\n\n\n\nImportante: Em R, não existe uma distinção sintática formal entre funções e procedimentos. Ambos são implementados por meio de funções (function()). A diferença está principalmente na finalidade: produzir um resultado ou executar uma ação.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#estrutura-de-uma-função-em-r",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#estrutura-de-uma-função-em-r",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Em R, utilizamos a palavra-chave function() para definir uma função.\nA estrutura geral é:\n\nnome_da_funcao &lt;- function(argumento1, argumento2) {\n  \n  # Instruções executadas pela função\n  \n  resultado &lt;- argumento1 + argumento2\n  \n  return(resultado)\n}\n\nUma função possui três componentes principais:\n\nNome: identifica a função e permite que ela seja chamada posteriormente.\nArgumentos: informações fornecidas à função para que ela execute suas operações.\nCorpo: conjunto de instruções que serão executadas quando a função for chamada.\n\nO comando return() permite definir explicitamente qual resultado será devolvido pela função.\n\n\n\ncalcular_media &lt;- function(x) {\n  \n  media &lt;- sum(x) / length(x)\n  \n  return(media)\n}\n\nNesse exemplo:\n\ncalcular_media é o nome da função.\nx é o argumento, que representa um vetor numérico.\nsum(x) calcula a soma dos elementos.\nlength(x) determina o número de elementos.\nreturn(media) devolve o resultado do cálculo.\n\nPara utilizar a função, precisamos chamá-la e fornecer um argumento:\n\nabundancia &lt;- c(12, 18, 25, 10, 15)\n\ncalcular_media(abundancia)\n\n[1] 16",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#funções-com-múltiplos-argumentos",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#funções-com-múltiplos-argumentos",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Uma função pode receber mais de um argumento, permitindo realizar operações que dependem de diferentes informações.\n\n\nImagine que queremos calcular a densidade de indivíduos de uma espécie em determinada área.\nA densidade pode ser calculada pela divisão do número de indivíduos pela área amostrada:\n[ D = ]\nPodemos implementar esse cálculo em uma função:\n\ncalcular_densidade &lt;- function(individuos, area) {\n  \n  densidade &lt;- individuos / area\n  \n  return(densidade)\n}\n\nAgora podemos utilizar a função:\n\ncalcular_densidade(\n  individuos = 150,\n  area = 30\n)\n\n[1] 5\n\n\nNesse caso, a densidade é de 5 indivíduos por unidade de área.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#argumentos-com-valores-padrão",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#argumentos-com-valores-padrão",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Em R, podemos definir valores padrão (default values) para os argumentos de uma função.\nIsso significa que, caso o usuário não forneça determinado argumento, a função utilizará automaticamente o valor previamente definido.\n\n\n\ncalcular_riqueza &lt;- function(abundancia, limite = 0) {\n  \n  riqueza &lt;- sum(abundancia &gt; limite)\n  \n  return(riqueza)\n}\n\nConsidere a seguinte comunidade:\n\nabundancia &lt;- c(10, 0, 5, 12, 0, 8)\n\nPodemos calcular a riqueza utilizando o limite padrão:\n\ncalcular_riqueza(abundancia)\n\n[1] 4\n\n\nTambém podemos modificar o argumento limite:\n\ncalcular_riqueza(abundancia, limite = 5)\n\n[1] 3\n\n\nNesse segundo caso, são contabilizadas apenas as espécies com abundância superior a 5 indivíduos.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#procedimentos-funções-que-executam-ações",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#procedimentos-funções-que-executam-ações",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Como mencionado anteriormente, em R os procedimentos também são implementados utilizando function().\nEntretanto, enquanto algumas funções são criadas para produzir resultados numéricos ou objetos que serão utilizados em outras operações, procedimentos podem ser utilizados para executar ações, como apresentar informações na tela, salvar arquivos ou gerar gráficos.\n\n\n\nresumir_comunidade &lt;- function(abundancia) {\n  \n  cat(\"Número de espécies:\", length(abundancia), \"\\n\")\n  \n  cat(\"Abundância total:\", sum(abundancia), \"\\n\")\n  \n  cat(\"Abundância média:\", mean(abundancia), \"\\n\")\n}\n\nPodemos executar o procedimento da seguinte maneira:\n\nabundancia &lt;- c(12, 18, 25, 10, 15)\n\nresumir_comunidade(abundancia)\n\nNúmero de espécies: 5 \nAbundância total: 80 \nAbundância média: 16 \n\n\nObserve que utilizamos cat() para apresentar informações na tela. Não precisamos utilizar return() explicitamente, pois o objetivo principal desse procedimento é executar uma ação.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#o-retorno-de-uma-função-em-r",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#o-retorno-de-uma-função-em-r",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Em R, toda função retorna um objeto, mesmo quando não utilizamos explicitamente o comando return(). Por padrão, o resultado da última expressão avaliada dentro da função é retornado.\nPor exemplo:\n\ndobrar_valor &lt;- function(x) {\n  \n  resultado &lt;- x * 2\n  \n  resultado\n}\n\nEssa função produz o mesmo resultado que:\n\ndobrar_valor &lt;- function(x) {\n  \n  resultado &lt;- x * 2\n  \n  return(resultado)\n}\n\nPortanto, o uso de return() é opcional, mas pode tornar o código mais explícito e facilitar a leitura.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#reutilização-e-combinação-de-funções",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#reutilização-e-combinação-de-funções",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "Uma das principais vantagens de criar funções é a possibilidade de reutilizar operações e combinar diferentes funções para resolver problemas mais complexos.\n\n\nA abundância relativa representa a proporção de indivíduos de cada espécie em relação à abundância total da comunidade.\n[ AR_i = ]\nPodemos criar uma função para realizar esse cálculo:\n\ncalcular_abundancia_relativa &lt;- function(abundancia) {\n  \n  total &lt;- sum(abundancia)\n  \n  relativa &lt;- abundancia / total\n  \n  return(relativa)\n}\n\nAgora podemos utilizar a função:\n\nabundancia &lt;- c(12, 18, 25, 10, 15)\n\nabundancia_relativa &lt;- calcular_abundancia_relativa(abundancia)\n\nabundancia_relativa\n\n[1] 0.1500 0.2250 0.3125 0.1250 0.1875\n\n\nPodemos também utilizar o resultado em outra operação:\n\nsum(abundancia_relativa)\n\n[1] 1\n\n\nIsso demonstra como os resultados produzidos por uma função podem ser armazenados em objetos e utilizados como argumentos em outras operações.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
+    ]
+  },
+  {
+    "objectID": "aulas/aula4_procedimentos_funcoes/index.html#por-que-utilizar-funções",
+    "href": "aulas/aula4_procedimentos_funcoes/index.html#por-que-utilizar-funções",
+    "title": "Funções e procedimentos",
+    "section": "",
+    "text": "A utilização de funções é uma prática fundamental para desenvolver programas organizados e eficientes.\nEntre suas principais vantagens estão:\n\nReutilização: permite executar o mesmo conjunto de instruções várias vezes, sem precisar reescrever o código.\nOrganização: divide programas complexos em blocos menores e mais fáceis de compreender.\nManutenção: facilita a identificação e correção de erros.\nModularidade: permite construir programas a partir da combinação de diferentes funções.\nReprodutibilidade: facilita a aplicação consistente dos mesmos procedimentos em diferentes conjuntos de dados.\n\nEm síntese: funções e procedimentos permitem organizar programas em unidades menores e reutilizáveis. Ao aprender a criar suas próprias funções, deixamos de apenas executar comandos isolados e passamos a desenvolver soluções computacionais estruturadas para resolver problemas.",
+    "crumbs": [
+      "Aulas",
+      "Aula 4 - Funções e procedimentos"
     ]
   },
   {
